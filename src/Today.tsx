@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type Ref } from 'react';
 import type { Site } from './embed';
-import { guideFor } from './guides';
+import { guideFor, turnFor } from './guides';
 import { t } from './i18n';
 import { Quiet } from './Quiet';
 
@@ -12,19 +12,20 @@ interface Props {
 
 /** The app opens here: the quiet page of whoever's day it is. */
 export function Today({ heading, allow, alert }: Props) {
-  const [guide, setGuide] = useState(() => guideFor(new Date()));
+  const [date, setDate] = useState(() => new Date());
+  const guide = guideFor(date);
   const started = useRef(false);
   // An installed app can stay open for days. Move on when it comes back, unless the reader is in the middle of this one.
   useEffect(() => {
     const onShow = () => {
-      if (!document.hidden && !started.current) setGuide(guideFor(new Date()));
+      if (!document.hidden && !started.current) setDate(new Date());
     };
     document.addEventListener('visibilitychange', onShow);
     return () => document.removeEventListener('visibilitychange', onShow);
   }, []);
   return (
     <Quiet
-      key={guide.id}
+      key={`${guide.id} ${turnFor(guide, date)}`}
       heading={heading}
       guide={guide}
       allow={allow}

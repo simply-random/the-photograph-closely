@@ -3,8 +3,8 @@ import type { GuideId } from '../guides';
 /** The words of one guide. `works` follows the order of its links in `src/guides.ts`. */
 export interface GuideText {
   line: string;
-  /** The quiet page: one photograph, one question, one thing to shoot. */
-  quiet: { start: string; question: string; answer: string; shoot: string };
+  /** The quiet page: one photograph, one question, one thing to shoot. In the same order as `quiet` in `src/guides.ts`. */
+  quiet: { start: string; question: string; answer: string; shoot: string }[];
   about: string;
   /** `notice` stays hidden until the reader has looked. */
   works: { title: string; notice?: string }[];
@@ -86,12 +86,20 @@ export const en: Messages = {
   guides: {
     moriyama: {
       line: 'Streets in hard black and white, taken on the move',
-      quiet: {
-        start: 'One street at night. Take your time with it.',
-        question: 'What is happening here?',
-        answer: 'It is hard to say, and it should be. This is Tokyo on October 21, 1969, a night of mass protest. One small figure is out in the road, and the glare, the grain and the tilt carry the alarm that a sharp picture would explain away.',
-        shoot: 'After dark, find a street with one very bright light. Tilt the camera, do not wait for it to be steady, and keep the picture that feels like being there.',
-      },
+      quiet: [
+        {
+          start: 'One street at night. Take your time with it.',
+          question: 'What is happening here?',
+          answer: 'It is hard to say, and it should be. This is Tokyo on October 21, 1969, a night of mass protest. One small figure is out in the road, and the glare, the grain and the tilt carry the alarm that a sharp picture would explain away.',
+          shoot: 'After dark, find a street with one very bright light. Tilt the camera, do not wait for it to be steady, and keep the picture that feels like being there.',
+        },
+        {
+          start: 'One stray dog. Take your time with it.',
+          question: 'Would you walk past this dog?',
+          answer: 'The camera is low, near the dog’s own height, so you meet it face to face. The fur is almost solid black, and your mind fills in the rest.',
+          shoot: 'Crouch until you are as low as your subject. Photograph it in hard light, turn it black and white, and add contrast until the shadows close.',
+        },
+      ],
       about:
         'Moriyama walks the city with a compact camera and photographs quickly, one picture after another. In the late 1960s the magazine Provoke made its rough, blurred, out-of-focus look famous: “are, bure, boke”.',
       works: [
@@ -126,12 +134,20 @@ export const en: Messages = {
     },
     araki: {
       line: 'Life kept as a photographic diary: Tokyo, flowers, people close by',
-      quiet: {
-        start: 'One small devil. Take your time with it.',
-        question: 'How big is it?',
-        answer: 'It is a toy, one of many at home with Araki, among artificial flowers. From close by, at its own height and with the dark around it, it has the presence of a portrait.',
-        shoot: 'Pick a toy or an ornament at home. Go down to its eye level, light it from one side, and photograph it as if it were a person.',
-      },
+      quiet: [
+        {
+          start: 'One small devil. Take your time with it.',
+          question: 'How big is it?',
+          answer: 'It is a toy, one of many at home with Araki, among artificial flowers. From close by, at its own height and with the dark around it, it has the presence of a portrait.',
+          shoot: 'Pick a toy or an ornament at home. Go down to its eye level, light it from one side, and photograph it as if it were a person.',
+        },
+        {
+          start: 'One street crossing. Take your time with it.',
+          question: 'Why is the pole in the picture?',
+          answer: 'Most people would step aside to avoid it. Here it stands right in front, and splits the street into two small scenes: one on the left, one on the right. An obstacle can hold a picture together.',
+          shoot: 'Find something that is in the way: a pole, a tree, a window bar. Do not step around it. Use it to divide the picture in two, with something happening on each side.',
+        },
+      ],
       about:
         'In 1971 Araki published Sentimental Journey, a small book of honeymoon pictures, and has treated photography as a diary ever since. Much of the work is explicit, and the way Araki worked with models has been publicly criticized. This guide stays with the flowers and the diary.',
       works: [
@@ -162,12 +178,20 @@ export const en: Messages = {
     },
     hosoe: {
       line: 'Photographs staged like theater, with dancers and writers',
-      quiet: {
-        start: 'One figure, running. Take your time with it.',
-        question: 'Is it a person or a creature?',
-        answer: 'It is the dancer Tatsumi Hijikata. Against the bright sky there is no face, only a shape, so your mind decides what it is.',
-        shoot: 'Ask someone to move with the bright sky behind them. Crouch, and darken the picture until only their shape is left.',
-      },
+      quiet: [
+        {
+          start: 'One figure, running. Take your time with it.',
+          question: 'Is it a person or a creature?',
+          answer: 'It is the dancer Tatsumi Hijikata. Against the bright sky there is no face, only a shape, so your mind decides what it is.',
+          shoot: 'Ask someone to move with the bright sky behind them. Crouch, and darken the picture until only their shape is left.',
+        },
+        {
+          start: 'A few faces in the dark. Take your time with it.',
+          question: 'How many faces are there?',
+          answer: 'Three. The old woman has the light. One face leans in from the left, and another, on the right, is almost lost in the black. Light decides whom you meet first.',
+          shoot: 'Ask two people to sit close together in a dark room with one lamp. Move the lamp until one face is clear and the other nearly disappears.',
+        },
+      ],
       about:
         'Hosoe helped to found the photographers’ group VIVO in 1959 and made pictures together with performers. Ordeal by Roses was made with the writer Yukio Mishima. Kamaitachi was made in the countryside with the dancer Tatsumi Hijikata.',
       works: [
@@ -198,12 +222,20 @@ export const en: Messages = {
     },
     sugimoto: {
       line: 'Sea, cinema and time, on large format film',
-      quiet: {
-        start: 'Three photographs of the sea. Start with the first.',
-        question: 'What is there to see when almost nothing is there?',
-        answer: 'One line across the middle. The rest is light and air. The other two are framed the same way, so you see only what changed.',
-        shoot: 'Choose one view. Put the horizon exactly in the middle, and photograph it the same way at three different hours.',
-      },
+      quiet: [
+        {
+          start: 'Three photographs of the sea. Start with the first.',
+          question: 'What is there to see when almost nothing is there?',
+          answer: 'One line across the middle. The rest is light and air. The other two are framed the same way, so you see only what changed.',
+          shoot: 'Choose one view. Put the horizon exactly in the middle, and photograph it the same way at three different hours.',
+        },
+        {
+          start: 'One empty theater. Take your time with it.',
+          question: 'What film is showing?',
+          answer: 'All of it. The shutter stayed open for the whole film, so every scene landed on the same spot and added up to white. That light is also what shows you the theater.',
+          shoot: 'Rest your phone on something steady and take the longest exposure it allows, of a screen or of passing traffic. See what time adds up to.',
+        },
+      ],
       about:
         'Sugimoto works in long series, each built on one simple rule. The Seascapes put the horizon halfway up the frame, every time. In Theaters, the exposure lasts as long as the film being shown.',
       works: [
@@ -237,12 +269,20 @@ export const en: Messages = {
     },
     kawauchi: {
       line: 'Small things in clear, pale light',
-      quiet: {
-        start: 'One leaf. Take your time with it.',
-        question: 'How much of this picture is sharp?',
-        answer: 'The drop, and a little of the leaf around it. Everything else is soft, so something tiny becomes the whole world.',
-        shoot: 'Find something smaller than a coin. Go as close as your camera can focus, and let the rest stay soft.',
-      },
+      quiet: [
+        {
+          start: 'One leaf. Take your time with it.',
+          question: 'How much of this picture is sharp?',
+          answer: 'The drop, and a little of the leaf around it. Everything else is soft, so something tiny becomes the whole world.',
+          shoot: 'Find something smaller than a coin. Go as close as your camera can focus, and let the rest stay soft.',
+        },
+        {
+          start: 'One hill after sunset. Take your time with it.',
+          question: 'What are the small lights?',
+          answer: 'Fireflies, low in the dark. Some are dots and some are streaks, because the shutter stayed open while they flew. The dark takes up most of the picture, and it lets them glow.',
+          shoot: 'At dusk, rest the camera on something steady and use a long exposure. Wait for small moving lights, such as bicycles or a friend with a flashlight, and leave most of the picture dark.',
+        },
+      ],
       about:
         'Kawauchi became known in 2001 with books such as Utatane, mostly square pictures made with a Rolleiflex. Illuminance, from 2011, gathers fifteen years of work. Ordinary things sit side by side and change each other.',
       works: [
@@ -273,12 +313,20 @@ export const en: Messages = {
     },
     hamada: {
       line: 'Everyday life in soft light, with room around it',
-      quiet: {
-        start: 'One park in spring. Take your time with it.',
-        question: 'The children are tiny. Why did you find them so quickly?',
-        answer: 'Nothing touches them. Open grass all around makes two small figures impossible to miss.',
-        shoot: 'Ask someone if you may photograph them. Step back until they look small, and wait until nothing touches their outline.',
-      },
+      quiet: [
+        {
+          start: 'One park in spring. Take your time with it.',
+          question: 'The children are tiny. Why did you find them so quickly?',
+          answer: 'Nothing touches them. Open grass all around makes two small figures impossible to miss.',
+          shoot: 'Ask someone if you may photograph them. Step back until they look small, and wait until nothing touches their outline.',
+        },
+        {
+          start: 'One child on a swing. Take your time with it.',
+          question: 'Do you miss the face?',
+          answer: 'Probably not. The back, the striped shirt and the chains say enough, and because the child faces the blossom, you look at it too.',
+          shoot: 'Photograph someone you know from behind while they look at something. Let the back tell who they are.',
+        },
+      ],
       about:
         'Hamada became known for photographs of two children growing up, published as the book Haru and Mina in 2012. Many of the pictures on Flickr are tagged Pentax 67II, a medium format film camera.',
       works: [
@@ -318,12 +366,20 @@ export const en: Messages = {
     },
     kawashima: {
       line: 'Close, warm portraits that never ask for a pose',
-      quiet: {
-        start: 'One portrait. Take your time with it.',
-        question: 'What is the light doing to the face?',
-        answer: 'Half of it is in shadow, and a dark line crosses one cheek. Uneven light makes it feel like a real afternoon, not a studio.',
-        shoot: 'Ask a friend to sit by a sunny window. Wait until a shadow crosses their face, then take the picture.',
-      },
+      quiet: [
+        {
+          start: 'One portrait. Take your time with it.',
+          question: 'What is the light doing to the face?',
+          answer: 'Half of it is in shadow, and a dark line crosses one cheek. Uneven light makes it feel like a real afternoon, not a studio.',
+          shoot: 'Ask a friend to sit by a sunny window. Wait until a shadow crosses their face, then take the picture.',
+        },
+        {
+          start: 'One person in a doorway. Take your time with it.',
+          question: 'Would it work with the arms down?',
+          answer: 'Try to imagine it. The raised arms turn an ordinary entrance into a stage. The dim walls around it keep your eye inside, and the sun from behind sends the shadow toward you.',
+          shoot: 'Stand in a dim place and look out through a bright doorway. Ask a friend to stand in it and do something big with their arms.',
+        },
+      ],
       about:
         'Kawashima spent a year photographing one small girl on Sado Island through all four seasons. The book, Mirai-chan, came out in 2011 and became a bestseller in Japan.',
       works: [
@@ -350,12 +406,20 @@ export const en: Messages = {
     },
     okuyama: {
       line: 'Light leaks, blur and feeling, between art and film',
-      quiet: {
-        start: 'Find the picture with the most light in it. Stay with that one.',
-        question: 'What has the light taken away?',
-        answer: 'Whatever is missing, you start to imagine it. That makes the picture feel more like a memory than a record.',
-        shoot: 'Photograph someone in front of a bright window or a lamp. Let the light spill over them instead of correcting it.',
-      },
+      quiet: [
+        {
+          start: 'Find the picture with the most light in it. Stay with that one.',
+          question: 'What has the light taken away?',
+          answer: 'Whatever is missing, you start to imagine it. That makes the picture feel more like a memory than a record.',
+          shoot: 'Photograph someone in front of a bright window or a lamp. Let the light spill over them instead of correcting it.',
+        },
+        {
+          start: 'One lamp on a sidewalk. Take your time with it.',
+          question: 'Which light is on?',
+          answer: 'Not the tube. The sun does all the work here, and cuts the pavement into a pale half and a blue half. An unlit lamp, out of place, becomes the thing you look at.',
+          shoot: 'Find something thrown away or out of place, in hard sunlight. Get close, and let the edge of a shadow cross the picture.',
+        },
+      ],
       about:
         'Okuyama, born in Tokyo in 1991, is both a photographer and a film director. The book Bacon Ice Cream won the Kodansha Publishing Culture Award for photography in 2016.',
       works: [
@@ -385,12 +449,20 @@ export const en: Messages = {
     },
     ninagawa: {
       line: 'Flowers and fantasy in color turned all the way up',
-      quiet: {
-        start: 'One field of flowers. Take your time with it.',
-        question: 'Where are you standing?',
-        answer: 'Down among the flowers. The nearest ones are so close that they melt into patches of red and pink, and you look through them to the sharp ones behind.',
-        shoot: 'Hold the camera right up against some flowers or leaves and focus on something farther away. Let the front turn into pure color.',
-      },
+      quiet: [
+        {
+          start: 'One field of flowers. Take your time with it.',
+          question: 'Where are you standing?',
+          answer: 'Down among the flowers. The nearest ones are so close that they melt into patches of red and pink, and you look through them to the sharp ones behind.',
+          shoot: 'Hold the camera right up against some flowers or leaves and focus on something farther away. Let the front turn into pure color.',
+        },
+        {
+          start: 'One path through flowers. Take your time with it.',
+          question: 'Where does the garden end?',
+          answer: 'It is hard to find an edge. Flowers fill the sides and the top, and the shining floor repeats their colors. Ninagawa makes places like this with the creative team EiM, so here the color is built first and photographed second.',
+          shoot: 'Put flowers or colored things next to something that reflects: a mirror, a wet floor, a dark phone. Fill the frame until you cannot see where the real ones stop.',
+        },
+      ],
       about:
         'Ninagawa is a photographer and film director, and a winner of the Kimura Ihei Award. The pictures have filled more than 120 books, as well as whole rooms of color and light.',
       works: [
@@ -420,12 +492,20 @@ export const en: Messages = {
     },
     yamamoto: {
       line: 'Tiny prints, toned and worn, made to be held',
-      quiet: {
-        start: 'Monkeys in the snow. Take your time with them.',
-        question: 'Where does the ground end and the sky begin?',
-        answer: 'Nowhere: there is only snow. Without a horizon, the monkeys become marks on paper, almost like handwriting.',
-        shoot: 'Look down on something pale: snow, sand, a tabletop. Let small dark things scatter across it, and leave out the edges.',
-      },
+      quiet: [
+        {
+          start: 'Monkeys in the snow. Take your time with them.',
+          question: 'Where does the ground end and the sky begin?',
+          answer: 'Nowhere: there is only snow. Without a horizon, the monkeys become marks on paper, almost like handwriting.',
+          shoot: 'Look down on something pale: snow, sand, a tabletop. Let small dark things scatter across it, and leave out the edges.',
+        },
+        {
+          start: 'One animal. Take your time with it.',
+          question: 'How little does a picture need?',
+          answer: 'One small dark shape, and almost nothing else. The emptiness is not left over. It tells you how wide the place is, and how alone the animal is in it.',
+          shoot: 'Find one small thing on a large plain surface: snow, sand, a wall, a table. Step back until it nearly disappears, and stop just before it does.',
+        },
+      ],
       about:
         'Yamamoto studied painting before photography. The prints are often smaller than a hand, toned with tea, painted on, creased or torn, and shown in groups across a wall. More recent work includes ambrotypes, one-off pictures on glass.',
       works: [
@@ -455,12 +535,20 @@ export const en: Messages = {
     },
     ueda: {
       line: 'People set out on the sand like pieces in a game',
-      quiet: {
-        start: 'One family on the sand. Take your time with them.',
-        question: 'Does anyone here overlap anyone else?',
-        answer: 'No. Each person has their own piece of empty sky, so you read them one by one, like words in a line. It is Ueda’s own family, playing themselves.',
-        shoot: 'Find a plain place: a beach, a field, an empty car park. Give each person something to do and space on both sides, and stand far enough back to keep them apart.',
-      },
+      quiet: [
+        {
+          start: 'One family on the sand. Take your time with them.',
+          question: 'Does anyone here overlap anyone else?',
+          answer: 'No. Each person has their own piece of empty sky, so you read them one by one, like words in a line. It is Ueda’s own family, playing themselves.',
+          shoot: 'Find a plain place: a beach, a field, an empty car park. Give each person something to do and space on both sides, and stand far enough back to keep them apart.',
+        },
+        {
+          start: 'One person and one cloud. Take your time with it.',
+          question: 'What is the cloud doing there?',
+          answer: 'It floats right above the head, like a hat that has blown off. Nobody can move a cloud, but a photographer can move, crouch and wait until two far-apart things belong together.',
+          shoot: 'Go out on a day with a few small clouds. Crouch low, and place one of them exactly above a person, a tree or a chimney.',
+        },
+      ],
       about:
         'Ueda, born in 1913, lived in Tottori, near Japan’s best-known sand dunes, and used them as an open-air studio. The pictures are staged and playful, and the style has a name of its own: “Ueda-cho”, the Ueda tone.',
       works: [
@@ -494,12 +582,20 @@ export const en: Messages = {
     },
     domon: {
       line: 'Real life, never posed: children and streets after the war',
-      quiet: {
-        start: 'Children in a heap. Take your time with them.',
-        question: 'What is everybody doing?',
-        answer: 'Playing oshikura manju, a pushing game that keeps you warm. Some laugh, one looks right out of the picture, and nobody lines up for the camera. The game came first, and the photograph second.',
-        shoot: 'Find people busy with a game or a job, and ask if you may take pictures. Stay until they forget you, then wait until everyone is doing something different.',
-      },
+      quiet: [
+        {
+          start: 'Children in a heap. Take your time with them.',
+          question: 'What is everybody doing?',
+          answer: 'Playing oshikura manju, a pushing game that keeps you warm. Some laugh, one looks right out of the picture, and nobody lines up for the camera. The game came first, and the photograph second.',
+          shoot: 'Find people busy with a game or a job, and ask if you may take pictures. Stay until they forget you, then wait until everyone is doing something different.',
+        },
+        {
+          start: 'A few boys in a street. Take your time with it.',
+          question: 'Where is the fight wilder, in the boys or in their shadows?',
+          answer: 'They are playing swordsmen, and the title names two heroes: Kondo Isami and Kurama Tengu. In the low sun the shadows stretch across the road and fight a second, bigger battle.',
+          shoot: 'Go out when the sun is low and people are moving. Photograph them so that their shadows take up more room than they do.',
+        },
+      ],
       about:
         'Domon, born in 1909, argued for a realism that was “absolutely unstaged”. In the early 1950s that meant the children of Koto, in working-class Tokyo. Later came people in Hiroshima living with the effects of the bomb, and a long series on old temples.',
       works: [
@@ -529,12 +625,20 @@ export const en: Messages = {
     },
     tomatsu: {
       line: 'Postwar Japan, seen in objects, skin and streets',
-      quiet: {
-        start: 'One watch. Take your time with it.',
-        question: 'What time does it show?',
-        answer: 'Two minutes past eleven. It stopped when the atomic bomb fell on Nagasaki on August 9, 1945. Tomatsu photographed it sixteen years later, alone on a pale ground, with nothing to soften what it says.',
-        shoot: 'Find one object that has been through something. Put it on a plain surface, light it from one side, and leave out everything that explains it.',
-      },
+      quiet: [
+        {
+          start: 'One watch. Take your time with it.',
+          question: 'What time does it show?',
+          answer: 'Two minutes past eleven. It stopped when the atomic bomb fell on Nagasaki on August 9, 1945. Tomatsu photographed it sixteen years later, alone on a pale ground, with nothing to soften what it says.',
+          shoot: 'Find one object that has been through something. Put it on a plain surface, light it from one side, and leave out everything that explains it.',
+        },
+        {
+          start: 'One figure in motion. Take your time with it.',
+          question: 'What is sharp here?',
+          answer: 'Almost nothing, and that is how you feel the speed. The ground has turned into streaks, and the figure is alone in all that space, caught off balance. It is Tokyo in 1969, a year of protest.',
+          shoot: 'Ask a friend to run past. Use a slow shutter, follow them with the camera as you shoot, and let the background smear.',
+        },
+      ],
       about:
         'Tomatsu, born in Nagoya in 1930, helped to found the photographers’ group VIVO in 1959 and influenced many who came after, Moriyama among them. The work moves from Nagasaki and American bases to student protest in Shinjuku and, later, to Okinawa.',
       works: [
@@ -564,12 +668,20 @@ export const en: Messages = {
     },
     fukase: {
       line: 'Ravens, family and one long loneliness',
-      quiet: {
-        start: 'One raven. Take your time with it.',
-        question: 'Is it flying, or has it fallen?',
-        answer: 'The picture does not tell you. The wing is spread, but the feathers are flecked with white, and there is no horizon to show which way is up. What you decide may say something about you.',
-        shoot: 'Photograph something dark against snow, a white wall or a pale sky. Leave out everything that would explain it.',
-      },
+      quiet: [
+        {
+          start: 'One raven. Take your time with it.',
+          question: 'Is it flying, or has it fallen?',
+          answer: 'The picture does not tell you. The wing is spread, but the feathers are flecked with white, and there is no horizon to show which way is up. What you decide may say something about you.',
+          shoot: 'Photograph something dark against snow, a white wall or a pale sky. Leave out everything that would explain it.',
+        },
+        {
+          start: 'One raven. Take your time with it.',
+          question: 'How much of the bird can you really see?',
+          answer: 'Hardly more than its edge and one raised claw. The rest is black, so you fill it with what you feel. Fukase began to photograph ravens around the end of a marriage.',
+          shoot: 'Find a bird, a tree or a person against a pale sky. Expose for the sky so that they turn black, and wait for an outline that looks strange.',
+        },
+      ],
       about:
         'Fukase, born in 1934, came from a family with a photo studio in Hokkaido. The book Ravens was published in 1986 and is often named among the best photobooks ever made. Other series follow the family, a cat, and Yoko, to whom Fukase was married.',
       works: [
@@ -603,12 +715,20 @@ export const en: Messages = {
     },
     ishiuchi: {
       line: 'Clothes, skin and rooms that remember people',
-      quiet: {
-        start: 'One dress. Take your time with it.',
-        question: 'Who wore it?',
-        answer: 'The picture does not say, but it lets you wonder: the size, the small flowers, the stains. The dress comes from Hiroshima and outlasted the atomic bomb. It is lit like something precious, not like evidence.',
-        shoot: 'Borrow a piece of clothing from someone you love. Lay it on a white sheet by a window, and photograph it from straight above, as if the person were there.',
-      },
+      quiet: [
+        {
+          start: 'One dress. Take your time with it.',
+          question: 'Who wore it?',
+          answer: 'The picture does not say, but it lets you wonder: the size, the small flowers, the stains. The dress comes from Hiroshima and outlasted the atomic bomb. It is lit like something precious, not like evidence.',
+          shoot: 'Borrow a piece of clothing from someone you love. Lay it on a white sheet by a window, and photograph it from straight above, as if the person were there.',
+        },
+        {
+          start: 'One pair of sandals. Take your time with it.',
+          question: 'Are they a pair?',
+          answer: 'They stand together like one, but one toe cover is red and the other pale. The picture does not explain it. They come from Hiroshima, and the title gives only a number and the name of the person who donated them.',
+          shoot: 'Photograph a pair of shoes that someone has worn for years. Put them on something plain, in soft light, and look for what makes the left different from the right.',
+        },
+      ],
       about:
         'Ishiuchi, born in 1947, grew up in Yokosuka, a port with a large American base, and began with its streets and with old apartments. Later came scars, a mother’s belongings and, from 2007, clothes left by people who were in Hiroshima when the bomb fell. The Hasselblad Award followed in 2014.',
       works: [
@@ -638,12 +758,20 @@ export const en: Messages = {
     },
     hatakeyama: {
       line: 'How people shape the land, and how it answers',
-      quiet: {
-        start: 'One bay. Take your time with it.',
-        question: 'When did you notice the roof?',
-        answer: 'The water is still and the light is soft, so the picture looks calm at first. Then the planks turn into houses. This is Rikuzentakata, Hatakeyama’s home town, seven weeks after the tsunami of March 2011.',
-        shoot: 'Photograph something broken the way you would photograph a view: from a distance, level, in soft light. Let people find out slowly what it is.',
-      },
+      quiet: [
+        {
+          start: 'One bay. Take your time with it.',
+          question: 'When did you notice the roof?',
+          answer: 'The water is still and the light is soft, so the picture looks calm at first. Then the planks turn into houses. This is Rikuzentakata, Hatakeyama’s home town, seven weeks after the tsunami of March 2011.',
+          shoot: 'Photograph something broken the way you would photograph a view: from a distance, level, in soft light. Let people find out slowly what it is.',
+        },
+        {
+          start: 'One shore in winter. Take your time with it.',
+          question: 'What used to be here?',
+          answer: 'A pine forest, about seventy thousand trees. The tsunami of 2011 left one standing. This is Hatakeyama’s hometown, a year later. Snow and still water show nothing of it, so the picture needs its title and your memory.',
+          shoot: 'Go to a place where something used to be: a shop, a tree, a house. Photograph what is there now, calmly and straight on, and write the date as the title.',
+        },
+      ],
       about:
         'Hatakeyama, born in 1958, photographed Japan’s limestone quarries and cement plants for Lime Works, and the explosions inside quarries for Blast. Since the tsunami of 2011, a series on Rikuzentakata has followed the town through loss and rebuilding.',
       works: [
@@ -673,12 +801,20 @@ export const en: Messages = {
     },
     shiga: {
       line: 'Night scenes staged with the people who live there',
-      quiet: {
-        start: 'One hut by the water, at night. Take your time with it.',
-        question: 'Did you see the face?',
-        answer: 'Someone is in the water up to the chin, looking at you. The glare and the white shape take your eye first, so the face comes late, and then the whole scene changes.',
-        shoot: 'After dark, ask a friend to stand somewhere easy to miss. Light something else brightly, and see how long people take to find them.',
-      },
+      quiet: [
+        {
+          start: 'One hut by the water, at night. Take your time with it.',
+          question: 'Did you see the face?',
+          answer: 'Someone is in the water up to the chin, looking at you. The glare and the white shape take your eye first, so the face comes late, and then the whole scene changes.',
+          shoot: 'After dark, ask a friend to stand somewhere easy to miss. Light something else brightly, and see how long people take to find them.',
+        },
+        {
+          start: 'Two people at night. Take your time with them.',
+          question: 'What is growing out of them?',
+          answer: 'An uprooted tree, with its roots in the air. The flash shows it hard and clear, and the dark hides everything that could explain it. So a real thing looks like a dream.',
+          shoot: 'After dark, ask a friend to stand outside with something large: a branch, a sheet, a ladder. Use the flash, and let the rest of the world go black.',
+        },
+      ],
       about:
         'Shiga, born in 1980, moved to Kitakama, a small village on the coast of Miyagi, and became its photographer, recording festivals and making strange pictures together with the neighbors. The tsunami of 2011 struck the village. The series Rasen Kaigan, “spiral coast”, holds both times, before and after.',
       works: [

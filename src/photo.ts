@@ -17,7 +17,7 @@ function run<T>(mode: IDBTransactionMode, work: (store: IDBObjectStore) => IDBRe
   });
 }
 
-/** Photos are kept as data addresses, by photographer, so a backup can hold them as they are. */
+/** Photos are kept as data addresses, by photographer and turn, so a backup can hold them as they are. */
 export const loadPhoto = (id: string) => run<string | undefined>('readonly', (s) => s.get(id));
 export const savePhoto = (id: string, photo: string) => run('readwrite', (s) => s.put(photo, id));
 export const removePhoto = (id: string) => run('readwrite', (s) => s.delete(id));

@@ -31,7 +31,7 @@ Offline support only works in the built app, not in `npm run dev`.
 | `src/embed.ts` | Which links can be shown in the app, and how |
 | `src/data.ts` | Saved data. Everything read back, including backups, goes through `parseData` |
 | `src/Quiet.tsx` | A photographer's first page: one photograph, one question, your photo |
-| `src/Today.tsx` | The opening page: the quiet page of whoever's day it is. The order is `DAYS` in `src/guides.ts` |
+| `src/Today.tsx` | The opening page: the quiet page of whoever's day it is. The order is `DAYS` in `src/guides.ts`; each photographer comes back with the other of their two photographs |
 | `src/Person.tsx` | More pictures and the guide |
 | `src/photo.ts` | The reader's own photos, kept on the device and in backups |
 | `scripts/` | Builds the offline worker and the icons |

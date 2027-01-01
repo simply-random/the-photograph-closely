@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type CSSProperties, type Ref } from 'react';
 import { embedFor, type Site } from './embed';
-import { namesIn, type Guide, type GuideId } from './guides';
+import { namesIn, turnFor, type Guide, type GuideId } from './guides';
 import { guideText, language, t } from './i18n';
 import { useLoaded, useOnline } from './Person';
 import { loadPhoto, removePhoto, savePhoto, shrink } from './photo';
@@ -28,15 +28,19 @@ export function Quiet({ heading, guide, allow, label, alert, onStart }: Props) {
   const [problem, setProblem] = useState('');
   const words = useRef<HTMLDivElement>(null);
 
-  const { url, ratio } = guide.quiet;
+  // Chosen once, so the photograph never changes while someone is looking at it.
+  const [turn] = useState(() => turnFor(guide, new Date()));
+  const { url, ratio } = guide.quiet[turn];
+  /** Each photograph asks for a different one of yours. The first keeps the plain name, which earlier versions used. */
+  const mine = turn ? `${guide.id}-${turn + 1}` : guide.id;
   // The tests make sure that every one can be shown here.
   const { site, src, kind } = embedFor(url)!;
   const [name] = namesIn(guide, language());
-  const text = guideText(guide.id).quiet;
+  const text = guideText(guide.id).quiet[turn];
 
   useEffect(() => {
-    loadPhoto(guide.id).then((p) => p && setPhoto(p), () => {});
-  }, [guide.id]);
+    loadPhoto(mine).then((p) => p && setPhoto(p), () => {});
+  }, [mine]);
   // The time to look starts when the photograph is there, not when it was asked for.
   useEffect(() => {
     if (step !== 'look' || !loaded) return;
@@ -72,10 +76,10 @@ export function Quiet({ heading, guide, allow, label, alert, onStart }: Props) {
     }
     setPhoto(copy);
     go('yours');
-    await savePhoto(guide.id, copy).catch(() => setProblem(t('quiet.notSaved')));
+    await savePhoto(mine, copy).catch(() => setProblem(t('quiet.notSaved')));
   };
   const remove = () =>
-    removePhoto(guide.id).then(
+    removePhoto(mine).then(
       () => (setPhoto(''), go('answer')),
       () => setProblem(t('quiet.notRemoved')),
     );

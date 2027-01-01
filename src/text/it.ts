@@ -68,12 +68,20 @@ export const it: Messages = {
   guides: {
     moriyama: {
       line: 'Strade in un bianco e nero duro, riprese in movimento',
-      quiet: {
-        start: 'Una strada di notte. Prenditi il tuo tempo.',
-        question: 'Che cosa sta succedendo qui?',
-        answer: 'È difficile dirlo, e deve esserlo. È Tokyo, il 21 ottobre 1969, una notte di proteste di massa. C’è una piccola figura sulla strada, e il bagliore, la grana e l’inclinazione trasmettono l’allarme che un’immagine nitida farebbe svanire.',
-        shoot: 'Quando fa buio, trova una strada con una luce molto forte. Inclina la fotocamera, non aspettare che sia ferma e tieni l’immagine che dà la sensazione di essere lì.',
-      },
+      quiet: [
+        {
+          start: 'Una strada di notte. Prenditi il tuo tempo.',
+          question: 'Che cosa sta succedendo qui?',
+          answer: 'È difficile dirlo, e deve esserlo. È Tokyo, il 21 ottobre 1969, una notte di proteste di massa. C’è una piccola figura sulla strada, e il bagliore, la grana e l’inclinazione trasmettono l’allarme che un’immagine nitida farebbe svanire.',
+          shoot: 'Quando fa buio, trova una strada con una luce molto forte. Inclina la fotocamera, non aspettare che sia ferma e tieni l’immagine che dà la sensazione di essere lì.',
+        },
+        {
+          start: 'Un cane randagio. Prenditi il tuo tempo.',
+          question: 'Passeresti accanto a questo cane?',
+          answer: 'La fotocamera è bassa, quasi all’altezza del cane, e così vi trovate faccia a faccia. Il pelo è quasi nero pieno, e la mente completa il resto.',
+          shoot: 'Accovacciati finché non sei all’altezza del soggetto. Fotografalo con una luce dura, passa al bianco e nero e alza il contrasto finché le ombre si chiudono.',
+        },
+      ],
       about:
         'Moriyama gira per la città con una compatta e fotografa in fretta, un’immagine dopo l’altra. Alla fine degli anni Sessanta la rivista Provoke ne rese famoso lo stile ruvido, mosso e sfocato: «are, bure, boke».',
       works: [
@@ -108,12 +116,20 @@ export const it: Messages = {
     },
     araki: {
       line: 'La vita come diario fotografico: Tokyo, fiori, persone vicine',
-      quiet: {
-        start: 'Un piccolo diavolo. Prenditi il tuo tempo.',
-        question: 'Quanto è grande?',
-        answer: 'È un giocattolo, uno dei tanti in casa di Araki, tra fiori artificiali. Da vicino, alla sua altezza e circondato dal buio, ha la presenza di un ritratto.',
-        shoot: 'Scegli un giocattolo o un soprammobile di casa. Mettiti all’altezza dei suoi occhi, illuminalo da un lato e fotografalo come se fosse una persona.',
-      },
+      quiet: [
+        {
+          start: 'Un piccolo diavolo. Prenditi il tuo tempo.',
+          question: 'Quanto è grande?',
+          answer: 'È un giocattolo, uno dei tanti in casa di Araki, tra fiori artificiali. Da vicino, alla sua altezza e circondato dal buio, ha la presenza di un ritratto.',
+          shoot: 'Scegli un giocattolo o un soprammobile di casa. Mettiti all’altezza dei suoi occhi, illuminalo da un lato e fotografalo come se fosse una persona.',
+        },
+        {
+          start: 'Un attraversamento pedonale. Prenditi il tuo tempo.',
+          question: 'Perché il palo è nell’immagine?',
+          answer: 'Quasi tutti si sposterebbero per evitarlo. Qui sta proprio davanti e divide la strada in due piccole scene: una a sinistra, una a destra. Un ostacolo può tenere insieme un’immagine.',
+          shoot: 'Trova qualcosa che dà fastidio: un palo, un albero, il telaio di una finestra. Non evitarlo. Usalo per dividere l’immagine in due, con qualcosa che accade da ogni lato.',
+        },
+      ],
       about:
         'Nel 1971 Araki pubblicò Sentimental Journey, un piccolo libro di foto della luna di miele, e da allora tratta la fotografia come un diario. Gran parte dell’opera è esplicita, e il modo in cui Araki lavorava con le persone in posa è stato criticato pubblicamente. Questa guida si ferma ai fiori e al diario.',
       works: [
@@ -144,12 +160,20 @@ export const it: Messages = {
     },
     hosoe: {
       line: 'Fotografie messe in scena come a teatro, con danzatori e scrittori',
-      quiet: {
-        start: 'Una figura che corre. Prenditi il tuo tempo.',
-        question: 'È una persona o una creatura?',
-        answer: 'È il danzatore Tatsumi Hijikata. Contro il cielo chiaro non c’è un volto, solo una forma, e la mente decide che cos’è.',
-        shoot: 'Chiedi a qualcuno di muoversi con il cielo chiaro alle spalle. Accovacciati e scurisci l’immagine finché resta solo la forma.',
-      },
+      quiet: [
+        {
+          start: 'Una figura che corre. Prenditi il tuo tempo.',
+          question: 'È una persona o una creatura?',
+          answer: 'È il danzatore Tatsumi Hijikata. Contro il cielo chiaro non c’è un volto, solo una forma, e la mente decide che cos’è.',
+          shoot: 'Chiedi a qualcuno di muoversi con il cielo chiaro alle spalle. Accovacciati e scurisci l’immagine finché resta solo la forma.',
+        },
+        {
+          start: 'Alcuni volti nel buio. Prenditi il tuo tempo.',
+          question: 'Quanti volti ci sono?',
+          answer: 'Tre. La donna anziana ha la luce. Un volto si sporge da sinistra, e un altro, a destra, quasi si perde nel nero. È la luce a decidere chi incontri per primo.',
+          shoot: 'Chiedi a due persone di sedersi vicine in una stanza buia con una sola lampada. Sposta la lampada finché un volto è chiaro e l’altro quasi scompare.',
+        },
+      ],
       about:
         'Hosoe contribuì a fondare il gruppo di fotografi VIVO nel 1959 e creò immagini insieme a chi si esibiva davanti all’obiettivo. Ordeal by Roses nacque con lo scrittore Yukio Mishima. Kamaitachi fu realizzato in campagna con il danzatore Tatsumi Hijikata.',
       works: [
@@ -180,12 +204,20 @@ export const it: Messages = {
     },
     sugimoto: {
       line: 'Mare, cinema e tempo, su pellicola di grande formato',
-      quiet: {
-        start: 'Tre fotografie del mare. Comincia dalla prima.',
-        question: 'Che cosa c’è da vedere quando non c’è quasi nulla?',
-        answer: 'Una linea nel mezzo. Il resto è luce e aria. Le altre due hanno la stessa inquadratura, quindi vedi solo ciò che è cambiato.',
-        shoot: 'Scegli una veduta. Metti l’orizzonte esattamente a metà e fotografala allo stesso modo in tre ore diverse.',
-      },
+      quiet: [
+        {
+          start: 'Tre fotografie del mare. Comincia dalla prima.',
+          question: 'Che cosa c’è da vedere quando non c’è quasi nulla?',
+          answer: 'Una linea nel mezzo. Il resto è luce e aria. Le altre due hanno la stessa inquadratura, quindi vedi solo ciò che è cambiato.',
+          shoot: 'Scegli una veduta. Metti l’orizzonte esattamente a metà e fotografala allo stesso modo in tre ore diverse.',
+        },
+        {
+          start: 'Un cinema vuoto. Prenditi il tuo tempo.',
+          question: 'Quale film stanno proiettando?',
+          answer: 'Tutto quanto. L’otturatore è rimasto aperto per l’intero film: ogni scena è caduta nello stesso punto e insieme sono diventate bianco. È anche quella luce a mostrarti la sala.',
+          shoot: 'Appoggia il telefono su qualcosa di stabile e fai l’esposizione più lunga che permette, di uno schermo o del traffico. Guarda che cosa somma il tempo.',
+        },
+      ],
       about:
         'Sugimoto lavora per lunghe serie, ognuna costruita su una regola semplice. Seascapes mette l’orizzonte a metà altezza dell’inquadratura, ogni volta. In Theaters l’esposizione dura quanto il film proiettato.',
       works: [
@@ -219,12 +251,20 @@ export const it: Messages = {
     },
     kawauchi: {
       line: 'Piccole cose in una luce limpida e pallida',
-      quiet: {
-        start: 'Una foglia. Prenditi il tuo tempo.',
-        question: 'Quanto di questa immagine è nitido?',
-        answer: 'La goccia e un po’ della foglia intorno. Tutto il resto è morbido, e così una cosa minuscola diventa il mondo intero.',
-        shoot: 'Trova qualcosa di più piccolo di una moneta. Avvicinati finché la fotocamera riesce a mettere a fuoco e lascia morbido il resto.',
-      },
+      quiet: [
+        {
+          start: 'Una foglia. Prenditi il tuo tempo.',
+          question: 'Quanto di questa immagine è nitido?',
+          answer: 'La goccia e un po’ della foglia intorno. Tutto il resto è morbido, e così una cosa minuscola diventa il mondo intero.',
+          shoot: 'Trova qualcosa di più piccolo di una moneta. Avvicinati finché la fotocamera riesce a mettere a fuoco e lascia morbido il resto.',
+        },
+        {
+          start: 'Una collina dopo il tramonto. Prenditi il tuo tempo.',
+          question: 'Che cosa sono le piccole luci?',
+          answer: 'Lucciole, in basso, nel buio. Alcune sono punti e altre strisce, perché l’otturatore è rimasto aperto mentre volavano. Il buio occupa quasi tutta l’immagine e le lascia brillare.',
+          shoot: 'Al crepuscolo appoggia la fotocamera su qualcosa di stabile e usa un’esposizione lunga. Aspetta piccole luci in movimento, come biciclette o qualcuno con una torcia, e lascia scura gran parte dell’immagine.',
+        },
+      ],
       about:
         'Kawauchi raggiunse la notorietà nel 2001 con libri come Utatane, per lo più foto quadrate scattate con una Rolleiflex. Illuminance, del 2011, raccoglie quindici anni di lavoro. Le cose comuni stanno una accanto all’altra e si trasformano a vicenda.',
       works: [
@@ -255,12 +295,20 @@ export const it: Messages = {
     },
     hamada: {
       line: 'Vita quotidiana in una luce morbida, con spazio intorno',
-      quiet: {
-        start: 'Un parco in primavera. Prenditi il tuo tempo.',
-        question: 'I bambini sono minuscoli. Perché li hai trovati così in fretta?',
-        answer: 'Nulla li tocca. Con l’erba libera tutt’intorno, due piccole figure sono impossibili da non vedere.',
-        shoot: 'Chiedi a qualcuno se puoi fotografarlo. Allontanati finché la persona sembra piccola e aspetta che nulla tocchi il suo contorno.',
-      },
+      quiet: [
+        {
+          start: 'Un parco in primavera. Prenditi il tuo tempo.',
+          question: 'I bambini sono minuscoli. Perché li hai trovati così in fretta?',
+          answer: 'Nulla li tocca. Con l’erba libera tutt’intorno, due piccole figure sono impossibili da non vedere.',
+          shoot: 'Chiedi a qualcuno se puoi fotografarlo. Allontanati finché la persona sembra piccola e aspetta che nulla tocchi il suo contorno.',
+        },
+        {
+          start: 'Un bambino su un’altalena. Prenditi il tuo tempo.',
+          question: 'Ti manca il volto?',
+          answer: 'Probabilmente no. La schiena, la maglietta a righe e le catene dicono abbastanza, e poiché lo sguardo va ai fiori, li guardi anche tu.',
+          shoot: 'Fotografa di spalle qualcuno che conosci mentre guarda qualcosa. Lascia che sia la schiena a dire chi è.',
+        },
+      ],
       about:
         'Hamada deve la sua notorietà alle fotografie di due bambini che crescono, pubblicate nel 2012 nel libro Haru and Mina. Molte delle foto su Flickr hanno il tag Pentax 67II, una fotocamera a pellicola di medio formato.',
       works: [
@@ -300,12 +348,20 @@ export const it: Messages = {
     },
     kawashima: {
       line: 'Ritratti vicini e caldi che non chiedono mai una posa',
-      quiet: {
-        start: 'Un ritratto. Prenditi il tuo tempo.',
-        question: 'Che cosa fa la luce al volto?',
-        answer: 'Metà è in ombra, e una linea scura attraversa una guancia. La luce irregolare fa pensare a un vero pomeriggio, non a uno studio.',
-        shoot: 'Chiedi a una persona amica di sedersi vicino a una finestra soleggiata. Aspetta che un’ombra le attraversi il viso, poi scatta.',
-      },
+      quiet: [
+        {
+          start: 'Un ritratto. Prenditi il tuo tempo.',
+          question: 'Che cosa fa la luce al volto?',
+          answer: 'Metà è in ombra, e una linea scura attraversa una guancia. La luce irregolare fa pensare a un vero pomeriggio, non a uno studio.',
+          shoot: 'Chiedi a una persona amica di sedersi vicino a una finestra soleggiata. Aspetta che un’ombra le attraversi il viso, poi scatta.',
+        },
+        {
+          start: 'Una persona su una soglia. Prenditi il tuo tempo.',
+          question: 'Funzionerebbe con le braccia abbassate?',
+          answer: 'Prova a immaginarlo. Le braccia alzate trasformano un ingresso qualunque in un palcoscenico. Le pareti in penombra trattengono lo sguardo all’interno, e il sole da dietro manda l’ombra verso di te.',
+          shoot: 'Mettiti in un luogo buio e guarda fuori da una porta luminosa. Chiedi a qualcuno di starci dentro e di fare un gesto ampio con le braccia.',
+        },
+      ],
       about:
         'Kawashima ha passato un anno a fotografare una bambina piccola sull’isola di Sado, attraverso tutte e quattro le stagioni. Il libro, Mirai-chan, è uscito nel 2011 ed è diventato un bestseller in Giappone.',
       works: [
@@ -332,12 +388,20 @@ export const it: Messages = {
     },
     okuyama: {
       line: 'Infiltrazioni di luce, sfocature ed emozione, tra arte e cinema',
-      quiet: {
-        start: 'Trova l’immagine con più luce. Resta con quella.',
-        question: 'Che cosa ha portato via la luce?',
-        answer: 'Quello che manca, cominci a immaginarlo. Così l’immagine sembra più un ricordo che un documento.',
-        shoot: 'Fotografa qualcuno davanti a una finestra luminosa o a una lampada. Lascia che la luce trabocchi invece di correggerla.',
-      },
+      quiet: [
+        {
+          start: 'Trova l’immagine con più luce. Resta con quella.',
+          question: 'Che cosa ha portato via la luce?',
+          answer: 'Quello che manca, cominci a immaginarlo. Così l’immagine sembra più un ricordo che un documento.',
+          shoot: 'Fotografa qualcuno davanti a una finestra luminosa o a una lampada. Lascia che la luce trabocchi invece di correggerla.',
+        },
+        {
+          start: 'Una lampada su un marciapiede. Prenditi il tuo tempo.',
+          question: 'Quale luce è accesa?',
+          answer: 'Non il tubo. Qui fa tutto il sole, che taglia il marciapiede in una metà chiara e una blu. Una lampada spenta e fuori posto diventa la cosa che guardi.',
+          shoot: 'Trova qualcosa di buttato via o fuori posto sotto un sole duro. Avvicinati e lascia che il bordo di un’ombra attraversi l’immagine.',
+        },
+      ],
       about:
         'Okuyama nasce a Tokyo nel 1991 e si dedica sia alla fotografia sia alla regia cinematografica. Il libro Bacon Ice Cream ha vinto il Kodansha Publishing Culture Award per la fotografia nel 2016.',
       works: [
@@ -367,12 +431,20 @@ export const it: Messages = {
     },
     ninagawa: {
       line: 'Fiori e fantasia con il colore al massimo',
-      quiet: {
-        start: 'Un campo di fiori. Prenditi il tuo tempo.',
-        question: 'Dove ti trovi?',
-        answer: 'In mezzo ai fiori. I primi sono così vicini che si sciolgono in macchie rosse e rosa, e attraverso di loro guardi quelli nitidi più indietro.',
-        shoot: 'Avvicina la fotocamera fin quasi a toccare fiori o foglie e metti a fuoco qualcosa di più lontano. Lascia che il primo piano diventi puro colore.',
-      },
+      quiet: [
+        {
+          start: 'Un campo di fiori. Prenditi il tuo tempo.',
+          question: 'Dove ti trovi?',
+          answer: 'In mezzo ai fiori. I primi sono così vicini che si sciolgono in macchie rosse e rosa, e attraverso di loro guardi quelli nitidi più indietro.',
+          shoot: 'Avvicina la fotocamera fin quasi a toccare fiori o foglie e metti a fuoco qualcosa di più lontano. Lascia che il primo piano diventi puro colore.',
+        },
+        {
+          start: 'Un sentiero tra i fiori. Prenditi il tuo tempo.',
+          question: 'Dove finisce il giardino?',
+          answer: 'È difficile trovare un bordo. I fiori riempiono i lati e la parte alta, e il pavimento lucido ripete i loro colori. Ninagawa crea luoghi così con il team creativo EiM: qui il colore prima si costruisce e poi si fotografa.',
+          shoot: 'Metti dei fiori o oggetti colorati accanto a qualcosa che riflette: uno specchio, un pavimento bagnato, un telefono spento. Riempi l’inquadratura finché non vedi dove finiscono quelli veri.',
+        },
+      ],
       about:
         'Ninagawa si dedica alla fotografia e alla regia cinematografica, e ha vinto il Premio Kimura Ihei. Le sue immagini hanno riempito più di 120 libri, oltre a intere stanze di colore e luce.',
       works: [
@@ -402,12 +474,20 @@ export const it: Messages = {
     },
     yamamoto: {
       line: 'Stampe minuscole, virate e consumate, fatte per essere tenute in mano',
-      quiet: {
-        start: 'Scimmie nella neve. Prenditi il tuo tempo.',
-        question: 'Dove finisce la terra e dove comincia il cielo?',
-        answer: 'Da nessuna parte: c’è solo neve. Senza orizzonte, le scimmie diventano segni sulla carta, quasi una scrittura a mano.',
-        shoot: 'Guarda dall’alto qualcosa di chiaro: neve, sabbia, il piano di un tavolo. Lascia che piccole cose scure vi si spargano e non mostrare i bordi.',
-      },
+      quiet: [
+        {
+          start: 'Scimmie nella neve. Prenditi il tuo tempo.',
+          question: 'Dove finisce la terra e dove comincia il cielo?',
+          answer: 'Da nessuna parte: c’è solo neve. Senza orizzonte, le scimmie diventano segni sulla carta, quasi una scrittura a mano.',
+          shoot: 'Guarda dall’alto qualcosa di chiaro: neve, sabbia, il piano di un tavolo. Lascia che piccole cose scure vi si spargano e non mostrare i bordi.',
+        },
+        {
+          start: 'Un animale. Prenditi il tuo tempo.',
+          question: 'Di quanto poco ha bisogno un’immagine?',
+          answer: 'Di una piccola forma scura e di quasi nient’altro. Il vuoto non è ciò che avanza: ti dice quanto è vasto il luogo e quanto è solo l’animale.',
+          shoot: 'Trova una cosa piccola su una grande superficie uniforme: neve, sabbia, un muro, un tavolo. Allontanati finché quasi scompare, e fermati un attimo prima.',
+        },
+      ],
       about:
         'Yamamoto ha studiato pittura prima della fotografia. Le stampe sono spesso più piccole di una mano, virate con il tè, dipinte, sgualcite o strappate, ed esposte a gruppi lungo una parete. Tra i lavori più recenti ci sono ambrotipi, immagini uniche su vetro.',
       works: [
@@ -437,12 +517,20 @@ export const it: Messages = {
     },
     ueda: {
       line: 'Persone disposte sulla sabbia come pezzi di un gioco',
-      quiet: {
-        start: 'Una famiglia sulla sabbia. Prenditi il tuo tempo.',
-        question: 'Qualcuno copre qualcun altro?',
-        answer: 'No. Ognuno ha il suo pezzo di cielo vuoto, e così li leggi uno alla volta, come parole in una riga. È la famiglia di Ueda, che interpreta sé stessa.',
-        shoot: 'Trova un luogo semplice: una spiaggia, un campo, un parcheggio vuoto. Dai a ogni persona qualcosa da fare e spazio su entrambi i lati, e allontanati abbastanza da tenerle separate.',
-      },
+      quiet: [
+        {
+          start: 'Una famiglia sulla sabbia. Prenditi il tuo tempo.',
+          question: 'Qualcuno copre qualcun altro?',
+          answer: 'No. Ognuno ha il suo pezzo di cielo vuoto, e così li leggi uno alla volta, come parole in una riga. È la famiglia di Ueda, che interpreta sé stessa.',
+          shoot: 'Trova un luogo semplice: una spiaggia, un campo, un parcheggio vuoto. Dai a ogni persona qualcosa da fare e spazio su entrambi i lati, e allontanati abbastanza da tenerle separate.',
+        },
+        {
+          start: 'Una persona e una nuvola. Prenditi il tuo tempo.',
+          question: 'Che cosa ci fa lì la nuvola?',
+          answer: 'Galleggia proprio sopra la testa, come un cappello volato via. Nessuno può spostare una nuvola, ma chi fotografa può muoversi, accovacciarsi e aspettare che due cose lontanissime stiano insieme.',
+          shoot: 'Esci in un giorno con poche nuvole piccole. Accovacciati e mettine una esattamente sopra una persona, un albero o un camino.',
+        },
+      ],
       about:
         'Ueda (1913-2000) visse a Tottori, vicino alle dune più note del Giappone, che diventarono uno studio all’aperto. Le immagini sono messe in scena e giocose, e lo stile ha un nome tutto suo: «Ueda-cho», il tono Ueda.',
       works: [
@@ -476,12 +564,20 @@ export const it: Messages = {
     },
     domon: {
       line: 'La vita vera, mai in posa: bambini e strade del dopoguerra',
-      quiet: {
-        start: 'Bambini in un mucchio. Prenditi il tuo tempo.',
-        question: 'Che cosa stanno facendo tutti?',
-        answer: 'Giocano a oshikura manju, un gioco di spinte che tiene caldo. Alcuni ridono, uno guarda fuori dall’immagine e nessuno si mette in fila per la fotocamera. Prima è venuto il gioco, poi la fotografia.',
-        shoot: 'Trova persone impegnate in un gioco o in un lavoro e chiedi se puoi fotografare. Resta finché si dimenticano di te, poi aspetta che ognuna faccia qualcosa di diverso.',
-      },
+      quiet: [
+        {
+          start: 'Bambini in un mucchio. Prenditi il tuo tempo.',
+          question: 'Che cosa stanno facendo tutti?',
+          answer: 'Giocano a oshikura manju, un gioco di spinte che tiene caldo. Alcuni ridono, uno guarda fuori dall’immagine e nessuno si mette in fila per la fotocamera. Prima è venuto il gioco, poi la fotografia.',
+          shoot: 'Trova persone impegnate in un gioco o in un lavoro e chiedi se puoi fotografare. Resta finché si dimenticano di te, poi aspetta che ognuna faccia qualcosa di diverso.',
+        },
+        {
+          start: 'Alcuni ragazzi in una strada. Prenditi il tuo tempo.',
+          question: 'Dove la lotta è più feroce, nei ragazzi o nelle loro ombre?',
+          answer: 'Giocano agli spadaccini, e il titolo nomina due eroi: Kondo Isami e Kurama Tengu. Con il sole basso le ombre si allungano sulla strada e combattono una seconda battaglia, più grande.',
+          shoot: 'Esci quando il sole è basso e la gente si muove. Fotografala in modo che le ombre occupino più spazio delle persone.',
+        },
+      ],
       about:
         'Domon (1909-1990) sosteneva un realismo «assolutamente non messo in scena». All’inizio degli anni Cinquanta furono i bambini di Koto, nella Tokyo operaia. Poi vennero le persone che a Hiroshima vivevano con gli effetti della bomba, e una lunga serie sui templi antichi.',
       works: [
@@ -511,12 +607,20 @@ export const it: Messages = {
     },
     tomatsu: {
       line: 'Il Giappone del dopoguerra negli oggetti, nella pelle e nelle strade',
-      quiet: {
-        start: 'Un orologio. Prenditi il tuo tempo.',
-        question: 'Che ora segna?',
-        answer: 'Le undici e due minuti. Si fermò quando la bomba atomica cadde su Nagasaki, il 9 agosto 1945. Tomatsu lo fotografò sedici anni dopo, solo su uno sfondo chiaro, senza nulla che addolcisca ciò che dice.',
-        shoot: 'Trova un oggetto che ne ha passate. Mettilo su una superficie liscia, illuminalo da un lato e lascia fuori tutto ciò che lo spiega.',
-      },
+      quiet: [
+        {
+          start: 'Un orologio. Prenditi il tuo tempo.',
+          question: 'Che ora segna?',
+          answer: 'Le undici e due minuti. Si fermò quando la bomba atomica cadde su Nagasaki, il 9 agosto 1945. Tomatsu lo fotografò sedici anni dopo, solo su uno sfondo chiaro, senza nulla che addolcisca ciò che dice.',
+          shoot: 'Trova un oggetto che ne ha passate. Mettilo su una superficie liscia, illuminalo da un lato e lascia fuori tutto ciò che lo spiega.',
+        },
+        {
+          start: 'Una figura in movimento. Prenditi il tuo tempo.',
+          question: 'Che cosa è nitido qui?',
+          answer: 'Quasi niente, ed è così che senti la velocità. Il suolo è diventato una serie di scie, e la figura è sola in tutto quello spazio, in pieno squilibrio. È Tokyo nel 1969, un anno di proteste.',
+          shoot: 'Chiedi a qualcuno di passare di corsa. Usa un tempo lento, segui la persona con la fotocamera mentre scatti e lascia che lo sfondo si sfumi.',
+        },
+      ],
       about:
         'Tomatsu (1930-2012), di Nagoya, contribuì a fondare il gruppo di fotografi VIVO nel 1959 e influenzò molti di quelli venuti dopo, tra cui Moriyama. Il lavoro va da Nagasaki e dalle basi americane alle proteste studentesche di Shinjuku e, più tardi, a Okinawa.',
       works: [
@@ -546,12 +650,20 @@ export const it: Messages = {
     },
     fukase: {
       line: 'Corvi, famiglia e una lunga solitudine',
-      quiet: {
-        start: 'Un corvo. Prenditi il tuo tempo.',
-        question: 'Sta volando o è caduto?',
-        answer: 'L’immagine non lo dice. L’ala è aperta, ma le piume sono macchiettate di bianco e nessun orizzonte mostra dov’è l’alto. Quello che decidi forse dice qualcosa di te.',
-        shoot: 'Fotografa qualcosa di scuro contro la neve, un muro bianco o un cielo chiaro. Lascia fuori tutto ciò che potrebbe spiegarlo.',
-      },
+      quiet: [
+        {
+          start: 'Un corvo. Prenditi il tuo tempo.',
+          question: 'Sta volando o è caduto?',
+          answer: 'L’immagine non lo dice. L’ala è aperta, ma le piume sono macchiettate di bianco e nessun orizzonte mostra dov’è l’alto. Quello che decidi forse dice qualcosa di te.',
+          shoot: 'Fotografa qualcosa di scuro contro la neve, un muro bianco o un cielo chiaro. Lascia fuori tutto ciò che potrebbe spiegarlo.',
+        },
+        {
+          start: 'Un corvo. Prenditi il tuo tempo.',
+          question: 'Quanto dell’uccello vedi davvero?',
+          answer: 'Poco più del contorno e di una zampa sollevata. Il resto è nero, e lo riempi con quello che provi. Fukase cominciò a fotografare i corvi intorno alla fine di un matrimonio.',
+          shoot: 'Trova un uccello, un albero o una persona contro un cielo chiaro. Esponi per il cielo, così che diventino neri, e aspetta un contorno che sembri strano.',
+        },
+      ],
       about:
         'Fukase (1934-2012) veniva da una famiglia con uno studio fotografico nell’Hokkaido. Il libro Ravens uscì nel 1986 ed è spesso citato tra i migliori libri fotografici di sempre. Altre serie seguono la famiglia, un gatto e Yoko, a cui Fukase fu legato in matrimonio.',
       works: [
@@ -585,12 +697,20 @@ export const it: Messages = {
     },
     ishiuchi: {
       line: 'Abiti, pelle e stanze che ricordano le persone',
-      quiet: {
-        start: 'Un vestito. Prenditi il tuo tempo.',
-        question: 'Chi lo ha indossato?',
-        answer: 'L’immagine non lo dice, ma te lo lascia chiedere: la taglia, i fiorellini, le macchie. Il vestito viene da Hiroshima ed è sopravvissuto alla bomba atomica. È illuminato come una cosa preziosa, non come una prova.',
-        shoot: 'Fatti prestare un capo da una persona a cui vuoi bene. Stendilo su un lenzuolo bianco vicino a una finestra e fotografalo esattamente dall’alto, come se la persona fosse lì.',
-      },
+      quiet: [
+        {
+          start: 'Un vestito. Prenditi il tuo tempo.',
+          question: 'Chi lo ha indossato?',
+          answer: 'L’immagine non lo dice, ma te lo lascia chiedere: la taglia, i fiorellini, le macchie. Il vestito viene da Hiroshima ed è sopravvissuto alla bomba atomica. È illuminato come una cosa preziosa, non come una prova.',
+          shoot: 'Fatti prestare un capo da una persona a cui vuoi bene. Stendilo su un lenzuolo bianco vicino a una finestra e fotografalo esattamente dall’alto, come se la persona fosse lì.',
+        },
+        {
+          start: 'Un paio di sandali. Prenditi il tuo tempo.',
+          question: 'Sono un paio?',
+          answer: 'Stanno insieme come se lo fossero, ma una punta è rossa e l’altra pallida. L’immagine non lo spiega. Vengono da Hiroshima, e il titolo dà solo un numero e il nome di chi li ha donati.',
+          shoot: 'Fotografa un paio di scarpe che qualcuno ha portato per anni. Mettile su qualcosa di semplice, in una luce morbida, e cerca che cosa distingue la sinistra dalla destra.',
+        },
+      ],
       about:
         'Ishiuchi, classe 1947, passò l’infanzia a Yokosuka, un porto con una grande base americana, e cominciò dalle sue strade e da vecchi appartamenti. Poi vennero le cicatrici, gli oggetti di una madre e, dal 2007, gli abiti lasciati da persone che si trovavano a Hiroshima quando cadde la bomba. Nel 2014 arrivò il Premio Hasselblad.',
       works: [
@@ -620,12 +740,20 @@ export const it: Messages = {
     },
     hatakeyama: {
       line: 'Come modelliamo la terra, e come lei risponde',
-      quiet: {
-        start: 'Una baia. Prenditi il tuo tempo.',
-        question: 'Quando hai notato il tetto?',
-        answer: 'L’acqua è ferma e la luce è morbida, così all’inizio l’immagine sembra calma. Poi le assi diventano case. È Rikuzentakata, la città natale di Hatakeyama, sette settimane dopo lo tsunami del marzo 2011.',
-        shoot: 'Fotografa una cosa rotta come fotograferesti un panorama: da lontano, con la fotocamera dritta e una luce morbida. Lascia che gli altri scoprano piano piano che cos’è.',
-      },
+      quiet: [
+        {
+          start: 'Una baia. Prenditi il tuo tempo.',
+          question: 'Quando hai notato il tetto?',
+          answer: 'L’acqua è ferma e la luce è morbida, così all’inizio l’immagine sembra calma. Poi le assi diventano case. È Rikuzentakata, la città natale di Hatakeyama, sette settimane dopo lo tsunami del marzo 2011.',
+          shoot: 'Fotografa una cosa rotta come fotograferesti un panorama: da lontano, con la fotocamera dritta e una luce morbida. Lascia che gli altri scoprano piano piano che cos’è.',
+        },
+        {
+          start: 'Una riva d’inverno. Prenditi il tuo tempo.',
+          question: 'Che cosa c’era qui una volta?',
+          answer: 'Una pineta, circa settantamila alberi. Lo tsunami del 2011 ne lasciò in piedi uno. È la città natale di Hatakeyama, un anno dopo. La neve e l’acqua ferma non ne mostrano nulla: l’immagine ha bisogno del titolo e della tua memoria.',
+          shoot: 'Vai in un posto dove una volta c’era qualcosa: un negozio, un albero, una casa. Fotografa quello che c’è adesso, con calma e di fronte, e usa la data come titolo.',
+        },
+      ],
       about:
         'Hatakeyama, classe 1958, ha fotografato le cave di calcare e i cementifici del Giappone per Lime Works, e le esplosioni nelle cave per Blast. Dopo lo tsunami del 2011, una serie su Rikuzentakata segue la città nella perdita e nella ricostruzione.',
       works: [
@@ -655,12 +783,20 @@ export const it: Messages = {
     },
     shiga: {
       line: 'Scene notturne create con la gente del posto',
-      quiet: {
-        start: 'Una capanna sull’acqua, di notte. Prenditi il tuo tempo.',
-        question: 'Hai visto il volto?',
-        answer: 'Qualcuno è nell’acqua fino al mento e ti guarda. Il bagliore e la forma bianca attirano lo sguardo per primi: il volto arriva tardi, e allora tutta la scena cambia.',
-        shoot: 'Quando fa buio, chiedi a qualcuno di mettersi dove è facile non notarlo. Illumina con forza qualcos’altro e guarda quanto tempo serve per trovarlo.',
-      },
+      quiet: [
+        {
+          start: 'Una capanna sull’acqua, di notte. Prenditi il tuo tempo.',
+          question: 'Hai visto il volto?',
+          answer: 'Qualcuno è nell’acqua fino al mento e ti guarda. Il bagliore e la forma bianca attirano lo sguardo per primi: il volto arriva tardi, e allora tutta la scena cambia.',
+          shoot: 'Quando fa buio, chiedi a qualcuno di mettersi dove è facile non notarlo. Illumina con forza qualcos’altro e guarda quanto tempo serve per trovarlo.',
+        },
+        {
+          start: 'Due persone di notte. Prenditi il tuo tempo.',
+          question: 'Che cosa sta crescendo da loro?',
+          answer: 'Un albero sradicato, con le radici per aria. Il flash lo mostra duro e nitido, e il buio nasconde tutto ciò che potrebbe spiegarlo. Così una cosa vera sembra un sogno.',
+          shoot: 'Quando fa buio, chiedi a qualcuno di stare all’aperto con qualcosa di grande: un ramo, un lenzuolo, una scala. Usa il flash e lascia che il resto del mondo diventi nero.',
+        },
+      ],
       about:
         'Shiga, classe 1980, scelse di vivere a Kitakama, un piccolo villaggio sulla costa di Miyagi, per fotografarne le feste e creare immagini strane insieme al vicinato. Lo tsunami del 2011 colpì il villaggio. La serie Rasen Kaigan, «costa a spirale», contiene entrambi i tempi, prima e dopo.',
       works: [

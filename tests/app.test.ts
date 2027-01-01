@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { freshData, parseData } from '../src/data';
 import { embedFor } from '../src/embed';
-import { DAYS, GUIDES, guideFor } from '../src/guides';
+import { DAYS, GUIDES, guideFor, turnFor } from '../src/guides';
 import { photosIn } from '../src/photo';
 import { LANGUAGE_IDS, resolveLanguage, TEXTS } from '../src/i18n';
 
@@ -51,11 +51,14 @@ it('guides have usable, different links', () => {
     expect(g.links.every((l) => /^https:/.test(l.url) && new URL(l.url).href === l.url), g.id).toBe(true);
     expect(new Set(g.links.map((l) => l.url)).size).toBe(g.links.length);
     // Looking never means leaving the app. A photo on its own needs its shape, so the page doesn't jump.
-    const quiet: { url: string; ratio?: number } = g.quiet;
-    expect(new URL(quiet.url).href, g.id).toBe(quiet.url);
-    const kind = embedFor(quiet.url)?.kind;
-    expect(kind, g.id).toBeDefined();
-    expect(Boolean(quiet.ratio), g.id).toBe(kind !== 'page');
+    const openings: readonly { url: string; ratio?: number }[] = g.quiet;
+    expect(new Set(openings.map((q) => q.url)).size, g.id).toBe(2);
+    for (const quiet of openings) {
+      expect(new URL(quiet.url).href, g.id).toBe(quiet.url);
+      const kind = embedFor(quiet.url)?.kind;
+      expect(kind, g.id).toBeDefined();
+      expect(Boolean(quiet.ratio), g.id).toBe(kind !== 'page');
+    }
   }
 });
 
@@ -70,6 +73,17 @@ describe('photographer for today', () => {
   it('changes at midnight and not before', () => {
     expect(on(5, 0)).toBe(on(5, 23));
     expect(on(6, 0)).not.toBe(on(5, 23));
+  });
+  it('brings everyone back with their other photograph, and then the first again', () => {
+    for (let day = 1; day <= GUIDES.length; day++) {
+      const [now, next, later] = [0, 1, 2].map((round) => {
+        const date = new Date(2027, 0, day + round * GUIDES.length, 12);
+        return `${guideFor(date).id} ${turnFor(guideFor(date), date)}`;
+      });
+      expect(next).not.toBe(now);
+      expect(next.split(' ')[0]).toBe(now.split(' ')[0]);
+      expect(later).toBe(now);
+    }
   });
   it('never stays in one group two days running', () => {
     const groups = DAYS.map((id) => GUIDES.find((g) => g.id === id)!.group);
@@ -88,7 +102,10 @@ describe('languages', () => {
   it.each(LANGUAGE_IDS)('%s has every text', (id) => {
     expect(shape(TEXTS[id])).toEqual(shape(TEXTS.en));
     expect(words(TEXTS[id]).filter((w) => !w.trim())).toEqual([]);
-    for (const g of GUIDES) expect(TEXTS[id].guides[g.id].works, g.id).toHaveLength(g.links.length);
+    for (const g of GUIDES) {
+      expect(TEXTS[id].guides[g.id].works, g.id).toHaveLength(g.links.length);
+      expect(TEXTS[id].guides[g.id].quiet, g.id).toHaveLength(g.quiet.length);
+    }
   });
   it.each(LANGUAGE_IDS.filter((x) => x !== 'en'))('%s is translated throughout', (id) => {
     const theirs = words(TEXTS[id]);
