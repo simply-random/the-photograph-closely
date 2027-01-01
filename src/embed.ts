@@ -5,18 +5,6 @@ export interface Embed {
   kind: 'feed' | 'post' | 'photo';
 }
 
-/** A web address, or null. Only ordinary web links are allowed, never scripts or files. */
-export function webLink(text: string): string | null {
-  const s = text.trim();
-  if (!s || /\s/.test(s)) return null;
-  try {
-    const url = new URL(/^[a-z][a-z\d+.-]*:/i.test(s) ? s : `https://${s}`);
-    return /^https?:$/.test(url.protocol) && url.hostname.includes('.') ? url.href : null;
-  } catch {
-    return null;
-  }
-}
-
 const host = (url: URL): string => url.hostname.replace(/^(www|m)\./, '');
 
 /** Short name of the site a link goes to. */

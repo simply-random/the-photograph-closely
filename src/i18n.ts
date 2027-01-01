@@ -50,5 +50,4 @@ export function t(key: keyof Messages['ui'], values?: Record<string, string>): s
   const text = TEXTS[current].ui[key];
   return values ? text.replace(/\{(\w+)\}/g, (whole, name: string) => values[name] ?? whole) : text;
 }
-export const questions = (): string[] => TEXTS[current].questions;
 export const guideText = (id: GuideId): GuideText => TEXTS[current].guides[id];

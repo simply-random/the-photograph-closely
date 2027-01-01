@@ -7,25 +7,19 @@ export const it: Messages = {
     'group.street': 'Strada, messa in scena e tempo',
     'group.everyday': 'Luce e vita quotidiana',
     'group.color': 'Colore e mestiere',
-    'group.own': 'Aggiunti da te',
-    add: 'Aggiungi fotografo',
     done: 'Esercizio fatto',
     hasNotes: 'Con note',
     footer: 'I disegni sono nostri. Le fotografie appartengono ai loro autori e sono mostrate dai siti che le ospitano.',
     rights: '© 2026 The Photograph, Closely. Tutti i diritti riservati.',
     damaged: 'Non è stato possibile leggere le note salvate. Sono state messe da parte su questo dispositivo e l’app è ripartita da zero.',
     saveFailed: 'Le tue modifiche non vengono salvate. Lo spazio di archiviazione di questo browser è pieno o disattivato.',
-    removed: 'Hai rimosso {name}',
-    undo: 'Annulla',
     close: 'Chiudi',
     cancel: 'Annulla',
 
     look: 'Guarda',
     choose: 'Che cosa guardare',
     looked: 'Ho guardato. Che cosa dovrei notare?',
-    noLinks: 'Ancora nessun link. Modifica questa scheda per aggiungerne.',
     lookFor: 'Fai caso a',
-    ask: 'Da chiedere a ogni foto',
     try: 'Prova: {title}',
     tried: 'L’ho fatto',
     notes: 'Le tue note',
@@ -41,19 +35,23 @@ export const it: Messages = {
     seeSite: 'Vedi il sito',
     opens: 'Si apre {site}. Poi torna qui.',
     nude: 'Contiene immagini di nudo.',
-    'kind.feed': 'Post di Instagram',
-    'kind.post': 'Un post di Instagram',
-    'kind.photo': 'Foto di Flickr',
 
-    edit: 'Modifica',
-    editTitle: 'Modifica fotografo',
-    name: 'Nome',
-    links: 'Link, uno per riga',
-    linksHint: 'Qui si possono mostrare profili e post di Instagram e singole foto di Flickr. Gli altri link si aprono nel browser.',
-    noName: 'Inserisci un nome.',
-    badLink: '«{link}» non è un link web. Metti un link per riga.',
-    save: 'Salva',
-    remove: 'Rimuovi fotografo',
+    'quiet.look': 'Guarda',
+    'quiet.looked': 'Ho guardato',
+    'quiet.tell': 'Dimmelo',
+    'quiet.again': 'Guarda di nuovo',
+    'quiet.add': 'Aggiungi la tua foto',
+    'quiet.stays': 'Resta su questo dispositivo.',
+    'quiet.beside': 'Vedi la tua accanto',
+    'quiet.eye': 'Dove va per primo il tuo sguardo in ciascuna?',
+    'quiet.another': 'Prova un’altra foto',
+    'quiet.remove': 'Rimuovi la tua',
+    'quiet.you': 'Tu',
+    'quiet.yours': 'La tua fotografia',
+    'quiet.bad': 'Non è stato possibile aprire il file come foto. Provane un altro.',
+    'quiet.notSaved': 'Non è stato possibile salvare la tua foto. La memoria di questo browser è piena o disattivata.',
+    'quiet.notRemoved': 'Non è stato possibile rimuovere la tua foto. Riprova.',
+    'quiet.more': 'Altre immagini, guida e note',
 
     settings: 'Impostazioni',
     language: 'Lingua',
@@ -62,27 +60,26 @@ export const it: Messages = {
     light: 'Chiaro',
     dark: 'Scuro',
     backup: 'Backup',
-    backupHint: 'Le tue note e i fotografi che aggiungi restano solo su questo dispositivo. Salva un backup per trasferirli o tenerli al sicuro.',
+    backupHint: 'Le tue note e le tue foto restano solo su questo dispositivo. Salva un backup per trasferirle o tenerle al sicuro.',
     backupSave: 'Salva un backup',
     backupRestore: 'Ripristina un backup',
     backupBad: 'Quel file non è un backup di questa app. Non è stato modificato nulla.',
-    backupAsk: 'Questa operazione sostituisce tutte le note e i fotografi aggiunti su questo dispositivo.',
+    backupAsk: 'Questa operazione sostituisce tutte le note e le foto su questo dispositivo.',
     replace: 'Sostituisci',
     restored: 'Backup ripristinato.',
     privacy: 'Privacy',
     privacyText:
       'Nessun account, pubblicità o tracciamento. Da Instagram o Flickr non si carica nulla finché non tocchi per mostrarlo. Da quel momento il sito può vedere la tua visita, come se l’avessi aperto tu.',
   },
-  questions: [
-    'Da dove viene la luce, e quanto è dura?',
-    'Da che distanza è stata scattata la foto, e a che altezza era la fotocamera?',
-    'Che cosa è nitido, che cosa non lo è, e dove va per primo il tuo sguardo?',
-    'Che cosa è rimasto fuori dall’inquadratura?',
-    'Perché questo momento, e non un secondo dopo?',
-  ],
   guides: {
     moriyama: {
       line: 'Strade in un bianco e nero duro, riprese in movimento',
+      quiet: {
+        start: 'Un cane randagio. Prenditi il tuo tempo.',
+        question: 'Passeresti accanto a questo cane?',
+        answer: 'La fotocamera è bassa, quasi all’altezza del cane, e così vi trovate faccia a faccia. Il pelo è quasi nero pieno, e la mente completa il resto.',
+        shoot: 'Accovacciati finché non sei all’altezza del soggetto. Fotografalo con una luce dura, passa al bianco e nero e alza il contrasto finché le ombre si chiudono.',
+      },
       about:
         'Moriyama gira per la città con una compatta e fotografa in fretta, un’immagine dopo l’altra. Alla fine degli anni Sessanta la rivista Provoke ne rese famoso lo stile ruvido, mosso e sfocato: «are, bure, boke».',
       works: [
@@ -113,6 +110,12 @@ export const it: Messages = {
     },
     araki: {
       line: 'La vita come diario fotografico: Tokyo, fiori, persone vicine',
+      quiet: {
+        start: 'Un mazzo di fiori. Prenditi il tuo tempo.',
+        question: 'Quali di questi colori troveresti in un giardino?',
+        answer: 'Alcuni sembrano vernice. Sul nero non c’è altro da guardare: il colore diventa il soggetto e i fiori lo portano soltanto.',
+        shoot: 'Metti dei fiori davanti a qualcosa di nero. Illuminali da vicino e riempi l’inquadratura di colore.',
+      },
       about:
         'Nel 1971 Araki pubblicò Sentimental Journey, un piccolo libro di foto della luna di miele, e da allora tratta la fotografia come un diario. Gran parte dell’opera è esplicita, e il modo in cui Araki lavorava con le persone in posa è stato criticato pubblicamente. Questa guida si ferma ai fiori e al diario.',
       works: [
@@ -143,6 +146,12 @@ export const it: Messages = {
     },
     hosoe: {
       line: 'Fotografie messe in scena come a teatro, con danzatori e scrittori',
+      quiet: {
+        start: 'Una figura che corre. Prenditi il tuo tempo.',
+        question: 'È una persona o una creatura?',
+        answer: 'È il danzatore Tatsumi Hijikata. Contro il cielo chiaro non c’è un volto, solo una forma, e la mente decide che cos’è.',
+        shoot: 'Chiedi a qualcuno di muoversi con il cielo chiaro alle spalle. Accovacciati e scurisci l’immagine finché resta solo la forma.',
+      },
       about:
         'Hosoe contribuì a fondare il gruppo di fotografi VIVO nel 1959 e creò immagini insieme a chi si esibiva davanti all’obiettivo. Ordeal by Roses nacque con lo scrittore Yukio Mishima. Kamaitachi fu realizzato in campagna con il danzatore Tatsumi Hijikata.',
       works: [
@@ -173,6 +182,12 @@ export const it: Messages = {
     },
     sugimoto: {
       line: 'Mare, cinema e tempo, su pellicola di grande formato',
+      quiet: {
+        start: 'Tre fotografie del mare. Comincia dalla prima.',
+        question: 'Che cosa c’è da vedere quando non c’è quasi nulla?',
+        answer: 'Una linea nel mezzo. Il resto è luce e aria. Le altre due hanno la stessa inquadratura, quindi vedi solo ciò che è cambiato.',
+        shoot: 'Scegli una veduta. Metti l’orizzonte esattamente a metà e fotografala allo stesso modo in tre ore diverse.',
+      },
       about:
         'Sugimoto lavora per lunghe serie, ognuna costruita su una regola semplice. Seascapes mette l’orizzonte a metà altezza dell’inquadratura, ogni volta. In Theaters l’esposizione dura quanto il film proiettato.',
       works: [
@@ -206,6 +221,12 @@ export const it: Messages = {
     },
     kawauchi: {
       line: 'Piccole cose in una luce limpida e pallida',
+      quiet: {
+        start: 'Una foglia. Prenditi il tuo tempo.',
+        question: 'Quanto di questa immagine è nitido?',
+        answer: 'La goccia e un po’ della foglia intorno. Tutto il resto è morbido, e così una cosa minuscola diventa il mondo intero.',
+        shoot: 'Trova qualcosa di più piccolo di una moneta. Avvicinati finché la fotocamera riesce a mettere a fuoco e lascia morbido il resto.',
+      },
       about:
         'Kawauchi raggiunse la notorietà nel 2001 con libri come Utatane, per lo più foto quadrate scattate con una Rolleiflex. Illuminance, del 2011, raccoglie quindici anni di lavoro. Le cose comuni stanno una accanto all’altra e si trasformano a vicenda.',
       works: [
@@ -236,6 +257,12 @@ export const it: Messages = {
     },
     hamada: {
       line: 'Vita quotidiana in una luce morbida, con spazio intorno',
+      quiet: {
+        start: 'Un parco in primavera. Prenditi il tuo tempo.',
+        question: 'I bambini sono minuscoli. Perché li hai trovati così in fretta?',
+        answer: 'Nulla li tocca. Con l’erba libera tutt’intorno, due piccole figure sono impossibili da non vedere.',
+        shoot: 'Chiedi a qualcuno se puoi fotografarlo. Allontanati finché la persona sembra piccola e aspetta che nulla tocchi il suo contorno.',
+      },
       about:
         'Hamada deve la sua notorietà alle fotografie di due bambini che crescono, pubblicate nel 2012 nel libro Haru and Mina. Molte delle foto su Flickr hanno il tag Pentax 67II, una fotocamera a pellicola di medio formato.',
       works: [
@@ -275,6 +302,12 @@ export const it: Messages = {
     },
     kawashima: {
       line: 'Ritratti vicini e caldi che non chiedono mai una posa',
+      quiet: {
+        start: 'Un ritratto. Prenditi il tuo tempo.',
+        question: 'Che cosa fa la luce al volto?',
+        answer: 'Metà è in ombra, e una linea scura attraversa una guancia. La luce irregolare fa pensare a un vero pomeriggio, non a uno studio.',
+        shoot: 'Chiedi a una persona amica di sedersi vicino a una finestra soleggiata. Aspetta che un’ombra le attraversi il viso, poi scatta.',
+      },
       about:
         'Kawashima ha passato un anno a fotografare una bambina piccola sull’isola di Sado, attraverso tutte e quattro le stagioni. Il libro, Mirai-chan, è uscito nel 2011 ed è diventato un bestseller in Giappone.',
       works: [
@@ -301,6 +334,12 @@ export const it: Messages = {
     },
     okuyama: {
       line: 'Infiltrazioni di luce, sfocature ed emozione, tra arte e cinema',
+      quiet: {
+        start: 'Trova l’immagine con più luce. Resta con quella.',
+        question: 'Che cosa ha portato via la luce?',
+        answer: 'Quello che manca, cominci a immaginarlo. Così l’immagine sembra più un ricordo che un documento.',
+        shoot: 'Fotografa qualcuno davanti a una finestra luminosa o a una lampada. Lascia che la luce trabocchi invece di correggerla.',
+      },
       about:
         'Okuyama nasce a Tokyo nel 1991 e si dedica sia alla fotografia sia alla regia cinematografica. Il libro Bacon Ice Cream ha vinto il Kodansha Publishing Culture Award per la fotografia nel 2016.',
       works: [
@@ -330,6 +369,12 @@ export const it: Messages = {
     },
     ninagawa: {
       line: 'Fiori e fantasia con il colore al massimo',
+      quiet: {
+        start: 'Una notte piena di fiori. Prenditi il tuo tempo.',
+        question: 'Che cosa illumina i fiori?',
+        answer: 'Qualcosa di vicino, molto più forte del piccolo cerchio freddo nel cielo. Sul nero, il rosa non ha rivali.',
+        shoot: 'Quando fa buio, trova un albero o una pianta sotto un lampione. Riempi l’inquadratura e lascia che il cielo diventi nero.',
+      },
       about:
         'Ninagawa si dedica alla fotografia e alla regia cinematografica, e ha vinto il Premio Kimura Ihei. Le sue immagini hanno riempito più di 120 libri, oltre a intere stanze di colore e luce.',
       works: [
@@ -359,6 +404,12 @@ export const it: Messages = {
     },
     yamamoto: {
       line: 'Stampe minuscole, virate e consumate, fatte per essere tenute in mano',
+      quiet: {
+        start: 'Scimmie nella neve. Prenditi il tuo tempo.',
+        question: 'Dove finisce la terra e dove comincia il cielo?',
+        answer: 'Da nessuna parte: c’è solo neve. Senza orizzonte, le scimmie diventano segni sulla carta, quasi una scrittura a mano.',
+        shoot: 'Guarda dall’alto qualcosa di chiaro: neve, sabbia, il piano di un tavolo. Lascia che piccole cose scure vi si spargano e non mostrare i bordi.',
+      },
       about:
         'Yamamoto ha studiato pittura prima della fotografia. Le stampe sono spesso più piccole di una mano, virate con il tè, dipinte, sgualcite o strappate, ed esposte a gruppi lungo una parete. Tra i lavori più recenti ci sono ambrotipi, immagini uniche su vetro.',
       works: [

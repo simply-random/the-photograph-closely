@@ -7,25 +7,19 @@ export const de: Messages = {
     'group.street': 'Straße, Inszenierung und Zeit',
     'group.everyday': 'Licht und Alltag',
     'group.color': 'Farbe und Handwerk',
-    'group.own': 'Von dir hinzugefügt',
-    add: 'Fotograf:in hinzufügen',
     done: 'Übung gemacht',
     hasNotes: 'Mit Notizen',
     footer: 'Die Zeichnungen sind von uns. Die Fotos gehören denen, die sie gemacht haben, und werden von den Websites gezeigt, auf denen sie liegen.',
     rights: '© 2026 The Photograph, Closely. Alle Rechte vorbehalten.',
     damaged: 'Deine gespeicherten Notizen konnten nicht gelesen werden. Sie wurden auf diesem Gerät beiseitegelegt, und die App hat neu angefangen.',
     saveFailed: 'Deine Änderungen werden nicht gespeichert. Der Speicher dieses Browsers ist voll oder ausgeschaltet.',
-    removed: '{name} entfernt',
-    undo: 'Rückgängig',
     close: 'Schließen',
     cancel: 'Abbrechen',
 
     look: 'Schauen',
     choose: 'Was du dir ansehen kannst',
     looked: 'Ich habe hingeschaut. Was sollte mir auffallen?',
-    noLinks: 'Noch keine Links. Bearbeite diesen Eintrag, um welche hinzuzufügen.',
     lookFor: 'Achte auf',
-    ask: 'Fragen an jedes Foto',
     try: 'Probier es aus: {title}',
     tried: 'Habe ich gemacht',
     notes: 'Deine Notizen',
@@ -41,19 +35,23 @@ export const de: Messages = {
     seeSite: 'Website ansehen',
     opens: 'Öffnet {site}. Komm danach hierher zurück.',
     nude: 'Enthält Aktfotos.',
-    'kind.feed': 'Instagram-Beiträge',
-    'kind.post': 'Instagram-Beitrag',
-    'kind.photo': 'Flickr-Foto',
 
-    edit: 'Bearbeiten',
-    editTitle: 'Fotograf:in bearbeiten',
-    name: 'Name',
-    links: 'Links, einer pro Zeile',
-    linksHint: 'Instagram-Profile und -Beiträge sowie einzelne Flickr-Fotos können hier angezeigt werden. Andere Links öffnen sich im Browser.',
-    noName: 'Gib einen Namen ein.',
-    badLink: '„{link}“ ist kein Weblink. Schreib in jede Zeile einen Link.',
-    save: 'Speichern',
-    remove: 'Fotograf:in entfernen',
+    'quiet.look': 'Ansehen',
+    'quiet.looked': 'Ich habe hingeschaut',
+    'quiet.tell': 'Sag es mir',
+    'quiet.again': 'Noch einmal ansehen',
+    'quiet.add': 'Dein Foto hinzufügen',
+    'quiet.stays': 'Es bleibt auf diesem Gerät.',
+    'quiet.beside': 'Deins daneben ansehen',
+    'quiet.eye': 'Wohin geht dein Blick in beiden zuerst?',
+    'quiet.another': 'Anderes Foto versuchen',
+    'quiet.remove': 'Deins entfernen',
+    'quiet.you': 'Du',
+    'quiet.yours': 'Dein Foto',
+    'quiet.bad': 'Diese Datei ließ sich nicht als Foto öffnen. Versuch es mit einer anderen.',
+    'quiet.notSaved': 'Dein Foto konnte nicht gespeichert werden. Der Speicher dieses Browsers ist voll oder ausgeschaltet.',
+    'quiet.notRemoved': 'Dein Foto konnte nicht entfernt werden. Versuch es noch einmal.',
+    'quiet.more': 'Mehr Bilder, Anleitung und Notizen',
 
     settings: 'Einstellungen',
     language: 'Sprache',
@@ -62,27 +60,26 @@ export const de: Messages = {
     light: 'Hell',
     dark: 'Dunkel',
     backup: 'Sicherung',
-    backupHint: 'Deine Notizen und die Namen, die du hinzugefügt hast, liegen nur auf diesem Gerät. Speichere eine Sicherung, um sie mitzunehmen oder gut aufzubewahren.',
+    backupHint: 'Deine Notizen und Fotos liegen nur auf diesem Gerät. Speichere eine Sicherung, um sie mitzunehmen oder gut aufzubewahren.',
     backupSave: 'Sicherung speichern',
     backupRestore: 'Sicherung laden',
     backupBad: 'Diese Datei ist keine Sicherung aus dieser App. Es wurde nichts geändert.',
-    backupAsk: 'Das ersetzt alle Notizen und hinzugefügten Namen auf diesem Gerät.',
+    backupAsk: 'Das ersetzt alle Notizen und Fotos auf diesem Gerät.',
     replace: 'Ersetzen',
     restored: 'Sicherung wiederhergestellt.',
     privacy: 'Datenschutz',
     privacyText:
       'Kein Konto, keine Werbung, kein Tracking. Von Instagram oder Flickr wird nichts geladen, bis du auf Anzeigen tippst. Danach kann die Website deinen Besuch sehen, als hättest du sie selbst geöffnet.',
   },
-  questions: [
-    'Woher kommt das Licht, und wie hart ist es?',
-    'Aus welcher Entfernung wurde fotografiert, und auf welcher Höhe war die Kamera?',
-    'Was ist scharf, was nicht, und wohin geht dein Blick zuerst?',
-    'Was wurde aus dem Bild weggelassen?',
-    'Warum dieser Moment und nicht eine Sekunde später?',
-  ],
   guides: {
     moriyama: {
       line: 'Straßen in hartem Schwarzweiß, im Gehen aufgenommen',
+      quiet: {
+        start: 'Ein streunender Hund. Lass dir Zeit.',
+        question: 'Würdest du an diesem Hund vorbeigehen?',
+        answer: 'Die Kamera ist tief, fast auf Höhe des Hundes, und so steht ihr euch gegenüber. Das Fell ist beinahe reines Schwarz, den Rest ergänzt dein Kopf.',
+        shoot: 'Geh in die Hocke, bis du so tief bist wie dein Motiv. Fotografiere es in hartem Licht, mach das Bild schwarz-weiß und erhöhe den Kontrast, bis die Schatten zulaufen.',
+      },
       about:
         'Moriyama geht mit einer Kompaktkamera durch die Stadt und fotografiert schnell, ein Bild nach dem anderen. Ende der 1960er-Jahre machte die Zeitschrift Provoke ihren rauen, verwischten, unscharfen Look berühmt: „are, bure, boke“.',
       works: [
@@ -113,6 +110,12 @@ export const de: Messages = {
     },
     araki: {
       line: 'Das Leben als fotografisches Tagebuch: Tokio, Blumen, vertraute Menschen',
+      quiet: {
+        start: 'Ein Blumenstrauß. Lass dir Zeit.',
+        question: 'Welche dieser Farben würdest du in einem Garten finden?',
+        answer: 'Manche sehen aus wie aufgemalt. Vor Schwarz kann der Blick nirgendwo anders hin. So wird die Farbe zum Motiv, und die Blumen tragen sie nur.',
+        shoot: 'Stell Blumen vor etwas Schwarzes. Beleuchte sie aus der Nähe und füll das ganze Bild mit Farbe.',
+      },
       about:
         'Araki veröffentlichte 1971 Sentimental Journey, ein kleines Buch mit Bildern von der Hochzeitsreise, und behandelt die Fotografie seitdem wie ein Tagebuch. Ein großer Teil des Werks ist sexuell explizit, und Arakis Umgang mit Modellen wurde öffentlich kritisiert. Diese Anleitung bleibt bei den Blumen und beim Tagebuch.',
       works: [
@@ -143,6 +146,12 @@ export const de: Messages = {
     },
     hosoe: {
       line: 'Fotos, inszeniert wie Theater, mit Menschen aus Tanz und Literatur',
+      quiet: {
+        start: 'Eine Gestalt, die rennt. Lass dir Zeit.',
+        question: 'Ist das ein Mensch oder ein Wesen?',
+        answer: 'Es ist der Tänzer Tatsumi Hijikata. Vor dem hellen Himmel gibt es kein Gesicht, nur eine Form. Was sie ist, entscheidet dein Kopf.',
+        shoot: 'Bitte jemanden, sich vor dem hellen Himmel zu bewegen. Geh in die Hocke und mach das Bild dunkler, bis nur noch die Form übrig ist.',
+      },
       about:
         'Hosoe gründete 1959 die Fotogruppe VIVO mit und machte Bilder gemeinsam mit Darstellenden. Ordeal by Roses entstand mit dem Schriftsteller Yukio Mishima. Kamaitachi entstand auf dem Land mit dem Tänzer Tatsumi Hijikata.',
       works: [
@@ -173,6 +182,12 @@ export const de: Messages = {
     },
     sugimoto: {
       line: 'Meer, Kino und Zeit, auf Großformatfilm',
+      quiet: {
+        start: 'Drei Fotos vom Meer. Fang mit dem ersten an.',
+        question: 'Was gibt es zu sehen, wenn fast nichts da ist?',
+        answer: 'Eine Linie in der Mitte. Der Rest ist Licht und Luft. Die beiden anderen haben denselben Ausschnitt, deshalb siehst du nur, was sich geändert hat.',
+        shoot: 'Such dir eine Aussicht. Leg den Horizont genau in die Mitte und fotografiere sie zu drei verschiedenen Uhrzeiten auf dieselbe Weise.',
+      },
       about:
         'Sugimoto arbeitet in langen Serien, und jede folgt einer einfachen Regel. In den Seascapes liegt der Horizont jedes Mal auf halber Bildhöhe. Bei Theaters dauert die Belichtung so lange wie der Film, der gerade läuft.',
       works: [
@@ -206,6 +221,12 @@ export const de: Messages = {
     },
     kawauchi: {
       line: 'Kleine Dinge in klarem, hellem Licht',
+      quiet: {
+        start: 'Ein Blatt. Lass dir Zeit.',
+        question: 'Wie viel von diesem Bild ist scharf?',
+        answer: 'Der Tropfen und ein wenig vom Blatt ringsum. Alles andere ist weich, und so wird etwas Winziges zur ganzen Welt.',
+        shoot: 'Such etwas, das kleiner ist als eine Münze. Geh so nah heran, wie deine Kamera scharf stellen kann, und lass den Rest weich.',
+      },
       about:
         'Kawauchi wurde 2001 mit Büchern wie Utatane bekannt, mit überwiegend quadratischen Bildern, aufgenommen mit einer Rolleiflex. Illuminance von 2011 versammelt Arbeiten aus fünfzehn Jahren. Gewöhnliche Dinge stehen nebeneinander und verändern sich gegenseitig.',
       works: [
@@ -236,6 +257,12 @@ export const de: Messages = {
     },
     hamada: {
       line: 'Alltag in weichem Licht, mit viel Raum drumherum',
+      quiet: {
+        start: 'Ein Park im Frühling. Lass dir Zeit.',
+        question: 'Die Kinder sind winzig. Warum hast du sie so schnell gefunden?',
+        answer: 'Nichts berührt sie. Mit freier Wiese ringsum sind zwei kleine Figuren nicht zu übersehen.',
+        shoot: 'Frag jemanden, ob du ein Foto machen darfst. Geh zurück, bis die Person klein wirkt, und warte, bis nichts ihren Umriss berührt.',
+      },
       about:
         'Hamada wurde mit Fotos von zwei Kindern bekannt, die heranwachsen; 2012 erschienen sie als Buch Haru and Mina. Viele der Bilder auf Flickr tragen den Tag Pentax 67II, eine analoge Mittelformatkamera.',
       works: [
@@ -275,6 +302,12 @@ export const de: Messages = {
     },
     kawashima: {
       line: 'Nahe, warme Porträts, die nie eine Pose verlangen',
+      quiet: {
+        start: 'Ein Porträt. Lass dir Zeit.',
+        question: 'Was macht das Licht mit dem Gesicht?',
+        answer: 'Die Hälfte liegt im Schatten, und eine dunkle Linie läuft über eine Wange. Das ungleichmäßige Licht wirkt wie ein echter Nachmittag, nicht wie ein Studio.',
+        shoot: 'Bitte jemanden aus deinem Freundeskreis an ein sonniges Fenster. Warte, bis ein Schatten über das Gesicht fällt, und drück dann ab.',
+      },
       about:
         'Kawashima fotografierte ein Jahr lang ein kleines Mädchen auf der Insel Sado, durch alle vier Jahreszeiten. Das Buch Mirai-chan erschien 2011 und wurde in Japan zum Bestseller.',
       works: [
@@ -301,6 +334,12 @@ export const de: Messages = {
     },
     okuyama: {
       line: 'Lichtlecks, Unschärfe und Gefühl, zwischen Kunst und Film',
+      quiet: {
+        start: 'Such das Bild mit dem meisten Licht. Bleib bei diesem einen.',
+        question: 'Was hat das Licht verschwinden lassen?',
+        answer: 'Was fehlt, beginnst du dir vorzustellen. Deshalb wirkt das Bild eher wie eine Erinnerung als wie ein Beleg.',
+        shoot: 'Fotografiere jemanden vor einem hellen Fenster oder einer Lampe. Lass das Licht überlaufen, statt es zu korrigieren.',
+      },
       about:
         'Okuyama, 1991 in Tokio geboren, fotografiert und führt auch Filmregie. Das Buch Bacon Ice Cream gewann 2016 den Kodansha Publishing Culture Award für Fotografie.',
       works: [
@@ -330,6 +369,12 @@ export const de: Messages = {
     },
     ninagawa: {
       line: 'Blumen und Fantasie, die Farbe voll aufgedreht',
+      quiet: {
+        start: 'Eine Nacht voller Blüten. Lass dir Zeit.',
+        question: 'Was beleuchtet die Blüten?',
+        answer: 'Etwas in der Nähe, viel stärker als der kleine, kalte Kreis am Himmel. Vor Schwarz hat das Rosa keine Konkurrenz.',
+        shoot: 'Such nach Einbruch der Dunkelheit einen Baum oder eine Pflanze unter einer Straßenlaterne. Füll das Bild damit und lass den Himmel schwarz werden.',
+      },
       about:
         'Ninagawa fotografiert, führt Filmregie und wurde mit dem Kimura-Ihei-Preis ausgezeichnet. Die Bilder füllen mehr als 120 Bücher und dazu ganze Räume aus Farbe und Licht.',
       works: [
@@ -359,6 +404,12 @@ export const de: Messages = {
     },
     yamamoto: {
       line: 'Winzige Abzüge, getont und abgegriffen, für die Hand gemacht',
+      quiet: {
+        start: 'Affen im Schnee. Lass dir Zeit.',
+        question: 'Wo endet der Boden, und wo beginnt der Himmel?',
+        answer: 'Nirgends: Da ist nur Schnee. Ohne Horizont werden die Affen zu Zeichen auf Papier, fast wie Handschrift.',
+        shoot: 'Schau von oben auf etwas Helles: Schnee, Sand, eine Tischplatte. Lass kleine dunkle Dinge darauf verstreut liegen und zeig die Ränder nicht.',
+      },
       about:
         'Yamamoto studierte vor der Fotografie Malerei. Die Abzüge sind oft kleiner als eine Hand, mit Tee getont, bemalt, geknickt oder eingerissen und hängen in Gruppen über eine Wand verteilt. Zu den neueren Arbeiten gehören Ambrotypien, Einzelstücke auf Glas.',
       works: [

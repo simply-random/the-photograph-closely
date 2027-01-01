@@ -1,12 +1,12 @@
 import { useEffect, useState, type Ref } from 'react';
-import type { Data, Own } from './data';
+import type { Data } from './data';
 import { Drawing } from './Drawing';
 import { embedFor, siteOf, type Site } from './embed';
 import { namesIn, type GUIDES, type Link } from './guides';
-import { guideText, language, questions, t } from './i18n';
+import { guideText, language, t } from './i18n';
 import type { Change } from './store';
 
-function useOnline(): boolean {
+export function useOnline(): boolean {
   const [online, setOnline] = useState(navigator.onLine);
   useEffect(() => {
     const on = () => setOnline(navigator.onLine);
@@ -22,28 +22,22 @@ function useOnline(): boolean {
 
 interface Props {
   heading: Ref<HTMLHeadingElement>;
-  guide: (typeof GUIDES)[number] | null;
-  own: Own | null;
+  guide: (typeof GUIDES)[number];
   data: Data;
   change: (c: Change) => void;
   allowed: Site[];
   allow: (site: Site) => void;
-  onEdit: () => void;
 }
 
 type Work = Link & { title: string; notice?: string };
-const ownWork = (url: string): Work => {
-  const e = embedFor(url);
-  return { url, title: e ? t(`kind.${e.kind}`) : siteOf(url) };
-};
 
-export function Person({ heading, guide, own, data, change, allowed, allow, onEdit }: Props) {
-  const id = (guide ?? own)!.id;
-  const text = guide && guideText(guide.id);
-  const [name, other] = guide ? namesIn(guide, language()) : [own!.name];
-  const works: Work[] = guide ? guide.links.map((l, i) => ({ ...l, ...text!.works[i] })) : own!.links.map(ownWork);
+export function Person({ heading, guide, data, change, allowed, allow }: Props) {
+  const id = guide.id;
+  const text = guideText(id);
+  const [name, other] = namesIn(guide, language());
+  const works: Work[] = guide.links.map((l, i) => ({ ...l, ...text.works[i] }));
   const [at, setAt] = useState(0);
-  const work = works[Math.min(at, works.length - 1)];
+  const work = works[at];
   const tried = data.tried.includes(id);
 
   return (
@@ -52,67 +46,54 @@ export function Person({ heading, guide, own, data, change, allowed, allow, onEd
         <h1 ref={heading} tabIndex={-1}>
           {name}
         </h1>
-        {other && <p lang={other === guide?.name ? 'en' : 'ja'}>{other}</p>}
-        {own && (
-          <button type="button" onClick={onEdit}>
-            {t('edit')}
-          </button>
-        )}
+        {other && <p lang={other === guide.name ? 'en' : 'ja'}>{other}</p>}
       </div>
 
       <section className="look" aria-label={t('look')}>
-        {work ? (
-          <>
-            <Stage key={work.url} id={id} work={work} name={name} allowed={allowed} allow={allow} />
-            {works.length > 1 && (
-              <div className="works" role="group" aria-label={t('choose')}>
-                {works.map((w, i) => (
-                  <button key={w.url} type="button" aria-pressed={w.url === work.url} onClick={() => setAt(i)}>
-                    {w.title}
-                  </button>
-                ))}
-              </div>
-            )}
-            {work.notice && (
-              <details key={`n${work.url}`}>
-                <summary>{t('looked')}</summary>
-                <p>{work.notice}</p>
-              </details>
-            )}
-          </>
-        ) : (
-          <p className="soft">{t('noLinks')}</p>
+        <Stage key={work.url} id={id} work={work} name={name} allowed={allowed} allow={allow} />
+        {works.length > 1 && (
+          <div className="works" role="group" aria-label={t('choose')}>
+            {works.map((w, i) => (
+              <button key={w.url} type="button" aria-pressed={w.url === work.url} onClick={() => setAt(i)}>
+                {w.title}
+              </button>
+            ))}
+          </div>
+        )}
+        {work.notice && (
+          <details key={`n${work.url}`}>
+            <summary>{t('looked')}</summary>
+            <p>{work.notice}</p>
+          </details>
         )}
       </section>
 
       <div className="read">
-        {text && <p>{text.about}</p>}
+        <p>{text.about}</p>
         <section>
-          <h2>{t(text ? 'lookFor' : 'ask')}</h2>
+          <h2>{t('lookFor')}</h2>
           <ul>
-            {(text?.lookFor ?? questions()).map((x) => (
+            {text.lookFor.map((x) => (
               <li key={x}>{x}</li>
             ))}
           </ul>
         </section>
-        {text && (
-          <section>
-            <h2>{t('try', { title: text.exercise.title })}</h2>
-            <ol>
-              {text.exercise.steps.map((x) => (
-                <li key={x}>{x}</li>
-              ))}
-            </ol>
-            <label className="check">
-              <input
-                type="checkbox"
-                checked={tried}
-                onChange={() => change((d) => ({ tried: tried ? d.tried.filter((x) => x !== id) : [...d.tried, id] }))}
-              />
-              {t('tried')}
-            </label>
-          </section>
-        )}
+        <section>
+          <h2>{t('try', { title: text.exercise.title })}</h2>
+          <ol>
+            {text.exercise.steps.map((x) => (
+              <li key={x}>{x}</li>
+            ))}
+          </ol>
+          <label className="check">
+            <input
+              type="checkbox"
+              checked={tried}
+              onChange={() => change((d) => ({ tried: tried ? d.tried.filter((x) => x !== id) : [...d.tried, id] }))}
+            />
+            {t('tried')}
+          </label>
+        </section>
         <section>
           <h2 id="notes">{t('notes')}</h2>
           <textarea

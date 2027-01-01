@@ -1,15 +1,11 @@
 import { describe, expect, it } from 'vitest';
 import { freshData, parseData } from '../src/data';
-import { embedFor, webLink } from '../src/embed';
+import { embedFor } from '../src/embed';
 import { GUIDES } from '../src/guides';
+import { photosIn } from '../src/photo';
 import { LANGUAGE_IDS, resolveLanguage, TEXTS } from '../src/i18n';
 
 describe('links', () => {
-  it('accepts web links only', () => {
-    expect(webLink(' instagram.com/a.b ')).toBe('https://instagram.com/a.b');
-    for (const bad of ['', 'hello', 'two words.com', 'javascript:alert(1)', 'data:text/html,x', 'file:///c:/x', 'https://localhost'])
-      expect(webLink(bad), bad).toBeNull();
-  });
   it.each([
     ['https://www.instagram.com/hamadahideaki/?hl=en', 'https://www.instagram.com/hamadahideaki/embed/'],
     ['https://www.instagram.com/YamamotoMasao3009/', 'https://www.instagram.com/yamamotomasao3009/embed/'],
@@ -33,21 +29,29 @@ describe('saved data', () => {
   it('refuses other files', () => {
     for (const x of ['', 'null', '[]', '{"app":"the-shot-exactly","version":1,"own":[]}']) expect(parseData(x)).toBeNull();
   });
-  it('repairs faults and drops unsafe links', () => {
-    const own = [{ id: 'moriyama', name: ' ', links: ['javascript:alert(1)', 'https://a.test/', 3] }, { id: 'own-1', name: 'A' }, { id: 'own-1', name: 'B' }];
+  it('repairs faults, and keeps photographers added in the first version', () => {
+    const own = [{ id: 'own-1', name: 'Me', links: ['https://example.com/'] }];
     const d = parseData(JSON.stringify({ app: 'the-photograph-closely', version: 1, theme: 'pink', language: 'toString', own, notes: { a: 1, b: 'x' }, tried: [1, 'a', 'a'] }))!;
     expect([d.theme, d.language]).toEqual(['auto', 'auto']);
-    expect(d.own[0]).toMatchObject({ name: '?', links: ['https://a.test/'] });
-    expect(new Set(d.own.map((o) => o.id)).size).toBe(3);
-    expect(d.own.every((o) => o.id.startsWith('own-'))).toBe(true);
+    expect(d.own).toEqual(own);
     expect([d.notes, d.tried]).toEqual([{ b: 'x' }, ['a']]);
   });
 });
 
+it('takes only photos from a backup', () => {
+  const good = 'data:image/jpeg;base64,/9j/4A==';
+  expect(photosIn(JSON.stringify({ photos: { hamada: good, araki: 'https://a.test/x.jpg', hosoe: 'data:text/html;base64,AAAA', okuyama: 3 } }))).toEqual({ hamada: good });
+  expect(photosIn('{}')).toBeNull();
+});
+
 it('guides have usable, different links', () => {
   for (const g of GUIDES) {
-    expect(g.links.every((l) => webLink(l.url) === l.url), g.id).toBe(true);
+    expect(g.links.every((l) => /^https:/.test(l.url) && new URL(l.url).href === l.url), g.id).toBe(true);
     expect(new Set(g.links.map((l) => l.url)).size).toBe(g.links.length);
+    // A photo shown in the app needs its shape, so the page doesn't jump.
+    const quiet: { url: string; ratio?: number } = g.quiet;
+    expect(new URL(quiet.url).href, g.id).toBe(quiet.url);
+    expect(Boolean(quiet.ratio), g.id).toBe(Boolean(embedFor(quiet.url)));
   }
 });
 

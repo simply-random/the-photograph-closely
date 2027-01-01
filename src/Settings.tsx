@@ -2,14 +2,17 @@ import { useRef, useState } from 'react';
 import { parseData, THEMES, type Data } from './data';
 import { LANGUAGE_IDS, LANGUAGES, t, type LanguageSetting } from './i18n';
 import { Modal } from './Modal';
+import { allPhotos, photosIn, replacePhotos } from './photo';
 import type { Change } from './store';
 
 export function Settings({ data, change, onClose }: { data: Data; change: (c: Change) => void; onClose: () => void }) {
   const file = useRef<HTMLInputElement>(null);
-  const [found, setFound] = useState<Data | null>(null);
+  const [found, setFound] = useState<{ data: Data; photos: Record<string, string> | null } | null>(null);
   const [note, setNote] = useState('');
-  const save = () => {
-    const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
+  const save = async () => {
+    // Without the photos, the notes are still worth saving.
+    const photos = await allPhotos().catch(() => undefined);
+    const url = URL.createObjectURL(new Blob([JSON.stringify({ ...data, photos }, null, 2)], { type: 'application/json' }));
     const a = document.createElement('a');
     a.href = url;
     a.download = `the-photograph-closely-${new Date().toLocaleDateString('sv')}.json`;
@@ -61,8 +64,9 @@ export function Settings({ data, change, onClose }: { data: Data; change: (c: Ch
               const chosen = e.target.files?.[0];
               e.target.value = '';
               if (!chosen) return;
-              const next = parseData(await chosen.text().catch(() => ''));
-              setFound(next);
+              const text = await chosen.text().catch(() => '');
+              const next = parseData(text);
+              setFound(next && { data: next, photos: photosIn(text) });
               setNote(next ? '' : t('backupBad'));
             }}
           />
@@ -73,10 +77,12 @@ export function Settings({ data, change, onClose }: { data: Data; change: (c: Ch
                 <button
                   type="button"
                   className="go"
-                  onClick={() => {
-                    change(() => found);
+                  onClick={async () => {
                     setFound(null);
-                    setNote(t('restored'));
+                    change(() => found.data);
+                    // Backups from the first version hold no photos, so they leave the ones here alone.
+                    const saved = !found.photos || (await replacePhotos(found.photos).then(() => true, () => false));
+                    setNote(t(saved ? 'restored' : 'quiet.notSaved'));
                   }}
                 >
                   {t('replace')}

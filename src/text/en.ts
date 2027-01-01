@@ -3,6 +3,8 @@ import type { GuideId } from '../guides';
 /** The words of one guide. `works` follows the order of its links in `src/guides.ts`. */
 export interface GuideText {
   line: string;
+  /** The quiet page: one photograph, one question, one thing to shoot. */
+  quiet: { start: string; question: string; answer: string; shoot: string };
   about: string;
   /** `notice` stays hidden until the reader has looked. */
   works: { title: string; notice?: string }[];
@@ -11,8 +13,6 @@ export interface GuideText {
 }
 export interface Messages {
   ui: Record<keyof typeof ui, string>;
-  /** Questions for photographers the reader adds. */
-  questions: string[];
   guides: Record<GuideId, GuideText>;
 }
 
@@ -22,25 +22,19 @@ const ui = {
   'group.street': 'Street, staging and time',
   'group.everyday': 'Light and everyday life',
   'group.color': 'Color and craft',
-  'group.own': 'Added by you',
-  add: 'Add a photographer',
   done: 'Exercise done',
   hasNotes: 'Has notes',
   footer: 'The drawings are ours. Photographs belong to their photographers and are shown by the sites that host them.',
   rights: '© 2026 The Photograph, Closely. All rights reserved.',
   damaged: 'Your saved notes could not be read. They were set aside on this device, and the app started fresh.',
   saveFailed: 'Your changes are not being saved. This browser’s storage is full or turned off.',
-  removed: '{name} removed',
-  undo: 'Undo',
   close: 'Close',
   cancel: 'Cancel',
 
   look: 'Look',
   choose: 'What to look at',
   looked: 'I have looked. What should I notice?',
-  noLinks: 'No links yet. Edit this photographer to add some.',
   lookFor: 'Look for',
-  ask: 'Ask of every photo',
   try: 'Try it: {title}',
   tried: 'I have done this',
   notes: 'Your notes',
@@ -56,19 +50,23 @@ const ui = {
   seeSite: 'See the site',
   opens: 'Opens {site}. Come back here afterwards.',
   nude: 'Includes nude pictures.',
-  'kind.feed': 'Instagram posts',
-  'kind.post': 'Instagram post',
-  'kind.photo': 'Flickr photo',
 
-  edit: 'Edit',
-  editTitle: 'Edit photographer',
-  name: 'Name',
-  links: 'Links, one on each line',
-  linksHint: 'Instagram profiles and posts, and single Flickr photos, can be shown here. Other links open in the browser.',
-  noName: 'Enter a name.',
-  badLink: '“{link}” is not a web link. Put one link on each line.',
-  save: 'Save',
-  remove: 'Remove photographer',
+  'quiet.look': 'Look',
+  'quiet.looked': 'I have looked',
+  'quiet.tell': 'Tell me',
+  'quiet.again': 'Look again',
+  'quiet.add': 'Add your photo',
+  'quiet.stays': 'It stays on this device.',
+  'quiet.beside': 'See yours beside it',
+  'quiet.eye': 'Where does your eye go first in each?',
+  'quiet.another': 'Try another photo',
+  'quiet.remove': 'Remove yours',
+  'quiet.you': 'You',
+  'quiet.yours': 'Your photograph',
+  'quiet.bad': 'That file could not be opened as a photo. Try another one.',
+  'quiet.notSaved': 'Your photo could not be saved. This browser’s storage is full or turned off.',
+  'quiet.notRemoved': 'Your photo could not be removed. Try again.',
+  'quiet.more': 'More pictures, guide and notes',
 
   settings: 'Settings',
   language: 'Language',
@@ -77,11 +75,11 @@ const ui = {
   light: 'Light',
   dark: 'Dark',
   backup: 'Backup',
-  backupHint: 'Your notes and added photographers are kept only on this device. Save a backup to move them or keep them safe.',
+  backupHint: 'Your notes and photos are kept only on this device. Save a backup to move them or keep them safe.',
   backupSave: 'Save a backup',
   backupRestore: 'Restore a backup',
   backupBad: 'That file is not a backup from this app. Nothing was changed.',
-  backupAsk: 'This replaces all notes and added photographers on this device.',
+  backupAsk: 'This replaces all notes and photos on this device.',
   replace: 'Replace',
   restored: 'Backup restored.',
   privacy: 'Privacy',
@@ -91,16 +89,15 @@ const ui = {
 
 export const en: Messages = {
   ui,
-  questions: [
-    'Where does the light come from, and how hard is it?',
-    'How far away was the photographer, and how high was the camera?',
-    'What is sharp, what is not, and where do your eyes go first?',
-    'What was left out of the frame?',
-    'Why this moment, and not a second later?',
-  ],
   guides: {
     moriyama: {
       line: 'Streets in hard black and white, taken on the move',
+      quiet: {
+        start: 'One stray dog. Take your time with it.',
+        question: 'Would you walk past this dog?',
+        answer: 'The camera is low, near the dog’s own height, so you meet it face to face. The fur is almost solid black, and your mind fills in the rest.',
+        shoot: 'Crouch until you are as low as your subject. Photograph it in hard light, turn it black and white, and add contrast until the shadows close.',
+      },
       about:
         'Moriyama walks the city with a compact camera and photographs quickly, one picture after another. In the late 1960s the magazine Provoke made its rough, blurred, out-of-focus look famous: “are, bure, boke”.',
       works: [
@@ -131,6 +128,12 @@ export const en: Messages = {
     },
     araki: {
       line: 'Life kept as a photographic diary: Tokyo, flowers, people close by',
+      quiet: {
+        start: 'One bunch of flowers. Take your time with it.',
+        question: 'Which of these colors would you find in a garden?',
+        answer: 'Some of them look like paint. Against black there is nowhere else to look, so color becomes the subject and the flowers only carry it.',
+        shoot: 'Put flowers in front of something black. Light them from close by, and fill the frame with color.',
+      },
       about:
         'In 1971 Araki published Sentimental Journey, a small book of honeymoon pictures, and has treated photography as a diary ever since. Much of the work is explicit, and the way Araki worked with models has been publicly criticized. This guide stays with the flowers and the diary.',
       works: [
@@ -161,6 +164,12 @@ export const en: Messages = {
     },
     hosoe: {
       line: 'Photographs staged like theater, with dancers and writers',
+      quiet: {
+        start: 'One figure, running. Take your time with it.',
+        question: 'Is it a person or a creature?',
+        answer: 'It is the dancer Tatsumi Hijikata. Against the bright sky there is no face, only a shape, so your mind decides what it is.',
+        shoot: 'Ask someone to move with the bright sky behind them. Crouch, and darken the picture until only their shape is left.',
+      },
       about:
         'Hosoe helped to found the photographers’ group VIVO in 1959 and made pictures together with performers. Ordeal by Roses was made with the writer Yukio Mishima. Kamaitachi was made in the countryside with the dancer Tatsumi Hijikata.',
       works: [
@@ -191,6 +200,12 @@ export const en: Messages = {
     },
     sugimoto: {
       line: 'Sea, cinema and time, on large format film',
+      quiet: {
+        start: 'Three photographs of the sea. Start with the first.',
+        question: 'What is there to see when almost nothing is there?',
+        answer: 'One line across the middle. The rest is light and air. The other two are framed the same way, so you see only what changed.',
+        shoot: 'Choose one view. Put the horizon exactly in the middle, and photograph it the same way at three different hours.',
+      },
       about:
         'Sugimoto works in long series, each built on one simple rule. The Seascapes put the horizon halfway up the frame, every time. In Theaters, the exposure lasts as long as the film being shown.',
       works: [
@@ -224,6 +239,12 @@ export const en: Messages = {
     },
     kawauchi: {
       line: 'Small things in clear, pale light',
+      quiet: {
+        start: 'One leaf. Take your time with it.',
+        question: 'How much of this picture is sharp?',
+        answer: 'The drop, and a little of the leaf around it. Everything else is soft, so something tiny becomes the whole world.',
+        shoot: 'Find something smaller than a coin. Go as close as your camera can focus, and let the rest stay soft.',
+      },
       about:
         'Kawauchi became known in 2001 with books such as Utatane, mostly square pictures made with a Rolleiflex. Illuminance, from 2011, gathers fifteen years of work. Ordinary things sit side by side and change each other.',
       works: [
@@ -254,6 +275,12 @@ export const en: Messages = {
     },
     hamada: {
       line: 'Everyday life in soft light, with room around it',
+      quiet: {
+        start: 'One park in spring. Take your time with it.',
+        question: 'The children are tiny. Why did you find them so quickly?',
+        answer: 'Nothing touches them. Open grass all around makes two small figures impossible to miss.',
+        shoot: 'Ask someone if you may photograph them. Step back until they look small, and wait until nothing touches their outline.',
+      },
       about:
         'Hamada became known for photographs of two children growing up, published as the book Haru and Mina in 2012. Many of the pictures on Flickr are tagged Pentax 67II, a medium format film camera.',
       works: [
@@ -293,6 +320,12 @@ export const en: Messages = {
     },
     kawashima: {
       line: 'Close, warm portraits that never ask for a pose',
+      quiet: {
+        start: 'One portrait. Take your time with it.',
+        question: 'What is the light doing to the face?',
+        answer: 'Half of it is in shadow, and a dark line crosses one cheek. Uneven light makes it feel like a real afternoon, not a studio.',
+        shoot: 'Ask a friend to sit by a sunny window. Wait until a shadow crosses their face, then take the picture.',
+      },
       about:
         'Kawashima spent a year photographing one small girl on Sado Island through all four seasons. The book, Mirai-chan, came out in 2011 and became a bestseller in Japan.',
       works: [
@@ -319,6 +352,12 @@ export const en: Messages = {
     },
     okuyama: {
       line: 'Light leaks, blur and feeling, between art and film',
+      quiet: {
+        start: 'Find the picture with the most light in it. Stay with that one.',
+        question: 'What has the light taken away?',
+        answer: 'Whatever is missing, you start to imagine it. That makes the picture feel more like a memory than a record.',
+        shoot: 'Photograph someone in front of a bright window or a lamp. Let the light spill over them instead of correcting it.',
+      },
       about:
         'Okuyama, born in Tokyo in 1991, is both a photographer and a film director. The book Bacon Ice Cream won the Kodansha Publishing Culture Award for photography in 2016.',
       works: [
@@ -348,6 +387,12 @@ export const en: Messages = {
     },
     ninagawa: {
       line: 'Flowers and fantasy in color turned all the way up',
+      quiet: {
+        start: 'One night full of blossom. Take your time with it.',
+        question: 'What is lighting the blossom?',
+        answer: 'Something close by, far stronger than the small cold circle in the sky. Against black, the pink has nothing to compete with.',
+        shoot: 'After dark, find a tree or a plant under a street lamp. Fill the frame with it, and let the sky go black.',
+      },
       about:
         'Ninagawa is a photographer and film director, and a winner of the Kimura Ihei Award. The pictures have filled more than 120 books, as well as whole rooms of color and light.',
       works: [
@@ -377,6 +422,12 @@ export const en: Messages = {
     },
     yamamoto: {
       line: 'Tiny prints, toned and worn, made to be held',
+      quiet: {
+        start: 'Monkeys in the snow. Take your time with them.',
+        question: 'Where does the ground end and the sky begin?',
+        answer: 'Nowhere: there is only snow. Without a horizon, the monkeys become marks on paper, almost like handwriting.',
+        shoot: 'Look down on something pale: snow, sand, a tabletop. Let small dark things scatter across it, and leave out the edges.',
+      },
       about:
         'Yamamoto studied painting before photography. The prints are often smaller than a hand, toned with tea, painted on, creased or torn, and shown in groups across a wall. More recent work includes ambrotypes, one-off pictures on glass.',
       works: [
