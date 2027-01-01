@@ -21,6 +21,9 @@ export interface Guide {
 
 const instagram = (name: string): Link => ({ url: `https://www.instagram.com/${name}/` });
 const flickr = (id: number): Link => ({ url: `https://www.flickr.com/photos/hamadahideaki/${id}/` });
+/** One photograph in the collection of the Tokyo Photographic Art Museum. */
+const tokyo = (id: number): Link => ({ url: `https://collection.topmuseum.jp/Publish/detailPage/${id}` });
+const MIA = 'https://collections.artsmia.org/art/';
 const HOPPEN = 'https://www.michaelhoppengallery.com/artists/';
 
 /** The words for each guide are in `src/text/`. */
@@ -104,6 +107,51 @@ export const GUIDES = [
     quiet: { url: 'https://www.instagram.com/p/DdleMiwEkgS/', ratio: 250 / 375 },
     links: [{ url: 'https://www.yanceyrichardson.com/artists/yamamoto-masao' }, instagram('yamamotomasao3009')],
   },
+  {
+    id: 'ueda', group: 'street', name: 'Shoji Ueda',
+    names: { ja: '植田正治', zh: '植田正治', ko: '우에다 쇼지' },
+    quiet: { url: tokyo(35930).url },
+    links: [tokyo(35930), tokyo(48714), tokyo(35920)],
+  },
+  {
+    id: 'tomatsu', group: 'street', name: 'Shomei Tomatsu',
+    names: { ja: '東松照明', zh: '东松照明', ko: '도마쓰 쇼메이' },
+    quiet: { url: `${MIA}116116/atomic-bomb-damage-shomei-tomatsu` },
+    links: [{ url: `${MIA}125737/protest-1-shomei-tomatsu` }, { url: `${MIA}116117/protest-2-shomei-tomatsu` }],
+  },
+  {
+    id: 'fukase', group: 'street', name: 'Masahisa Fukase',
+    names: { ja: '深瀬昌久', zh: '深濑昌久', ko: '후카세 마사히사' },
+    quiet: { url: tokyo(15050).url },
+    links: [{ url: 'https://masahisafukase.com/ravens-5-1979/' }, tokyo(40636)],
+  },
+  {
+    id: 'domon', group: 'everyday', name: 'Ken Domon',
+    names: { ja: '土門拳', zh: '土门拳', ko: '도몬 겐' },
+    quiet: { url: tokyo(27970).url },
+    links: [tokyo(40642), tokyo(15058)],
+  },
+  {
+    id: 'ishiuchi', group: 'everyday', name: 'Miyako Ishiuchi',
+    names: { ja: '石内都', zh: '石内都', ko: '이시우치 미야코' },
+    quiet: { url: tokyo(70297).url },
+    links: [tokyo(45512), tokyo(50262)],
+  },
+  {
+    id: 'hatakeyama', group: 'color', name: 'Naoya Hatakeyama',
+    names: { ja: '畠山直哉', zh: '畠山直哉', ko: '하타케야마 나오야' },
+    quiet: { url: `${MIA}126741/2011-5-1-yonesaki-cho-naoya-hatakeyama` },
+    links: [
+      { url: `${MIA}126747/2012-8-5-kensen-cho-naoya-hatakeyama` },
+      { url: 'https://www.takaishiigallery.com/en/archives/5925/' },
+    ],
+  },
+  {
+    id: 'shiga', group: 'color', name: 'Lieko Shiga',
+    names: { ja: '志賀理江子', zh: '志贺理江子', ko: '시가 리에코' },
+    quiet: { url: tokyo(8690).url },
+    links: [tokyo(34284), { url: 'https://www.liekoshiga.com/works', nude: true }, instagram('liekoshiga_studio')],
+  },
 ] as const satisfies readonly Guide[];
 
 export type GuideId = (typeof GUIDES)[number]['id'];
@@ -111,7 +159,8 @@ export const GROUPS: readonly GroupId[] = ['street', 'everyday', 'color'];
 
 /** One photographer a day, in turn. Neighbors come from different groups, so two days running never feel alike. */
 export const DAYS: readonly GuideId[] = [
-  'moriyama', 'kawauchi', 'ninagawa', 'sugimoto', 'hamada', 'araki', 'kawashima', 'yamamoto', 'hosoe', 'okuyama',
+  'moriyama', 'kawauchi', 'ninagawa', 'ueda', 'hamada', 'fukase', 'ishiuchi', 'yamamoto', 'araki',
+  'domon', 'sugimoto', 'kawashima', 'shiga', 'tomatsu', 'okuyama', 'hosoe', 'hatakeyama',
 ];
 /** Whose day it is. The day changes at midnight where the reader is, and is the same for everyone on that date. */
 export function guideFor(date: Date): (typeof GUIDES)[number] {

@@ -9,8 +9,8 @@ export interface Embed {
 
 /** Museums, galleries and photographers whose pages can be shown in a frame. Many sites forbid it, so try a page before adding its site. */
 const PAGES = new Set([
-  'collection.topmuseum.jp', 'collections.artsmia.org', 'hideakihamada.com', 'kawashimakotori.com', 'michaelhoppengallery.com',
-  'mikaninagawa.com', 'moriyamadaido.com', 'rinkokawauchi.com', 'sfmoma.org', 'sugimotohiroshi.com', 'takaishiigallery.com', 'y-okuyama.com',
+  'collection.topmuseum.jp', 'collections.artsmia.org', 'hideakihamada.com', 'kawashimakotori.com', 'liekoshiga.com',
+  'masahisafukase.com', 'michaelhoppengallery.com', 'mikaninagawa.com', 'moriyamadaido.com', 'rinkokawauchi.com', 'sfmoma.org', 'sugimotohiroshi.com', 'takaishiigallery.com', 'y-okuyama.com',
 ]);
 
 const host = (url: URL): string => url.hostname.replace(/^(www|m)\./, '');

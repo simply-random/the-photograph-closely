@@ -449,5 +449,255 @@ export const en: Messages = {
         ],
       },
     },
+    ueda: {
+      line: 'People set out on the sand like pieces in a game',
+      quiet: {
+        start: 'One family on the sand. Take your time with them.',
+        question: 'Does anyone here overlap anyone else?',
+        answer: 'No. Each person has their own piece of empty sky, so you read them one by one, like words in a line. It is Ueda’s own family, playing themselves.',
+        shoot: 'Find a plain place: a beach, a field, an empty car park. Give each person something to do and space on both sides, and stand far enough back to keep them apart.',
+      },
+      about:
+        'Ueda, born in 1913, lived in Tottori, near Japan’s best-known sand dunes, and used them as an open-air studio. The pictures are staged and playful, and the style has a name of its own: “Ueda-cho”, the Ueda tone.',
+      works: [
+        {
+          title: 'Papa, Mama, and the Children',
+          notice: 'Go along the line from left to right. What is each person holding or doing? Now imagine them all standing still with empty hands. What is lost?',
+        },
+        {
+          title: 'Children the Year Around',
+          notice: 'The ground is a thin strip and the rest is sky. Cover the pole on the right with a finger. What was it holding in place?',
+        },
+        {
+          title: 'Girls on the sand',
+          notice: 'One girl is close, and the others grow smaller behind. Are they playing together, or is each of them alone? Notice that nobody touches.',
+        },
+      ],
+      lookFor: [
+        'Gaps. What would change if two people stood closer?',
+        'The horizon. Is it a place, or only a line to stand on?',
+        'Props: a hat, an umbrella, a bicycle. What do they do for the shape?',
+      ],
+      exercise: {
+        title: 'Pieces on a board',
+        steps: [
+          'Ask three people for half an hour, and go somewhere with a plain background.',
+          'Place them in a row with wide gaps, and give each one a simple object.',
+          'Stand well back, keep the camera level, and leave more sky than ground.',
+          'Move one person and take it again. Which gap works better?',
+        ],
+      },
+    },
+    domon: {
+      line: 'Real life, never posed: children and streets after the war',
+      quiet: {
+        start: 'Children in a heap. Take your time with them.',
+        question: 'What is everybody doing?',
+        answer: 'Playing oshikura manju, a pushing game that keeps you warm. Some laugh, one looks right out of the picture, and nobody lines up for the camera. The game came first, and the photograph second.',
+        shoot: 'Find people busy with a game or a job, and ask if you may take pictures. Stay until they forget you, then wait until everyone is doing something different.',
+      },
+      about:
+        'Domon, born in 1909, argued for a realism that was “absolutely unstaged”. In the early 1950s that meant the children of Koto, in working-class Tokyo. Later came people in Hiroshima living with the effects of the bomb, and a long series on old temples.',
+      works: [
+        {
+          title: 'Kite flying',
+          notice: 'The street is wide and almost empty. Follow the child’s face up to the kite. Which part of the picture feels like wind?',
+        },
+        {
+          title: 'Graffiti',
+          notice: 'The wall is full of drawings, and two dark heads are nearly lost in front of it. What did you see first: the drawings or the children?',
+        },
+      ],
+      lookFor: [
+        'Busy faces. Who has noticed the camera, and who has not?',
+        'Ground and walls. What do they tell you about the place and the time?',
+        'The peak. What would the picture lose one second earlier?',
+      ],
+      exercise: {
+        title: 'Wait for it',
+        steps: [
+          'Choose one spot where something goes on: a market stall, a playground, a workshop. With children, ask a parent first.',
+          'Stay for thirty minutes, and move no more than a few steps.',
+          'Ask for nothing and arrange nothing. Take a picture only when something changes.',
+          'Keep one. Write down what happened just before it.',
+        ],
+      },
+    },
+    tomatsu: {
+      line: 'Postwar Japan, seen in objects, skin and streets',
+      quiet: {
+        start: 'One watch. Take your time with it.',
+        question: 'What time does it show?',
+        answer: 'Two minutes past eleven. It stopped when the atomic bomb fell on Nagasaki on August 9, 1945. Tomatsu photographed it sixteen years later, alone on a pale ground, with nothing to soften what it says.',
+        shoot: 'Find one object that has been through something. Put it on a plain surface, light it from one side, and leave out everything that explains it.',
+      },
+      about:
+        'Tomatsu, born in Nagoya in 1930, helped to found the photographers’ group VIVO in 1959 and influenced many who came after, Moriyama among them. The work moves from Nagasaki and American bases to student protest in Shinjuku and, later, to Okinawa.',
+      works: [
+        {
+          title: 'Protest 1',
+          notice: 'One figure runs, and everything around it is blurred. Is the person running toward something or away from it? What in the picture tells you?',
+        },
+        {
+          title: 'Protest 2',
+          notice: 'Most of the frame is black or burnt white. How little can you see and still know that the moment is tense?',
+        },
+      ],
+      lookFor: [
+        'Objects that stand for people. Whose was it?',
+        'Surfaces: skin, glass, asphalt, metal. Which one could you almost touch?',
+        'What the picture does not say. Where did you need the title?',
+      ],
+      exercise: {
+        title: 'Evidence',
+        steps: [
+          'Choose a place with a past: a station, an old shop, your family’s kitchen.',
+          'Photograph ten objects or marks there, and no people.',
+          'Fill the frame with each one. Let light from the side bring out the surface.',
+          'Put five in a row and show them to someone. Ask what happened there.',
+        ],
+      },
+    },
+    fukase: {
+      line: 'Ravens, family and one long loneliness',
+      quiet: {
+        start: 'One raven. Take your time with it.',
+        question: 'How much of the bird can you really see?',
+        answer: 'Hardly more than its edge and one raised claw. The rest is black, so you fill it with what you feel. Fukase began to photograph ravens around the end of a marriage.',
+        shoot: 'Find a bird, a tree or a person against a pale sky. Expose for the sky so that they turn black, and wait for an outline that looks strange.',
+      },
+      about:
+        'Fukase, born in 1934, came from a family with a photo studio in Hokkaido. The book Ravens was published in 1986 and is often named among the best photobooks ever made. Other series follow the family, a cat, and Yoko, to whom Fukase was married.',
+      works: [
+        {
+          title: 'Ravens in a magazine',
+          notice: 'These pages appeared in Camera Mainichi in 1979. Flocks, wires, shadows on the ground: which picture makes you uneasy, and what exactly does it?',
+        },
+        {
+          title: 'Kanazawa',
+          notice: 'Yoko, dressed in black, stands before the sea with the wind in her sleeves. Look only at the outline. What does it remind you of?',
+        },
+      ],
+      lookFor: [
+        'Outline. What can you tell from shape alone?',
+        'Grain and darkness. What would daylight take away?',
+        'One subject, again and again. When does it stop being about birds?',
+      ],
+      exercise: {
+        title: 'One subject, one feeling',
+        steps: [
+          'Choose a feeling, and an ordinary thing that could carry it: crows, bicycles, lamps.',
+          'Photograph that thing on five different days: at dusk, in rain, through glass.',
+          'Leave out everything that explains the feeling, such as sad faces.',
+          'Put eight pictures in order, then ask someone what they feel.',
+        ],
+      },
+    },
+    ishiuchi: {
+      line: 'Clothes, skin and rooms that remember people',
+      quiet: {
+        start: 'One dress. Take your time with it.',
+        question: 'Who wore it?',
+        answer: 'The picture does not say, but it lets you wonder: the size, the small flowers, the stains. The dress comes from Hiroshima and outlasted the atomic bomb. It is lit like something precious, not like evidence.',
+        shoot: 'Borrow a piece of clothing from someone you love. Lay it on a white sheet by a window, and photograph it from straight above, as if the person were there.',
+      },
+      about:
+        'Ishiuchi, born in 1947, grew up in Yokosuka, a port with a large American base, and began with its streets and with old apartments. Later came scars, a mother’s belongings and, from 2007, clothes left by people who were in Hiroshima when the bomb fell. The Hasselblad Award followed in 2014.',
+      works: [
+        {
+          title: 'mother’s',
+          notice: 'A used lipstick, larger than life. Look at its worn tip. What does it tell you that a portrait could not?',
+        },
+        {
+          title: 'Apartment',
+          notice: 'A dark corridor with light at the far end. What tells you that people live here? What would you hear?',
+        },
+      ],
+      lookFor: [
+        'Traces: creases, stains, repairs. Which of them came from a person?',
+        'Scale. What happens when something small fills the frame?',
+        'Light and cloth. Where does the fabric seem to glow?',
+      ],
+      exercise: {
+        title: 'A portrait without a face',
+        steps: [
+          'Ask a relative or a friend to lend you five things they use every day.',
+          'Lay each one by a window, on something plain. Use no flash.',
+          'Fill the frame, and look for wear instead of beauty.',
+          'Show them the five pictures. Ask which one is most like them.',
+        ],
+      },
+    },
+    hatakeyama: {
+      line: 'How people shape the land, and how it answers',
+      quiet: {
+        start: 'One bay. Take your time with it.',
+        question: 'When did you notice the roof?',
+        answer: 'The water is still and the light is soft, so the picture looks calm at first. Then the planks turn into houses. This is Rikuzentakata, Hatakeyama’s home town, seven weeks after the tsunami of March 2011.',
+        shoot: 'Photograph something broken the way you would photograph a view: from a distance, level, in soft light. Let people find out slowly what it is.',
+      },
+      about:
+        'Hatakeyama, born in 1958, photographed Japan’s limestone quarries and cement plants for Lime Works, and the explosions inside quarries for Blast. Since the tsunami of 2011, a series on Rikuzentakata has followed the town through loss and rebuilding.',
+      works: [
+        {
+          title: 'August 5, 2012',
+          notice: 'Concrete foundations lie in front, and a line of lights and people passes behind. What used to stand here? What does the blue hour add?',
+        },
+        {
+          title: 'Gallery page',
+          notice: 'A quarry, a dark hill, a tower behind raindrops, a tree. Which of them did people make? Look at the tree again: why is one half bare?',
+        },
+      ],
+      lookFor: [
+        'Human hands. Which lines would nature never draw?',
+        'Distance. Why is nobody close?',
+        'Dates as titles. What does a date add to a view?',
+      ],
+      exercise: {
+        title: 'Before it changes',
+        steps: [
+          'Find a place that will look different in a year: a building site, a field, a river bank.',
+          'Stand where you can stand again. Note the spot and the lens.',
+          'Keep the camera level and choose soft light. Make the date the only title.',
+          'Come back once a month. After three visits, list what has changed.',
+        ],
+      },
+    },
+    shiga: {
+      line: 'Night scenes staged with the people who live there',
+      quiet: {
+        start: 'Two people at night. Take your time with them.',
+        question: 'What is growing out of them?',
+        answer: 'An uprooted tree, with its roots in the air. The flash shows it hard and clear, and the dark hides everything that could explain it. So a real thing looks like a dream.',
+        shoot: 'After dark, ask a friend to stand outside with something large: a branch, a sheet, a ladder. Use the flash, and let the rest of the world go black.',
+      },
+      about:
+        'Shiga, born in 1980, moved to Kitakama, a small village on the coast of Miyagi, and became its photographer, recording festivals and making strange pictures together with the neighbors. The tsunami of 2011 struck the village. The series Rasen Kaigan, “spiral coast”, holds both times, before and after.',
+      works: [
+        {
+          title: 'Rita',
+          notice: 'A small figure sits in the corner, and something huge and dark lies on the floor. What story did you make up, and which detail started it?',
+        },
+        {
+          title: 'Works',
+          notice: 'Choose one picture from the list and guess how it was made before you open it. Which part was really there?',
+        },
+        { title: 'Latest posts' },
+      ],
+      lookFor: [
+        'Flash. What does it show that daylight would not?',
+        'Impossible things that really stood there. How was it done?',
+        'The people in the picture. What did they have to agree to?',
+      ],
+      exercise: {
+        title: 'Make a dream',
+        steps: [
+          'Write down a dream or a family story in two sentences.',
+          'Choose one image from it, and build it from things you have at home. No editing afterwards.',
+          'Ask someone to be in it, and decide together how they stand.',
+          'Photograph it at night with the flash. Show it without the story, and ask what people see.',
+        ],
+      },
+    },
   },
 };

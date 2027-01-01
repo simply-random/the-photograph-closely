@@ -431,5 +431,255 @@ export const pt: Messages = {
         ],
       },
     },
+    ueda: {
+      line: 'Pessoas dispostas na areia como peças de um jogo',
+      quiet: {
+        start: 'Uma família na areia. Não tenha pressa.',
+        question: 'Alguém aqui encobre outra pessoa?',
+        answer: 'Não. Cada um tem seu próprio pedaço de céu vazio, e assim você lê um de cada vez, como palavras em uma linha. É a própria família de Ueda, no papel dela mesma.',
+        shoot: 'Encontre um lugar simples: uma praia, um campo, um estacionamento vazio. Dê a cada pessoa algo para fazer e espaço dos dois lados, e afaste-se o bastante para que fiquem separadas.',
+      },
+      about:
+        'Ueda (1913-2000) viveu em Tottori, perto das dunas mais conhecidas do Japão, que viraram um estúdio a céu aberto. As imagens são encenadas e brincalhonas, e o estilo tem nome próprio: “Ueda-cho”, o tom Ueda.',
+      works: [
+        {
+          title: 'Papai, mamãe e as crianças',
+          notice: 'Percorra a fila da esquerda para a direita. O que cada pessoa segura ou faz? Agora imagine todas paradas, de mãos vazias. O que se perde?',
+        },
+        {
+          title: 'As crianças ao longo do ano',
+          notice: 'O chão é uma faixa fina e o resto é céu. Cubra com o dedo o poste da direita. O que ele segurava no lugar?',
+        },
+        {
+          title: 'Meninas na areia',
+          notice: 'Uma menina está perto, e as outras vão ficando menores atrás. Elas brincam juntas ou cada uma está sozinha? Repare que ninguém se toca.',
+        },
+      ],
+      lookFor: [
+        'Espaços. O que mudaria se duas pessoas ficassem mais próximas?',
+        'O horizonte. É um lugar ou só uma linha onde ficar de pé?',
+        'Objetos: um chapéu, um guarda-chuva, uma bicicleta. O que fazem pela forma?',
+      ],
+      exercise: {
+        title: 'Peças no tabuleiro',
+        steps: [
+          'Peça meia hora a três pessoas e vá com elas a um lugar de fundo simples.',
+          'Coloque-as em fila, com espaços largos, e dê a cada uma um objeto simples.',
+          'Afaste-se bastante, mantenha a câmera nivelada e deixe mais céu do que chão.',
+          'Mude uma pessoa de lugar e fotografe de novo. Qual espaço funciona melhor?',
+        ],
+      },
+    },
+    domon: {
+      line: 'A vida real, nunca posada: crianças e ruas do pós-guerra',
+      quiet: {
+        start: 'Crianças amontoadas. Não tenha pressa.',
+        question: 'O que todos estão fazendo?',
+        answer: 'Brincando de oshikura manju, um jogo de empurrar que esquenta o corpo. Alguns riem, um olha para fora da imagem, e ninguém se arruma para a câmera. Primeiro veio a brincadeira, depois a fotografia.',
+        shoot: 'Encontre pessoas ocupadas com um jogo ou um trabalho e pergunte se pode fotografar. Fique até que se esqueçam de você e espere até que cada uma esteja fazendo algo diferente.',
+      },
+      about:
+        'Domon (1909-1990) defendia um realismo “absolutamente não encenado”. No começo dos anos 1950, eram as crianças de Koto, na Tóquio operária. Depois vieram as pessoas que viviam em Hiroshima com os efeitos da bomba e uma longa série sobre templos antigos.',
+      works: [
+        {
+          title: 'Soltando pipa',
+          notice: 'A rua é larga e está quase vazia. Siga o rosto da criança até a pipa. Que parte da imagem faz você sentir o vento?',
+        },
+        {
+          title: 'Rabiscos',
+          notice: 'O muro está cheio de desenhos, e duas cabeças escuras quase somem diante dele. O que você viu primeiro: os desenhos ou as crianças?',
+        },
+      ],
+      lookFor: [
+        'Rostos ocupados. Quem notou a câmera e quem não notou?',
+        'Chão e paredes. O que dizem sobre o lugar e a época?',
+        'O auge. O que a imagem perderia um segundo antes?',
+      ],
+      exercise: {
+        title: 'Saber esperar',
+        steps: [
+          'Escolha um ponto onde algo acontece: uma barraca de feira, um parquinho, uma oficina. Se houver crianças, peça antes aos pais.',
+          'Fique trinta minutos e não ande mais do que alguns passos.',
+          'Não peça nada e não arrume nada. Só fotografe quando algo mudar.',
+          'Guarde uma imagem. Anote o que aconteceu logo antes.',
+        ],
+      },
+    },
+    tomatsu: {
+      line: 'O Japão do pós-guerra em objetos, pele e ruas',
+      quiet: {
+        start: 'Um relógio. Não tenha pressa.',
+        question: 'Que horas ele marca?',
+        answer: 'Onze e dois. Ele parou quando a bomba atômica caiu sobre Nagasaki, em 9 de agosto de 1945. Tomatsu o fotografou dezesseis anos depois, sozinho sobre um fundo claro, sem nada que suavize o que ele diz.',
+        shoot: 'Encontre um objeto que passou por alguma coisa. Ponha-o em uma superfície lisa, ilumine de um lado e deixe de fora tudo o que o explica.',
+      },
+      about:
+        'Tomatsu (1930-2012), de Nagoya, ajudou a fundar o grupo de fotógrafos VIVO em 1959 e influenciou muitos dos que vieram depois, entre eles Moriyama. A obra vai de Nagasaki e das bases americanas aos protestos estudantis em Shinjuku e, mais tarde, a Okinawa.',
+      works: [
+        {
+          title: 'Protesto 1',
+          notice: 'Uma figura corre, e tudo em volta está borrado. Ela corre em direção a algo ou foge de algo? O que na imagem diz isso a você?',
+        },
+        {
+          title: 'Protesto 2',
+          notice: 'Quase todo o quadro é preto ou branco estourado. Com quão pouco você já sabe que o momento é tenso?',
+        },
+      ],
+      lookFor: [
+        'Objetos no lugar de pessoas. De quem era?',
+        'Superfícies: pele, vidro, asfalto, metal. Qual delas você quase poderia tocar?',
+        'O que a imagem não diz. Onde você precisou do título?',
+      ],
+      exercise: {
+        title: 'Provas',
+        steps: [
+          'Escolha um lugar com passado: uma estação, uma loja antiga, a cozinha da sua família.',
+          'Fotografe ali dez objetos ou marcas, e nenhuma pessoa.',
+          'Encha o quadro com cada um. Deixe a luz lateral revelar a superfície.',
+          'Ponha cinco em fila e mostre a alguém. Pergunte o que aconteceu ali.',
+        ],
+      },
+    },
+    fukase: {
+      line: 'Corvos, família e uma longa solidão',
+      quiet: {
+        start: 'Um corvo. Não tenha pressa.',
+        question: 'Quanto do pássaro você vê de verdade?',
+        answer: 'Pouco mais do que o contorno e uma garra erguida. O resto é preto, e você o preenche com o que sente. Fukase começou a fotografar corvos por volta do fim de um casamento.',
+        shoot: 'Encontre um pássaro, uma árvore ou uma pessoa contra um céu claro. Exponha para o céu, para que fiquem pretos, e espere um contorno que pareça estranho.',
+      },
+      about:
+        'Fukase (1934-2012) vinha de uma família com um estúdio fotográfico em Hokkaido. O livro Ravens saiu em 1986 e costuma ser citado entre os melhores fotolivros já feitos. Outras séries acompanham a família, um gato e Yoko, com quem Fukase viveu um casamento.',
+      works: [
+        {
+          title: 'Corvos em uma revista',
+          notice: 'Estas páginas saíram na Camera Mainichi em 1979. Bandos, fios, sombras no chão: qual imagem inquieta você, e o que exatamente causa isso?',
+        },
+        {
+          title: 'Kanazawa',
+          notice: 'Yoko, de preto, está diante do mar com o vento nas mangas. Olhe só para o contorno. O que ele lembra?',
+        },
+      ],
+      lookFor: [
+        'Contorno. O que você descobre só pela forma?',
+        'Grão e escuridão. O que a luz do dia tiraria?',
+        'Um só assunto, de novo e de novo. Quando deixa de ser sobre pássaros?',
+      ],
+      exercise: {
+        title: 'Um assunto, um sentimento',
+        steps: [
+          'Escolha um sentimento e uma coisa comum que possa carregá-lo: corvos, bicicletas, lâmpadas.',
+          'Fotografe essa coisa em cinco dias diferentes: ao anoitecer, na chuva, através de um vidro.',
+          'Deixe de fora tudo o que explica o sentimento, como rostos tristes.',
+          'Ponha oito imagens em ordem e pergunte a alguém o que sente.',
+        ],
+      },
+    },
+    ishiuchi: {
+      line: 'Roupas, pele e quartos que se lembram das pessoas',
+      quiet: {
+        start: 'Um vestido. Não tenha pressa.',
+        question: 'Quem o usou?',
+        answer: 'A imagem não diz, mas deixa você imaginar: o tamanho, as florzinhas, as manchas. O vestido vem de Hiroshima e resistiu à bomba atômica. Está iluminado como algo precioso, não como uma prova.',
+        shoot: 'Pegue emprestada uma roupa de alguém que você ama. Estenda-a sobre um lençol branco perto de uma janela e fotografe bem de cima, como se a pessoa estivesse ali.',
+      },
+      about:
+        'Ishiuchi é de 1947 e passou a infância em Yokosuka, um porto com uma grande base americana, e começou pelas ruas de lá e por prédios antigos de apartamentos. Depois vieram cicatrizes, os pertences de uma mãe e, a partir de 2007, roupas deixadas por pessoas que estavam em Hiroshima quando a bomba caiu. O Prêmio Hasselblad veio em 2014.',
+      works: [
+        {
+          title: 'mother’s',
+          notice: 'Um batom usado, maior do que na vida real. Olhe para a ponta gasta. O que ela conta que um retrato não poderia contar?',
+        },
+        {
+          title: 'Apartment',
+          notice: 'Um corredor escuro com luz no fundo. O que mostra que há gente morando aqui? O que você ouviria?',
+        },
+      ],
+      lookFor: [
+        'Marcas: dobras, manchas, remendos. Quais vieram de uma pessoa?',
+        'Escala. O que acontece quando algo pequeno enche o quadro?',
+        'Luz e tecido. Onde o pano parece brilhar?',
+      ],
+      exercise: {
+        title: 'Um retrato sem rosto',
+        steps: [
+          'Peça a um parente ou amigo cinco coisas emprestadas que ele usa todos os dias.',
+          'Ponha cada uma perto de uma janela, sobre algo liso. Sem flash.',
+          'Encha o quadro e procure o desgaste em vez da beleza.',
+          'Mostre as cinco imagens à pessoa. Pergunte qual se parece mais com ela.',
+        ],
+      },
+    },
+    hatakeyama: {
+      line: 'Como as pessoas moldam a terra, e como ela responde',
+      quiet: {
+        start: 'Uma baía. Não tenha pressa.',
+        question: 'Quando você notou o telhado?',
+        answer: 'A água está parada e a luz é suave, então a imagem parece calma no começo. Depois as tábuas viram casas. É Rikuzentakata, a cidade natal de Hatakeyama, sete semanas depois do tsunami de março de 2011.',
+        shoot: 'Fotografe algo quebrado como você fotografaria uma paisagem: de longe, com a câmera nivelada, em luz suave. Deixe que os outros descubram aos poucos o que é.',
+      },
+      about:
+        'Hatakeyama, que nasceu em 1958, fotografou as pedreiras de calcário e as fábricas de cimento do Japão para Lime Works, e as explosões nas pedreiras para Blast. Desde o tsunami de 2011, uma série sobre Rikuzentakata acompanha a cidade na perda e na reconstrução.',
+      works: [
+        {
+          title: '5 de agosto de 2012',
+          notice: 'Na frente há fundações de concreto, e atrás passa uma fila de luzes e pessoas. O que havia aqui antes? O que a hora azul acrescenta?',
+        },
+        {
+          title: 'Página da galeria',
+          notice: 'Uma pedreira, um monte escuro, uma torre atrás de gotas de chuva, uma árvore. Quais são obra de pessoas? Olhe de novo para a árvore: por que metade está sem folhas?',
+        },
+      ],
+      lookFor: [
+        'A mão humana. Que linhas a natureza nunca traçaria?',
+        'Distância. Por que não há ninguém perto?',
+        'Datas como títulos. O que uma data acrescenta a uma paisagem?',
+      ],
+      exercise: {
+        title: 'Antes que mude',
+        steps: [
+          'Encontre um lugar que estará diferente daqui a um ano: uma obra, um campo, a margem de um rio.',
+          'Fique onde possa ficar de novo. Anote o ponto e a lente.',
+          'Mantenha a câmera nivelada e escolha luz suave. Que a data seja o único título.',
+          'Volte uma vez por mês. Depois de três visitas, liste o que mudou.',
+        ],
+      },
+    },
+    shiga: {
+      line: 'Cenas noturnas criadas com quem mora no lugar',
+      quiet: {
+        start: 'Duas pessoas à noite. Não tenha pressa.',
+        question: 'O que está crescendo delas?',
+        answer: 'Uma árvore arrancada, com as raízes no ar. O flash a mostra dura e nítida, e o escuro esconde tudo o que poderia explicá-la. Assim, algo real parece um sonho.',
+        shoot: 'Depois que escurecer, peça a alguém que fique do lado de fora com algo grande: um galho, um lençol, uma escada. Use o flash e deixe o resto do mundo ficar preto.',
+      },
+      about:
+        'Shiga, que nasceu em 1980, foi morar em Kitakama, um vilarejo na costa de Miyagi, onde passou a fotografar as festas e a criar imagens estranhas junto com a vizinhança. O tsunami de 2011 atingiu o vilarejo. A série Rasen Kaigan, “costa em espiral”, guarda os dois tempos, antes e depois.',
+      works: [
+        {
+          title: 'Rita',
+          notice: 'Uma figura pequena está sentada no canto, e algo enorme e escuro está no chão. Que história você inventou, e qual detalhe a começou?',
+        },
+        {
+          title: 'Obras',
+          notice: 'Escolha uma imagem da lista e tente adivinhar como foi feita antes de abrir. Que parte estava mesmo lá?',
+        },
+        { title: 'Posts recentes' },
+      ],
+      lookFor: [
+        'Flash. O que ele mostra que a luz do dia não mostraria?',
+        'Coisas impossíveis que estavam mesmo lá. Como foi feito?',
+        'As pessoas na imagem. Com o que tiveram de concordar?',
+      ],
+      exercise: {
+        title: 'Construa um sonho',
+        steps: [
+          'Escreva um sonho ou uma história de família em duas frases.',
+          'Escolha uma imagem dali e construa com coisas que você tem em casa. Sem edição depois.',
+          'Peça a alguém para participar, e decidam juntos como a pessoa fica.',
+          'Fotografe à noite com flash. Mostre sem a história e pergunte o que as pessoas veem.',
+        ],
+      },
+    },
   },
 };

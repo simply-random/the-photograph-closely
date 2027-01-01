@@ -431,5 +431,255 @@ export const de: Messages = {
         ],
       },
     },
+    ueda: {
+      line: 'Menschen im Sand, aufgestellt wie Spielfiguren',
+      quiet: {
+        start: 'Eine Familie im Sand. Lass dir Zeit.',
+        question: 'Überschneidet sich hier irgendjemand?',
+        answer: 'Nein. Alle haben ihr eigenes Stück leeren Himmel, und so liest du sie nacheinander, wie Wörter in einer Zeile. Es ist Uedas eigene Familie, die sich selbst spielt.',
+        shoot: 'Such einen schlichten Ort: einen Strand, ein Feld, einen leeren Parkplatz. Gib allen etwas zu tun und Platz auf beiden Seiten, und geh so weit zurück, dass sie getrennt bleiben.',
+      },
+      about:
+        'Ueda, 1913 geboren, lebte in Tottori, nahe den bekanntesten Sanddünen Japans, und nutzte sie als Studio unter freiem Himmel. Die Bilder sind inszeniert und verspielt, und der Stil hat einen eigenen Namen: „Ueda-cho“, der Ueda-Ton.',
+      works: [
+        {
+          title: 'Papa, Mama und die Kinder',
+          notice: 'Geh die Reihe von links nach rechts durch. Was halten oder tun die Einzelnen? Stell dir nun vor, alle stünden still und mit leeren Händen da. Was geht verloren?',
+        },
+        {
+          title: 'Kinder rund ums Jahr',
+          notice: 'Der Boden ist ein schmaler Streifen, der Rest ist Himmel. Deck den Mast rechts mit dem Finger ab. Was hat er zusammengehalten?',
+        },
+        {
+          title: 'Mädchen im Sand',
+          notice: 'Ein Mädchen ist nah, die anderen werden dahinter immer kleiner. Spielen sie zusammen, oder ist jedes für sich? Achte darauf, dass sich niemand berührt.',
+        },
+      ],
+      lookFor: [
+        'Lücken. Was wäre anders, wenn zwei Personen näher beieinanderstünden?',
+        'Der Horizont. Ist er ein Ort oder nur eine Linie zum Draufstehen?',
+        'Requisiten: ein Hut, ein Schirm, ein Fahrrad. Was tun sie für die Form?',
+      ],
+      exercise: {
+        title: 'Figuren auf dem Brett',
+        steps: [
+          'Bitte drei Menschen um eine halbe Stunde und geh mit ihnen an einen Ort mit ruhigem Hintergrund.',
+          'Stell sie mit großen Abständen in eine Reihe und gib allen einen einfachen Gegenstand.',
+          'Geh weit zurück, halte die Kamera gerade und lass mehr Himmel als Boden.',
+          'Versetze eine Person und fotografiere noch einmal. Welcher Abstand wirkt besser?',
+        ],
+      },
+    },
+    domon: {
+      line: 'Das echte Leben, nie gestellt: Kinder und Straßen nach dem Krieg',
+      quiet: {
+        start: 'Ein Haufen Kinder. Lass dir Zeit.',
+        question: 'Was machen sie alle?',
+        answer: 'Sie spielen Oshikura Manju, ein Schubsspiel, das warm hält. Einige lachen, eines schaut aus dem Bild hinaus, und niemand stellt sich für die Kamera auf. Zuerst war das Spiel da, dann das Foto.',
+        shoot: 'Such Menschen, die mit einem Spiel oder einer Arbeit beschäftigt sind, und frag, ob du fotografieren darfst. Bleib, bis sie dich vergessen, und warte, bis alle etwas anderes tun.',
+      },
+      about:
+        'Domon, 1909 geboren, forderte einen Realismus, der „absolut ungestellt“ ist. Anfang der 1950er-Jahre waren das die Kinder von Koto, einem Arbeiterviertel in Tokio. Später folgten Menschen in Hiroshima, die mit den Folgen der Bombe lebten, und eine lange Serie über alte Tempel.',
+      works: [
+        {
+          title: 'Drachensteigen',
+          notice: 'Die Straße ist breit und fast leer. Folge dem Gesicht des Kindes hinauf zum Drachen. Welcher Teil des Bildes fühlt sich nach Wind an?',
+        },
+        {
+          title: 'Kritzeleien',
+          notice: 'Die Wand ist voller Zeichnungen, und zwei dunkle Köpfe gehen davor fast unter. Was hast du zuerst gesehen: die Zeichnungen oder die Kinder?',
+        },
+      ],
+      lookFor: [
+        'Beschäftigte Gesichter. Wer hat die Kamera bemerkt und wer nicht?',
+        'Boden und Wände. Was verraten sie über Ort und Zeit?',
+        'Der Höhepunkt. Was würde dem Bild eine Sekunde früher fehlen?',
+      ],
+      exercise: {
+        title: 'Abwarten',
+        steps: [
+          'Such dir eine Stelle, an der etwas los ist: einen Marktstand, einen Spielplatz, eine Werkstatt. Bei Kindern frag zuerst die Eltern.',
+          'Bleib dreißig Minuten und beweg dich nur ein paar Schritte.',
+          'Bitte um nichts und arrangiere nichts. Fotografiere nur, wenn sich etwas ändert.',
+          'Behalte ein Bild. Schreib auf, was kurz davor geschah.',
+        ],
+      },
+    },
+    tomatsu: {
+      line: 'Japan nach dem Krieg, in Dingen, Haut und Straßen',
+      quiet: {
+        start: 'Eine Uhr. Lass dir Zeit.',
+        question: 'Wie spät ist es auf ihr?',
+        answer: 'Zwei Minuten nach elf. Sie blieb stehen, als am 9. August 1945 die Atombombe auf Nagasaki fiel. Tomatsu fotografierte sie sechzehn Jahre später, allein auf hellem Grund, ohne etwas, das ihre Aussage mildert.',
+        shoot: 'Such einen Gegenstand, der etwas durchgemacht hat. Leg ihn auf eine schlichte Fläche, beleuchte ihn von der Seite und lass alles weg, was ihn erklärt.',
+      },
+      about:
+        'Tomatsu, 1930 in Nagoya geboren, gründete 1959 die Fotografengruppe VIVO mit und prägte viele, die danach kamen, auch Moriyama. Das Werk führt von Nagasaki und amerikanischen Stützpunkten zu den Studentenprotesten in Shinjuku und später nach Okinawa.',
+      works: [
+        {
+          title: 'Protest 1',
+          notice: 'Eine Gestalt rennt, und alles um sie herum ist verwischt. Läuft sie auf etwas zu oder davor weg? Woran erkennst du das im Bild?',
+        },
+        {
+          title: 'Protest 2',
+          notice: 'Der größte Teil des Bildes ist schwarz oder ausgebranntes Weiß. Wie wenig kannst du sehen und trotzdem wissen, dass der Moment angespannt ist?',
+        },
+      ],
+      lookFor: [
+        'Dinge, die für Menschen stehen. Wem gehörte das?',
+        'Oberflächen: Haut, Glas, Asphalt, Metall. Welche könntest du fast berühren?',
+        'Was das Bild nicht sagt. Wo hast du den Titel gebraucht?',
+      ],
+      exercise: {
+        title: 'Beweisstücke',
+        steps: [
+          'Such dir einen Ort mit Vergangenheit: einen Bahnhof, einen alten Laden, die Küche deiner Familie.',
+          'Fotografiere dort zehn Dinge oder Spuren, aber keine Menschen.',
+          'Füll mit jedem das ganze Bild. Licht von der Seite macht die Oberfläche sichtbar.',
+          'Leg fünf in eine Reihe und zeig sie jemandem. Frag, was dort geschehen ist.',
+        ],
+      },
+    },
+    fukase: {
+      line: 'Raben, Familie und eine lange Einsamkeit',
+      quiet: {
+        start: 'Ein Rabe. Lass dir Zeit.',
+        question: 'Wie viel von dem Vogel siehst du wirklich?',
+        answer: 'Kaum mehr als den Umriss und eine erhobene Kralle. Der Rest ist schwarz, und du füllst ihn mit dem, was du fühlst. Fukase begann um das Ende einer Ehe herum, Raben zu fotografieren.',
+        shoot: 'Such einen Vogel, einen Baum oder einen Menschen vor hellem Himmel. Belichte auf den Himmel, damit sie schwarz werden, und warte auf einen Umriss, der seltsam aussieht.',
+      },
+      about:
+        'Fukase, 1934 geboren, stammte aus einer Familie mit einem Fotostudio auf Hokkaido. Das Buch Ravens erschien 1986 und wird oft zu den besten Fotobüchern überhaupt gezählt. Andere Serien begleiten die Familie, eine Katze und Yoko, mit der Fukase verheiratet war.',
+      works: [
+        {
+          title: 'Raben in einer Zeitschrift',
+          notice: 'Diese Seiten erschienen 1979 in Camera Mainichi. Schwärme, Drähte, Schatten am Boden: Welches Bild beunruhigt dich, und was genau löst das aus?',
+        },
+        {
+          title: 'Kanazawa',
+          notice: 'Yoko steht in Schwarz vor dem Meer, der Wind fährt in die Ärmel. Schau nur auf den Umriss. Woran erinnert er dich?',
+        },
+      ],
+      lookFor: [
+        'Umriss. Was erkennst du allein an der Form?',
+        'Korn und Dunkelheit. Was würde Tageslicht wegnehmen?',
+        'Ein Motiv, immer wieder. Ab wann geht es nicht mehr um Vögel?',
+      ],
+      exercise: {
+        title: 'Ein Motiv, ein Gefühl',
+        steps: [
+          'Wähl ein Gefühl und ein alltägliches Ding, das es tragen könnte: Krähen, Fahrräder, Lampen.',
+          'Fotografiere dieses Ding an fünf verschiedenen Tagen: in der Dämmerung, im Regen, durch Glas.',
+          'Lass alles weg, was das Gefühl erklärt, etwa traurige Gesichter.',
+          'Bring acht Bilder in eine Reihenfolge und frag dann jemanden, was er oder sie dabei fühlt.',
+        ],
+      },
+    },
+    ishiuchi: {
+      line: 'Kleider, Haut und Räume, die sich an Menschen erinnern',
+      quiet: {
+        start: 'Ein Kleid. Lass dir Zeit.',
+        question: 'Wer hat es getragen?',
+        answer: 'Das Bild sagt es nicht, aber es lässt dich fragen: die Größe, die kleinen Blumen, die Flecken. Das Kleid stammt aus Hiroshima und hat die Atombombe überdauert. Es ist beleuchtet wie etwas Kostbares, nicht wie ein Beweisstück.',
+        shoot: 'Leih dir ein Kleidungsstück von jemandem, den du liebst. Leg es am Fenster auf ein weißes Laken und fotografiere es senkrecht von oben, als wäre der Mensch da.',
+      },
+      about:
+        'Ishiuchi, 1947 geboren, wuchs in Yokosuka auf, einer Hafenstadt mit großem amerikanischem Stützpunkt, und begann mit deren Straßen und mit alten Wohnhäusern. Später kamen Narben, die Sachen einer Mutter und ab 2007 Kleider von Menschen, die in Hiroshima waren, als die Bombe fiel. 2014 folgte der Hasselblad Award.',
+      works: [
+        {
+          title: 'mother’s',
+          notice: 'Ein benutzter Lippenstift, größer als in Wirklichkeit. Schau auf die abgenutzte Spitze. Was erzählt sie dir, was ein Porträt nicht könnte?',
+        },
+        {
+          title: 'Apartment',
+          notice: 'Ein dunkler Flur mit Licht am Ende. Woran merkst du, dass hier Menschen wohnen? Was würdest du hören?',
+        },
+      ],
+      lookFor: [
+        'Spuren: Falten, Flecken, Flicken. Welche stammen von einem Menschen?',
+        'Größe. Was passiert, wenn etwas Kleines das Bild füllt?',
+        'Licht und Stoff. Wo scheint das Gewebe zu leuchten?',
+      ],
+      exercise: {
+        title: 'Ein Porträt ohne Gesicht',
+        steps: [
+          'Bitte jemanden aus deiner Familie oder deinem Freundeskreis um fünf Dinge, die er oder sie täglich benutzt.',
+          'Leg jedes an ein Fenster, auf etwas Schlichtes. Ohne Blitz.',
+          'Füll das Bild und such nach Abnutzung statt nach Schönheit.',
+          'Zeig der Person die fünf Bilder. Frag, welches ihr am ähnlichsten ist.',
+        ],
+      },
+    },
+    hatakeyama: {
+      line: 'Wie Menschen das Land formen und wie es antwortet',
+      quiet: {
+        start: 'Eine Bucht. Lass dir Zeit.',
+        question: 'Wann hast du das Dach bemerkt?',
+        answer: 'Das Wasser ist still und das Licht weich, deshalb wirkt das Bild zuerst ruhig. Dann werden aus den Brettern Häuser. Das ist Rikuzentakata, Hatakeyamas Heimatstadt, sieben Wochen nach dem Tsunami vom März 2011.',
+        shoot: 'Fotografiere etwas Zerbrochenes so, wie du eine Aussicht fotografieren würdest: aus der Ferne, gerade, in weichem Licht. Lass andere langsam herausfinden, was es ist.',
+      },
+      about:
+        'Hatakeyama, 1958 geboren, fotografierte für Lime Works Japans Kalksteinbrüche und Zementwerke und für Blast die Sprengungen in Steinbrüchen. Seit dem Tsunami von 2011 begleitet eine Serie über Rikuzentakata die Stadt durch Verlust und Wiederaufbau.',
+      works: [
+        {
+          title: '5. August 2012',
+          notice: 'Vorn liegen Fundamente aus Beton, dahinter zieht eine Reihe aus Lichtern und Menschen vorbei. Was stand hier früher? Was trägt die blaue Stunde bei?',
+        },
+        {
+          title: 'Seite der Galerie',
+          notice: 'Ein Steinbruch, ein dunkler Hügel, ein Turm hinter Regentropfen, ein Baum. Was davon haben Menschen gemacht? Schau noch einmal auf den Baum: Warum ist eine Hälfte kahl?',
+        },
+      ],
+      lookFor: [
+        'Menschenhand. Welche Linien würde die Natur nie ziehen?',
+        'Abstand. Warum ist niemand nah?',
+        'Daten als Titel. Was gibt ein Datum einer Aussicht?',
+      ],
+      exercise: {
+        title: 'Bevor es sich ändert',
+        steps: [
+          'Such einen Ort, der in einem Jahr anders aussehen wird: eine Baustelle, ein Feld, ein Flussufer.',
+          'Stell dich dorthin, wo du wieder stehen kannst. Notiere die Stelle und das Objektiv.',
+          'Halte die Kamera gerade und wähl weiches Licht. Das Datum ist der einzige Titel.',
+          'Komm einmal im Monat zurück. Schreib nach drei Besuchen auf, was sich verändert hat.',
+        ],
+      },
+    },
+    shiga: {
+      line: 'Nachtszenen, inszeniert mit den Menschen vor Ort',
+      quiet: {
+        start: 'Zwei Menschen in der Nacht. Lass dir Zeit.',
+        question: 'Was wächst da aus ihnen heraus?',
+        answer: 'Ein entwurzelter Baum, die Wurzeln in der Luft. Der Blitz zeigt ihn hart und klar, und das Dunkel verbirgt alles, was ihn erklären könnte. So sieht etwas Wirkliches aus wie ein Traum.',
+        shoot: 'Bitte abends jemanden, sich draußen mit etwas Großem hinzustellen: einem Ast, einem Laken, einer Leiter. Nimm den Blitz und lass den Rest der Welt schwarz werden.',
+      },
+      about:
+        'Shiga, 1980 geboren, zog nach Kitakama, in ein kleines Dorf an der Küste von Miyagi, hielt dort die Dorffeste fotografisch fest und machte mit der Nachbarschaft seltsame Bilder. Der Tsunami von 2011 traf das Dorf. Die Serie Rasen Kaigan, „Spiralküste“, enthält beide Zeiten, davor und danach.',
+      works: [
+        {
+          title: 'Rita',
+          notice: 'Eine kleine Gestalt sitzt in der Ecke, und auf dem Boden liegt etwas Großes, Dunkles. Welche Geschichte hast du dir ausgedacht, und welches Detail hat sie ausgelöst?',
+        },
+        {
+          title: 'Arbeiten',
+          notice: 'Wähl ein Bild aus der Liste und rate, wie es entstanden ist, bevor du es öffnest. Welcher Teil war wirklich da?',
+        },
+        { title: 'Neueste Beiträge' },
+      ],
+      lookFor: [
+        'Blitz. Was zeigt er, was Tageslicht nicht zeigen würde?',
+        'Unmögliche Dinge, die wirklich dort standen. Wie wurde das gemacht?',
+        'Die Menschen im Bild. Worauf mussten sie sich einlassen?',
+      ],
+      exercise: {
+        title: 'Einen Traum bauen',
+        steps: [
+          'Schreib einen Traum oder eine Familiengeschichte in zwei Sätzen auf.',
+          'Wähl ein Bild daraus und bau es aus Dingen, die du zu Hause hast. Ohne spätere Bearbeitung.',
+          'Bitte jemanden, darin mitzuspielen, und entscheidet gemeinsam, wie die Person steht.',
+          'Fotografiere es nachts mit Blitz. Zeig es ohne die Geschichte und frag, was andere sehen.',
+        ],
+      },
+    },
   },
 };

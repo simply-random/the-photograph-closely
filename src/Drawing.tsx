@@ -195,6 +195,87 @@ const PRINTS: [x: number, y: number, size: number, turn: number, tone: string, p
   [206, 116, 1.15, 4, '#8b7652', <path d="M0 20Q9 5 21 8Q28 11 23 16Q20 12 16 16Q14 22 40 21v9H0z" fill="#ece0c4" />],
 ];
 
+/* Ueda: a few people on bare sand, each with a shadow and a job. Drawn standing at 0, 0. */
+const GENT =
+  limb([0, -46, 5], [0, -34, 5.5], [0, -22, 5]) + limb([-2, -24, 3], [-3, -12, 2.5], [-4, 0, 2]) + limb([2, -24, 3], [4, -12, 2.5], [5, 0, 2]) +
+  limb([4, -45, 2.2], [10, -36, 2], [15, -28, 1.5]) + limb([-4, -45, 2.2], [-9, -36, 2], [-8, -27, 1.5]) + ball(0, -56, 4.6) + 'M-9-58v1.6H9V-58zM-5-58h10v-6q-5-3-10 0z';
+const JUMPER =
+  limb([0, -40, 3.6], [0, -31, 4], [0, -24, 3.6]) + limb([-1, -24, 2.4], [-9, -20, 2], [-14, -27, 1.4]) + limb([1, -24, 2.4], [10, -21, 2], [17, -15, 1.4]) +
+  limb([3, -39, 1.7], [10, -46, 1.5], [15, -54, 1.1]) + limb([-3, -39, 1.7], [-10, -45, 1.5], [-16, -51, 1.1]) + ball(0, -48.5, 4.2);
+const LADY =
+  limb([0, -45, 4], [0, -36, 3.6]) + 'M-3.6-37L-11-10h22L3.6-37z' + limb([-3, -12, 1.8], [-3, 0, 1.4]) + limb([3, -12, 1.8], [3, 0, 1.4]) +
+  limb([3, -44, 1.9], [10, -42, 1.7], [12, -52, 1.3]) + limb([-3, -44, 1.9], [-7, -34, 1.7], [-5, -25, 1.3]) + ball(0, -54, 4.3) +
+  'M11.5-86h1.2v36h-1.2zM-12-72Q12-102 36-72Q32-76 28-72Q24-76 20-72Q16-76 12-72Q8-76 4-72Q0-76-4-72Q-8-76-12-72z';
+const CHAIR = 'M-9-34h2.4V0h-2.4zM6-17h2.4V0H6zM-9-19H8.4v3H-9zM-9-34h3v3h-3z';
+const onSand = (x: number, y: number, shape: string, lift = 0) => (
+  <g key={x} transform={`translate(${x} ${y})`}>
+    <path d={shape} transform={`translate(${lift * 1.4} ${lift * 0.3}) skewX(-64) scale(1 -.36)`} fill="#3c3a36" opacity=".38" filter="url(#ue-soft)" />
+    <path d={shape} transform={`translate(0 ${-lift})`} fill="#171614" />
+  </g>
+);
+
+/* Domon: a spinning top on ground that children have drawn on. */
+const CHALK =
+  'M30 196L74 96h58l8 100M66 114h67M57 134h78M48 158h89M97 114l-1 20M93 158l-3 38' +
+  'M196 66a17 17 0 1 0 .1 0M190 78v3M202 78v3M188 88q8 8 17 0M196 60V48M214 70l9-7M178 70l-9-7M217 86l11 2M175 86l-11 2' +
+  'M20 40q14-14 28 0t28 0t28 0';
+
+/* Tomatsu: an aircraft over the roofs, and somebody's washing. */
+const JET =
+  'M150-4C158-4 163 8 164 24L166 42L292 92V104L168 84L164 112L190 130V137L150 128L110 137V130L136 112L132 84L8 104V92L134 42L136 24C137 8 142-4 150-4z' +
+  'M68 62h13v24H68zM96 51h13v24H96zM191 51h13v24h-13zM219 62h13v24h-13z';
+const WASHING =
+  'M30 158l22 2-1 25-20-1zM60 160l9 1 3 6 5-5 9 1 6 9-6 4-2-3-1 17-18-1-1-17-3 3-5-5zM104 163l17 1 2 24-7 0-2-16-4 16-7 0zM140 165l26 0-1 20-25 0zM182 164l19-1 1 27-19 0zM216 162l8-1 5 5 4-6 9-1 5 9-6 4-2-3 1 16-18 1-1-16-3 3-5-5z';
+
+/* Fukase: ravens in a winter tree. */
+const PERCHED = 'M-10 7C-12-1-7-8 0-9C1-14 7-16 11-13L18-10L11-9C10-3 7 4 1 7L-3 9L-17 17L-13 9z';
+const FLYING = 'M-2 2C-8-7-18-11-30-9C-22-6-20-3-17-1L-12 1L-9 4L-4 5L-9 13L0 8L8 6L13 4L8 1C14-6 22-9 33-5C25-14 12-14 4-3z';
+const branches = (() => {
+  const r = dice(23);
+  const out: string[] = [];
+  const grow = (x: number, y: number, angle: number, length: number, width: number) => {
+    const [x2, y2] = [x + Math.cos(angle) * length, y + Math.sin(angle) * length];
+    out.push(limb([x, y, width], [x2, y2, width * 0.66]));
+    if (length < 9) return;
+    for (const side of [-1, 1]) grow(x2, y2, angle + side * r(0.2, 0.62), length * r(0.66, 0.84), width * 0.62);
+  };
+  grow(226, 214, -1.75, 52, 6);
+  return out.join('');
+})();
+
+/* Ishiuchi: an old glove, with light coming through it. */
+const GLOVE =
+  'M118 206C121 180 121 164 114 146C106 130 92 116 84 104C78 95 88 87 96 94C106 103 114 112 122 117C121 96 114 66 112 44C111 33 123 31 126 42C130 62 134 84 138 98C138 76 137 48 139 27C140 16 152 16 153 27C154 50 154 76 155 98C159 80 163 56 168 38C171 28 182 31 180 42C177 64 173 86 171 106C176 94 183 80 190 70C196 62 205 68 201 77C193 96 186 118 182 138C177 162 178 184 182 206z';
+
+/* Hatakeyama: a blast in a quarry. */
+const BLAST: Point = [172, 120];
+const rubble = (() => {
+  const r = dice(31);
+  return times(170, () => {
+    const angle = -Math.PI / 2 + r(-1.25, 1.25);
+    const far = r(0, 1) ** 1.3;
+    const reach = 18 + far * 135;
+    const size = r(0.8, 5.4) * (1.1 - far * 0.55);
+    const [x, y] = [BLAST[0] + Math.cos(angle) * reach, BLAST[1] + 12 + Math.sin(angle) * reach * 0.86];
+    const corners = times(5, (k) => {
+      const a = k * 1.257 + r(-0.35, 0.35);
+      return `${n1(x + Math.cos(a) * size * r(0.7, 1.2))} ${n1(y + Math.sin(a) * size * r(0.6, 1.1))}`;
+    });
+    return { d: `M${corners.join('L')}z`, tone: ['#f4ead9', '#c9b699', '#8d7860', '#5b4a3b'][Math.floor(r(0, 4))] };
+  });
+})();
+
+/* Shiga: a spiral of lit stones on a beach at night. */
+const spiral = (() => {
+  const r = dice(5);
+  return times(46, (i) => {
+    const angle = i * 0.36 + 0.6;
+    const reach = 10 + i * 2.75;
+    const y = 128 + Math.sin(angle) * reach * 0.4;
+    return { x: n1(150 + Math.cos(angle) * reach), y: n1(y), size: n1((1.6 + (y - 70) * 0.042) * r(0.8, 1.25)), turn: Math.round(r(-25, 25)) };
+  }).sort((a, b) => a.y - b.y);
+})();
+
 const SKETCHES: Record<string, React.ReactNode> = {
   moriyama: (
     <>
@@ -534,6 +615,206 @@ const SKETCHES: Record<string, React.ReactNode> = {
         </g>
       ))}
       {grain('ya', 0.5, 1.6, 0.35)}
+    </>
+  ),
+  ueda: (
+    <>
+      {fade('ue-sky', [0, '#b9b7b1'], [0.6, '#dedcd6'], [1, '#efede7'])}
+      {fade('ue-sand', [0, '#d9d5cb'], [0.3, '#c4bfb3'], [1, '#98938a'])}
+      {blur('ue-soft', 0.9)}
+      {blur('ue-dune', 5)}
+      <path fill="url(#ue-sky)" d={all} />
+      <path d="M-10 138C60 126 130 132 190 138S280 142 310 134V210H-10z" fill="url(#ue-sand)" />
+      <path d="M-10 178C70 156 150 168 220 184S300 196 310 192V210H-10z" fill="#7f7a70" opacity=".4" filter="url(#ue-dune)" />
+      <path d={times(9, (i) => `M${-20 + i * 9} ${166 + i * 4}q60-9 120 0t120 2t120-3`).join('')} fill="none" stroke="#fff" strokeWidth=".7" opacity=".3" />
+      {onSand(52, 146, GENT)}
+      {onSand(118, 144, JUMPER, 22)}
+      {onSand(186, 149, LADY)}
+      {onSand(254, 147, CHAIR)}
+      <path d="M245 82h18v1.6h-18zM249 82v-6q5-3 10 0v6z" fill="#171614" transform="rotate(-14 254 80)" />
+      {grain('ue', 0.85, 1.8, 0.35)}
+    </>
+  ),
+  domon: (
+    <>
+      {glow('do-sun', [0, '#c9c7c1'], [1, '#6d6b67'])}
+      {blur('do-soft', 0.7)}
+      <filter id="do-chalk" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="2" seed="3" result="n" />
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="3.4" result="line" />
+        <feColorMatrix in="n" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 -7 0 0 4.2" result="gaps" />
+        <feComposite in="line" in2="gaps" operator="in" />
+      </filter>
+      <ellipse cx="176" cy="92" rx="260" ry="190" fill="url(#do-sun)" />
+      <path d="M-10 62C60 70 92 54 150 62S262 40 310 50M210 210C214 176 236 168 232 128S262 92 310 96" fill="none" stroke="#2b2a28" strokeWidth="1.3" opacity=".7" />
+      <path d={CHALK} fill="none" stroke="#fdfcf7" strokeWidth="3.1" strokeLinecap="round" strokeLinejoin="round" filter="url(#do-chalk)" />
+      {/* The shadow of somebody mid-hop, whoever they are. */}
+      <g transform="translate(254 204) rotate(-16) scale(1.75)" opacity=".85" filter="url(#do-soft)">
+        <path d={JUMPER} fill="#121110" />
+      </g>
+      <g transform="translate(160 128)">
+        <path d="M2 27C30 20 74 30 96 46C64 48 24 44 2 29z" fill="#100f0e" opacity=".8" filter="url(#do-soft)" />
+        <path d="M-27-6C-27-14 27-14 27-6C25 8 6 20 1 28h-2C-6 20-25 8-27-6z" fill="#1b1a19" />
+        <ellipse cy="-7" rx="27" ry="8.5" fill="#4b4946" />
+        {[21, 15, 9].map((r) => (
+          <ellipse key={r} cy="-7" rx={r} ry={r * 0.31} fill="none" stroke="#dedbd3" strokeWidth="1.1" opacity=".75" />
+        ))}
+        <path d="M-2-8v-13q2-3 4 0v13z" fill="#dedbd3" />
+        <path d="M-24 1C-14 9-4 11 8 9" fill="none" stroke="#fff" strokeWidth="1.6" opacity=".7" />
+        <path d="M-35-12q-7 8 1 17M36-14q8 8 0 18" fill="none" stroke="#fff" strokeWidth="1.3" opacity=".6" strokeLinecap="round" />
+      </g>
+      {grain('do', 0.8, 3, 0.55)}
+    </>
+  ),
+  tomatsu: (
+    <>
+      {fade('to-sky', [0, '#8d8d8b'], [0.55, '#dcdcd8'], [1, '#f6f6f2'])}
+      {blur('to-air', 1.4)}
+      {blur('to-haze', 10)}
+      <path fill="url(#to-sky)" d={all} />
+      <ellipse cx="60" cy="96" rx="90" ry="26" fill="#fff" opacity=".7" filter="url(#to-haze)" />
+      <g transform="rotate(-9 150 100) translate(8 -16)" filter="url(#to-air)">
+        <path d={JET} fill="#0c0c0c" />
+        <path d="M150 12v92M30 97l100-34M270 97L170 63" stroke="#5a5a58" strokeWidth="1.1" fill="none" />
+      </g>
+      <path d="M-10 190l34-12 30 11 20-7 34 13 26-10 36 12 30-13 32 11 26-9 30 12 32-10v32H-10z" fill="#0a0a0a" />
+      <path d="M262 206V122M252 132h20M254 140h16M16 206v-58" stroke="#0a0a0a" strokeWidth="2" />
+      <path d="M16 153Q140 176 262 152" fill="none" stroke="#0a0a0a" strokeWidth="1.1" />
+      <path d={WASHING} fill="#fbfbf7" stroke="#2a2a29" strokeWidth=".7" />
+      {grain('to', 0.8, 3.4, 0.7)}
+    </>
+  ),
+  fukase: (
+    <>
+      {glow('fu-moon', [0, '#f2f2f0'], [0.25, '#b9b9b7'], [1, '#2a2a2b'])}
+      {blur('fu-air', 1.1)}
+      {blur('fu-snow', 1.8)}
+      <path fill="#2a2a2b" d={all} />
+      <ellipse cx="104" cy="80" rx="215" ry="170" fill="url(#fu-moon)" />
+      <path d={branches} fill="#060606" />
+      <g fill="#060606">
+        {([[250, 104, 1.25, 1], [196, 84, 1, -1], [214, 136, 1.15, 1], [274, 74, 0.9, -1], [176, 117, 0.85, -1]] as const).map(([x, y, size, way]) => (
+          <g key={x} transform={`translate(${x} ${y}) scale(${size * way} ${size})`}>
+            <path d={PERCHED} />
+            <circle cx="9" cy="-11" r="1.3" fill="#fff" />
+          </g>
+        ))}
+        <g filter="url(#fu-air)">
+          {([[74, 62, 1.5, -14], [136, 30, 0.9, 12], [26, 112, 1.05, 8], [112, 122, 0.7, -20], [34, 26, 0.6, 16]] as const).map(([x, y, size, turn]) => (
+            <path key={x} d={FLYING} transform={`translate(${x} ${y}) rotate(${turn}) scale(${size})`} />
+          ))}
+        </g>
+        <path d="M-10 186Q80 172 170 184T310 178V210H-10z" />
+      </g>
+      <g fill="#fff" filter="url(#fu-snow)">
+        {([[48, 150, 4], [150, 64, 3], [92, 24, 2.6], [206, 32, 4.4], [286, 142, 3.4], [128, 158, 3], [12, 62, 3]] as const).map(([x, y, r]) => (
+          <circle key={x} cx={x} cy={y} r={r} opacity=".75" />
+        ))}
+      </g>
+      {grain('fu', 0.7, 4, 0.85)}
+    </>
+  ),
+  ishiuchi: (
+    <>
+      {glow('is-box', [0, '#e9f4f8'], [0.5, '#a9c8d8'], [1, '#54788f'])}
+      <linearGradient id="is-silk" x1="0" y1="0" x2="1" y2="1">
+        <stop stopColor="#ffffff" />
+        <stop offset=".5" stopColor="#f3f2ec" />
+        <stop offset="1" stopColor="#cdd6d8" />
+      </linearGradient>
+      {blur('is-soft', 3)}
+      {blur('is-stain', 4)}
+      <clipPath id="is-hand">
+        <path d={GLOVE} />
+      </clipPath>
+      <ellipse cx="150" cy="100" rx="225" ry="160" fill="url(#is-box)" />
+      <g transform="rotate(11 150 110)">
+        <path d={GLOVE} fill="#1f3c4e" opacity=".5" transform="translate(4 5)" filter="url(#is-soft)" />
+        <path d={GLOVE} fill="url(#is-silk)" opacity=".93" />
+        <g clipPath="url(#is-hand)">
+          <g filter="url(#is-stain)">
+            <ellipse cx="160" cy="134" rx="20" ry="13" fill="#b98a55" opacity=".5" />
+            <ellipse cx="121" cy="54" rx="9" ry="13" fill="#b98a55" opacity=".45" />
+            <ellipse cx="136" cy="176" rx="12" ry="9" fill="#b07c48" opacity=".4" />
+            <path d="M132 92C140 120 138 160 130 200M166 108C160 130 162 170 170 200" stroke="#fff" strokeWidth="8" fill="none" opacity=".75" />
+          </g>
+          <path d="M116 138Q148 152 184 132M118 147Q150 158 181 144M124 118Q134 126 138 100M156 100Q160 122 170 108" fill="none" stroke="#7f949e" strokeWidth=".9" opacity=".6" />
+          <path d={times(8, (i) => `M${112 + i * 10} 170q5 7 10 0M${112 + i * 10} 177q5 7 10 0`).join('')} fill="none" stroke="#8fa9b6" strokeWidth="1.2" opacity=".9" />
+        </g>
+        <path d="M132 88L134 128M147 84V126M163 90L159 128" fill="none" stroke="#7f949e" strokeWidth="1" strokeDasharray="2.6 2" opacity=".75" />
+        <path d={GLOVE} fill="none" stroke="#7f949e" strokeWidth=".9" opacity=".7" />
+        <circle cx="148" cy="190" r="3.4" fill="#fffdf8" stroke="#7f949e" strokeWidth=".7" />
+        {/* A darned fingertip, and a sprig of embroidery on the back. */}
+        <path d="M113 39l10 8M112 43l10 8M113 48l8 6M122 38l-9 9M124 43l-10 9" stroke="#56717f" strokeWidth=".9" fill="none" />
+        <path d="M151 164Q148 146 152 130M150 152q-9-2-12-9M150 145q9-2 12-9" fill="none" stroke="#7fa08c" strokeWidth="1.3" />
+        {([[152, 127], [137, 141], [163, 134]] as const).map(([x, y]) => (
+          <path key={x} d={times(5, (i) => ball(x + Math.cos(i * 1.257) * 3, y + Math.sin(i * 1.257) * 3, 2.1)).join('')} fill="#c98a96" />
+        ))}
+      </g>
+      {grain('is', 0.9, 1.1, 0.22)}
+    </>
+  ),
+  hatakeyama: (
+    <>
+      {fade('hy-sky', [0, '#6f9cc0'], [1, '#dfe6e4'])}
+      {glow('hy-dust', [0, '#fffaf0'], [0.5, '#eadcc6', 0.85], [1, '#d9c5a8', 0])}
+      {blur('hy-soft', 6)}
+      <filter id="hy-rock" x="0" y="0" width="100%" height="100%" colorInterpolationFilters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency=".03 .13" numOctaves="4" seed="12" />
+        <feColorMatrix values="0 0 0 0 .25  0 0 0 0 .18  0 0 0 0 .12  3.6 0 0 0 -1.7" result="cracks" />
+        <feComposite in="cracks" in2="SourceAlpha" operator="in" />
+      </filter>
+      <path fill="url(#hy-sky)" d={all} />
+      <path d="M-10 92L30 84l34 6 40-22 52 4 48-16 40 10 66-14v60H-10z" fill="#b79f83" />
+      {/* Each bench of the quarry: a lit ledge above a dark wall. */}
+      {([[88, '#cdb899', '#a58b6d'], [112, '#dcc8aa', '#98795b'], [138, '#e6d5ba', '#8a6a4d'], [166, '#eee0c8', '#7a5a40']] as const).map(([y, ledge, wall], i) => (
+        <g key={y}>
+          <path d={`M-10 ${y + 6}L${60 + i * 12} ${y}L${170 - i * 9} ${y + 5}L310 ${y - 5}V210H-10z`} fill={wall} />
+          <path d={`M-10 ${y + 6}L${60 + i * 12} ${y}L${170 - i * 9} ${y + 5}L310 ${y - 5}v6L${170 - i * 9} ${y + 12}L${60 + i * 12} ${y + 6}L-10 ${y + 12}z`} fill={ledge} />
+        </g>
+      ))}
+      <path d="M-10 94L60 88l110 5 140-10v127H-10z" filter="url(#hy-rock)" opacity=".6" />
+      <g filter="url(#hy-soft)">
+        {([[172, 116, 62, 46], [138, 96, 36, 30], [206, 90, 40, 36], [176, 66, 34, 36], [110, 126, 34, 18], [238, 124, 38, 20]] as const).map(([x, y, rx, ry]) => (
+          <ellipse key={x} cx={x} cy={y} rx={rx} ry={ry} fill="url(#hy-dust)" />
+        ))}
+      </g>
+      {rubble.map(({ d, tone }, i) => (
+        <path key={i} d={d} fill={tone} />
+      ))}
+      <ellipse cx="172" cy="128" rx="46" ry="20" fill="#fffaf0" opacity=".85" filter="url(#hy-soft)" />
+      {grain('hy', 0.85, 1.5, 0.3)}
+    </>
+  ),
+  shiga: (
+    <>
+      {fade('sh-sky', [0, '#05030f'], [0.55, '#1a0b3a'], [1, '#5c1250'])}
+      {fade('sh-sand', [0, '#3a0d3c'], [0.5, '#180920'], [1, '#07040b'])}
+      {glow('sh-flash', [0, '#ff5a8a', 0.85], [0.5, '#c4206e', 0.4], [1, '#5c1250', 0])}
+      {glow('sh-teal', [0, '#5ffff0', 0.9], [1, '#0a8f9a', 0])}
+      {blur('sh-soft', 2.6)}
+      <path fill="url(#sh-sky)" d={all} />
+      <path d="M0 74h300v4q-60 5-120 1T60 80T0 78z" fill="#5ffff0" opacity=".45" filter="url(#sh-soft)" />
+      <path d="M-10 78h320v130H-10z" fill="url(#sh-sand)" />
+      <ellipse cx="150" cy="130" rx="170" ry="66" fill="url(#sh-flash)" />
+      <ellipse cx="150" cy="126" rx="52" ry="24" fill="url(#sh-teal)" />
+      {spiral.map(({ x, y, size, turn }) => (
+        <g key={`${x} ${y}`} transform={`translate(${x} ${y}) rotate(${turn})`}>
+          <ellipse cx={n1(size * 0.9)} cy={n1(size * 0.55)} rx={n1(size * 1.5)} ry={n1(size * 0.5)} fill="#05020a" opacity=".8" />
+          <ellipse rx={n1(size * 1.2)} ry={n1(size * 0.85)} fill="#ffd9e6" />
+          <ellipse cx={n1(-size * 0.25)} cy={n1(-size * 0.2)} rx={n1(size * 0.7)} ry={n1(size * 0.45)} fill="#fff" />
+        </g>
+      ))}
+      {/* Somebody in the middle, under a white sheet. */}
+      <path d="M150 128C178 126 214 138 246 156C214 152 176 142 148 132z" fill="#05020a" opacity=".75" filter="url(#sh-soft)" />
+      <path d="M150 76C158 76 160 84 160 90C164 102 168 118 170 130C164 127 160 133 155 130S147 134 142 130S134 132 130 129C133 116 137 102 140 90C140 84 142 76 150 76z" fill="#f4fbff" />
+      <path d="M146 94C143 106 141 118 139 128M153 93C155 106 157 118 158 128M150 98v28" fill="none" stroke="#8fb9d6" strokeWidth="1.3" opacity=".8" />
+      <g fill="#fff">
+        {([[24, 20, 1], [70, 44, 0.7], [110, 14, 0.9], [196, 30, 1.1], [236, 12, 0.7], [272, 48, 0.9], [44, 58, 0.6], [222, 56, 0.6]] as const).map(([x, y, r]) => (
+          <circle key={x} cx={x} cy={y} r={r} opacity=".85" />
+        ))}
+      </g>
+      {grain('sh', 0.8, 2, 0.35)}
     </>
   ),
 };
