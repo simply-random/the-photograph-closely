@@ -190,6 +190,7 @@ footer {
   display: block;
   width: 100%;
   aspect-ratio: 3 / 2;
+  isolation: isolate;
 }
 .people {
   list-style: none;
