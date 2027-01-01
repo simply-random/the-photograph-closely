@@ -155,11 +155,15 @@ textarea {
 header {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   min-height: 64px;
 }
-header .plain {
-  margin-right: -16px;
+header:empty {
+  min-height: 32px;
+}
+footer .plain {
+  justify-self: start;
+  margin-left: -16px;
+  color: var(--ink);
 }
 .back {
   padding: 12px 0;

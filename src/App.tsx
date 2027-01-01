@@ -68,12 +68,7 @@ export function App() {
 
   return (
     <>
-      <header>
-        {name ? <a href="#/" className="back">{t('all')}</a> : <span />}
-        <button type="button" className="plain" onClick={() => setSettings(true)}>
-          {t('settings')}
-        </button>
-      </header>
+      <header>{name && <a href="#/" className="back">{t('all')}</a>}</header>
       {damaged && <p className="alert">{t('damaged')}</p>}
       {saveFailed && <p className="alert" role="alert">{t('saveFailed')}</p>}
       <main>
@@ -114,6 +109,9 @@ export function App() {
         )}
       </main>
       <footer>
+        <button type="button" className="plain" onClick={() => setSettings(true)}>
+          {t('settings')}
+        </button>
         <p>{t('footer')}</p>
         <p>{t('rights')}</p>
       </footer>
