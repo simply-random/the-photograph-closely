@@ -147,9 +147,6 @@ header {
   align-items: center;
   min-height: 64px;
 }
-header:empty {
-  min-height: 32px;
-}
 footer .plain {
   justify-self: start;
   margin-left: -16px;
@@ -430,6 +427,12 @@ dialog p[role='status']:empty {
 .quiet.start > .leave:last-child,
 .words .leave {
   justify-self: center;
+}
+.quiet .alert {
+  margin: 0;
+  border-color: var(--key);
+  background: #2a2a2a;
+  text-align: start;
 }
 .quiet .small,
 .quiet figcaption {

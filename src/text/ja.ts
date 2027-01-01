@@ -4,6 +4,7 @@ export const ja: Messages = {
   ui: {
     lead: '写真家をひとり選びましょう。まず見て、次に読んで、それから外に出て試してみてください。',
     all: 'すべての写真家',
+    today: '今日の一枚',
     'group.street': '街、演出、時間',
     'group.everyday': '光と日常',
     'group.color': '色と手仕事',

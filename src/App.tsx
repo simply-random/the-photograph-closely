@@ -7,6 +7,7 @@ import { Person } from './Person';
 import { Quiet } from './Quiet';
 import { Settings } from './Settings';
 import { useStore } from './store';
+import { Today } from './Today';
 
 /** The page is in the address, so the phone's back button works. */
 function usePage(): string {
@@ -33,7 +34,7 @@ export function App() {
   const heading = useRef<HTMLHeadingElement>(null);
   const first = useRef(true);
 
-  // #/id is the quiet page; #/id/more has more pictures and the guide.
+  // #/ is today's photographer; #/all lists everyone; #/id is a quiet page; #/id/more has more pictures and the guide.
   const [id, more] = page.split('/');
   const guide = GUIDES.find((g) => g.id === id);
   const name = guide && namesIn(guide, language())[0];
@@ -62,10 +63,15 @@ export function App() {
   const allow = (site: Site) => setAllowed((a) => (a.includes(site) ? a : [...a, site]));
 
   if (guide && !more) return <Quiet key={id} heading={heading} guide={guide} allow={allow} />;
+  if (!guide && id !== 'all') return <Today heading={heading} allow={allow} alert={damaged ? t('damaged') : undefined} />;
 
   return (
     <>
-      <header>{name && <a href="#/" className="back">{t('all')}</a>}</header>
+      <header>
+        <a href={guide ? '#/all' : '#/'} className="back">
+          {t(guide ? 'all' : 'today')}
+        </a>
+      </header>
       {damaged && <p className="alert">{t('damaged')}</p>}
       {saveFailed && <p className="alert" role="alert">{t('saveFailed')}</p>}
       <main>

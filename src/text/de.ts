@@ -4,6 +4,7 @@ export const de: Messages = {
   ui: {
     lead: 'Such dir einen Namen aus. Erst schauen, dann lesen, dann rausgehen und selbst ausprobieren.',
     all: 'Alle Fotograf:innen',
+    today: 'Das Foto von heute',
     'group.street': 'Straße, Inszenierung und Zeit',
     'group.everyday': 'Licht und Alltag',
     'group.color': 'Farbe und Handwerk',

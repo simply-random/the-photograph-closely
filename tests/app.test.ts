@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { freshData, parseData } from '../src/data';
 import { embedFor } from '../src/embed';
-import { GUIDES } from '../src/guides';
+import { DAYS, GUIDES, guideFor } from '../src/guides';
 import { photosIn } from '../src/photo';
 import { LANGUAGE_IDS, resolveLanguage, TEXTS } from '../src/i18n';
 
@@ -57,6 +57,24 @@ it('guides have usable, different links', () => {
     expect(kind, g.id).toBeDefined();
     expect(Boolean(quiet.ratio), g.id).toBe(kind !== 'page');
   }
+});
+
+describe('photographer for today', () => {
+  const on = (day: number, hour = 12) => guideFor(new Date(2026, 11, day, hour)).id;
+  it('gives everyone a day before anyone comes back, across the new year', () => {
+    expect([...DAYS].sort()).toEqual(GUIDES.map((g) => g.id).sort());
+    const days = GUIDES.map((_, i) => on(27 + i));
+    expect(new Set(days).size).toBe(GUIDES.length);
+    expect(on(27 + GUIDES.length)).toBe(days[0]);
+  });
+  it('changes at midnight and not before', () => {
+    expect(on(5, 0)).toBe(on(5, 23));
+    expect(on(6, 0)).not.toBe(on(5, 23));
+  });
+  it('never stays in one group two days running', () => {
+    const groups = DAYS.map((id) => GUIDES.find((g) => g.id === id)!.group);
+    groups.forEach((g, i) => expect(g).not.toBe(groups[(i + 1) % groups.length]));
+  });
 });
 
 /** The layout of a text: its keys, list lengths and placeholders, without the words. */

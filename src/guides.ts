@@ -109,6 +109,16 @@ export const GUIDES = [
 export type GuideId = (typeof GUIDES)[number]['id'];
 export const GROUPS: readonly GroupId[] = ['street', 'everyday', 'color'];
 
+/** One photographer a day, in turn. Neighbors come from different groups, so two days running never feel alike. */
+export const DAYS: readonly GuideId[] = [
+  'moriyama', 'kawauchi', 'ninagawa', 'sugimoto', 'hamada', 'araki', 'kawashima', 'yamamoto', 'hosoe', 'okuyama',
+];
+/** Whose day it is. The day changes at midnight where the reader is, and is the same for everyone on that date. */
+export function guideFor(date: Date): (typeof GUIDES)[number] {
+  const day = Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86_400_000;
+  return GUIDES.find((g) => g.id === DAYS[day % DAYS.length])!;
+}
+
 /** The name to show large, and the other way of writing it to show beside it. */
 export const namesIn = (guide: Guide, language: Language): [string, string] =>
   language === 'ja' || language === 'zh' || language === 'ko'

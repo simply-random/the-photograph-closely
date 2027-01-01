@@ -11,10 +11,16 @@ interface Props {
   heading: Ref<HTMLHeadingElement>;
   guide: Guide & { id: GuideId };
   allow: (site: Site) => void;
+  /** Small words above the name. */
+  label?: string;
+  /** Something the reader has to know first. */
+  alert?: string;
+  /** Called when the reader moves on from the first screen. */
+  onStart?: () => void;
 }
 
 /** One photograph, one question, one thing to shoot. */
-export function Quiet({ heading, guide, allow }: Props) {
+export function Quiet({ heading, guide, allow, label, alert, onStart }: Props) {
   const online = useOnline();
   const [step, setStep] = useState<Step>('start');
   const [loaded, onLoad] = useLoaded(online && step !== 'start');
@@ -47,6 +53,7 @@ export function Quiet({ heading, guide, allow }: Props) {
   /** The button just pressed disappears, so keep keyboard and screen reader users in place. */
   const go = (next: Step) => {
     setProblem('');
+    onStart?.();
     setStep(next);
     requestAnimationFrame(() => words.current?.focus({ preventScroll: true }));
   };
@@ -92,7 +99,7 @@ export function Quiet({ heading, guide, allow }: Props) {
     </button>
   );
   const back = (
-    <a href="#/" className="leave">
+    <a href="#/all" className="leave">
       {t('all')}
     </a>
   );
@@ -107,6 +114,8 @@ export function Quiet({ heading, guide, allow }: Props) {
       <main className="quiet start">
         {back}
         <div>
+          {alert && <p className="alert">{alert}</p>}
+          {label && <p className="small">{label}</p>}
           <h1 ref={heading} tabIndex={-1}>
             {name}
           </h1>

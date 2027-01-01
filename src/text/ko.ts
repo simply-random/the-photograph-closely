@@ -4,6 +4,7 @@ export const ko: Messages = {
   ui: {
     lead: '사진가를 한 명 골라 보세요. 먼저 보고, 그다음에 읽고, 밖으로 나가 직접 찍어 보세요.',
     all: '모든 사진가',
+    today: '오늘의 사진',
     'group.street': '거리, 연출, 시간',
     'group.everyday': '빛과 일상',
     'group.color': '색과 수작업',

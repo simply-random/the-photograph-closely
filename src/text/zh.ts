@@ -4,6 +4,7 @@ export const zh: Messages = {
   ui: {
     lead: '选一位摄影师。先看照片，再读文字，然后出门试一试。',
     all: '全部摄影师',
+    today: '今日照片',
     'group.street': '街头、编排与时间',
     'group.everyday': '光与日常',
     'group.color': '色彩与手工',

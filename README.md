@@ -1,6 +1,6 @@
 # The Photograph, Closely
 
-Learn to see by looking closely at great photographers. Each photographer opens on one photograph, then one question, then one thing to go and shoot, with your own photo beside it. Behind that are more pictures and a short guide.
+Learn to see by looking closely at great photographers. The app opens on a different one each day, with the full list one tap away. Each photographer opens on one photograph, then one question, then one thing to go and shoot, with your own photo beside it. Behind that are more pictures and a short guide.
 
 It runs in the browser and can be installed on a phone. The guides work with no signal once the app has been opened online; photographs need a connection. There are no accounts, ads or tracking, and your photos never leave the device.
 
@@ -26,11 +26,12 @@ Offline support only works in the built app, not in `npm run dev`.
 
 | File | What it holds |
 |---|---|
-| `src/guides.ts` | The photographers, their names and links. To add one, add it here, its words in every file in `src/text/`, and a sketch in `src/Drawing.tsx` |
+| `src/guides.ts` | The photographers, their names and links. To add one, add it here and to `DAYS`, its words in every file in `src/text/`, and a sketch in `src/Drawing.tsx` |
 | `src/text/` | Everything the app says, one file per language, in nine languages. Start with `en.ts`; the tests fail until every language has it |
 | `src/embed.ts` | Which links can be shown in the app, and how |
 | `src/data.ts` | Saved data. Everything read back, including backups, goes through `parseData` |
 | `src/Quiet.tsx` | A photographer's first page: one photograph, one question, your photo |
+| `src/Today.tsx` | The opening page: the quiet page of whoever's day it is. The order is `DAYS` in `src/guides.ts` |
 | `src/Person.tsx` | More pictures and the guide |
 | `src/photo.ts` | The reader's own photos, kept on the device and in backups |
 | `scripts/` | Builds the offline worker and the icons |

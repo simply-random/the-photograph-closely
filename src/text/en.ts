@@ -19,6 +19,7 @@ export interface Messages {
 const ui = {
   lead: 'Pick a photographer. Look first, read second, then go out and try it.',
   all: 'All photographers',
+  today: 'Today’s photograph',
   'group.street': 'Street, staging and time',
   'group.everyday': 'Light and everyday life',
   'group.color': 'Color and craft',
