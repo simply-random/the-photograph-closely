@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>The Photograph, Closely</title>
+    <meta name="description" content="Learn to see by looking closely at great photographers: what to notice, one exercise each, and your own notes." />
+    <meta name="theme-color" content="#f4f4f4" />
+    <script>
+      // Set the screen colors before the first paint.
+      try {
+        var theme = JSON.parse(localStorage.getItem('the-photograph-closely-data')).theme;
+        if (/^(light|dark)$/.test(theme)) document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    </script>
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.json" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
