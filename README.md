@@ -6,7 +6,7 @@ It runs in the browser and can be installed on a phone. The guides work with no 
 
 ## Photographs
 
-No photograph is copied into this project. Instagram and Flickr pictures are shown in those sites' own frames, from the photographer's account, and only after the reader taps to load them. Everything else is a link. The sketches are original drawings.
+No photograph is copied into this project. Pictures are shown by the sites that host them, such as Instagram, Flickr, a museum or the photographer's own site, in a frame inside the app and only after the reader taps to load them. Pages whose site does not allow that are links. The sketches are original drawings.
 
 Please keep it that way: do not add image files of other people's work without their written permission.
 

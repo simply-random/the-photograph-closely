@@ -48,7 +48,6 @@ const ui = {
   'quiet.look': 'Look',
   'quiet.looked': 'I have looked',
   'quiet.tell': 'Tell me',
-  'quiet.again': 'Look again',
   'quiet.add': 'Add your photo',
   'quiet.stays': 'It stays on this device.',
   'quiet.beside': 'See yours beside it',
@@ -78,7 +77,7 @@ const ui = {
   restored: 'Backup restored.',
   privacy: 'Privacy',
   privacyText:
-    'No account, ads or tracking. Nothing loads from Instagram or Flickr until you tap to show it. After that, the site can see your visit, as if you had opened it yourself.',
+    'No account, ads or tracking. Nothing loads from any other site until you tap to show it. After that, the site can see your visit, as if you had opened it yourself.',
 };
 
 export const en: Messages = {

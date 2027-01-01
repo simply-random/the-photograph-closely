@@ -13,10 +13,12 @@ describe('links', () => {
     ['https://www.instagram.com/someone/reel/AbC/', 'https://www.instagram.com/p/AbC/embed/'],
     ['https://www.flickr.com/photos/hamadahideaki/123/in/photostream/', 'https://www.flickr.com/photos/hamadahideaki/123/player/'],
     ['https://www.flickr.com/photos/30705201@N08/123', 'https://www.flickr.com/photos/30705201@N08/123/player/'],
+    ['https://www.sugimotohiroshi.com/seascapes-1', 'https://www.sugimotohiroshi.com/seascapes-1'],
   ])('shows %s in the app', (link, src) => expect(embedFor(link)?.src).toBe(src));
   it.each([
     'https://www.instagram.com/', 'https://www.instagram.com/explore/', 'https://www.instagram.com/p/',
     'https://www.flickr.com/photos/hamadahideaki/', 'https://notinstagram.com/someone', 'https://instagram.com.evil.test/someone',
+    'http://www.sfmoma.org/artwork/2016.489/', 'https://sfmoma.org.evil.test/', 'https://www.moma.org/collection/works/434409',
   ])('only links to %s', (link) => expect(embedFor(link)).toBeNull());
 });
 
@@ -48,10 +50,12 @@ it('guides have usable, different links', () => {
   for (const g of GUIDES) {
     expect(g.links.every((l) => /^https:/.test(l.url) && new URL(l.url).href === l.url), g.id).toBe(true);
     expect(new Set(g.links.map((l) => l.url)).size).toBe(g.links.length);
-    // A photo shown in the app needs its shape, so the page doesn't jump.
+    // Looking never means leaving the app. A photo on its own needs its shape, so the page doesn't jump.
     const quiet: { url: string; ratio?: number } = g.quiet;
     expect(new URL(quiet.url).href, g.id).toBe(quiet.url);
-    expect(Boolean(quiet.ratio), g.id).toBe(Boolean(embedFor(quiet.url)));
+    const kind = embedFor(quiet.url)?.kind;
+    expect(kind, g.id).toBeDefined();
+    expect(Boolean(quiet.ratio), g.id).toBe(kind !== 'page');
   }
 });
 

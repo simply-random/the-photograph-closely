@@ -13,7 +13,7 @@ export interface Guide {
   name: string;
   /** How the name is written where these languages are read. Everyone else also sees the Japanese one, which finds more in a search. */
   names: { ja: string; zh: string; ko: string };
-  /** The one photograph on the quiet page. Its words describe it, so change both together. `ratio` is height / width, needed when it is shown in the app. */
+  /** The one photograph on the quiet page. It must be one the app can show, and its words describe it, so change both together. `ratio` is height / width, needed on Instagram and Flickr. */
   quiet: { url: string; ratio?: number };
   /** What to look at, in the same order as `works` in the text files. */
   links: Link[];
@@ -28,7 +28,7 @@ export const GUIDES = [
   {
     id: 'moriyama', group: 'street', name: 'Daido Moriyama',
     names: { ja: '森山大道', zh: '森山大道', ko: '모리야마 다이도' },
-    quiet: { url: 'https://harvardartmuseums.org/collections/object/370630' },
+    quiet: { url: 'https://collection.topmuseum.jp/Publish/detailPage/61496' },
     links: [instagram('daidomoriyamaphotofoundation'), { url: 'https://www.moriyamadaido.com/en/photogallery/' }],
   },
   {

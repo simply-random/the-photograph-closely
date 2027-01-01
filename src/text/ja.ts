@@ -33,7 +33,6 @@ export const ja: Messages = {
     'quiet.look': '見る',
     'quiet.looked': '見ました',
     'quiet.tell': '教えて',
-    'quiet.again': 'もう一度見る',
     'quiet.add': '自分の写真を追加',
     'quiet.stays': '写真はこの端末にだけ残ります。',
     'quiet.beside': '自分の写真と並べて見る',
@@ -63,7 +62,7 @@ export const ja: Messages = {
     restored: 'バックアップを復元しました。',
     privacy: 'プライバシー',
     privacyText:
-      'アカウントも広告も追跡もありません。タップして表示するまで、InstagramやFlickrからは何も読み込みません。表示したあとは、自分でサイトを開いたときと同じように、アクセスしたことがサイトに伝わります。',
+      'アカウントも広告も追跡もありません。タップして表示するまで、ほかのサイトからは何も読み込みません。表示したあとは、自分でサイトを開いたときと同じように、アクセスしたことがサイトに伝わります。',
   },
   guides: {
     moriyama: {

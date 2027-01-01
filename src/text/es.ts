@@ -33,7 +33,6 @@ export const es: Messages = {
     'quiet.look': 'Mirar',
     'quiet.looked': 'Ya he mirado',
     'quiet.tell': 'Dímelo',
-    'quiet.again': 'Volver a mirar',
     'quiet.add': 'Añadir tu foto',
     'quiet.stays': 'Se queda en este dispositivo.',
     'quiet.beside': 'Ver la tuya al lado',
@@ -63,7 +62,7 @@ export const es: Messages = {
     restored: 'Copia de seguridad restaurada.',
     privacy: 'Privacidad',
     privacyText:
-      'Sin cuenta, anuncios ni rastreo. No se carga nada de Instagram ni de Flickr hasta que tocas para mostrarlo. A partir de ahí, el sitio puede ver tu visita, como si lo hubieras abierto tú.',
+      'Sin cuenta, anuncios ni rastreo. No se carga nada de otros sitios hasta que tocas para mostrarlo. A partir de ahí, el sitio puede ver tu visita, como si lo hubieras abierto tú.',
   },
   guides: {
     moriyama: {

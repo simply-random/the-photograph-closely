@@ -33,7 +33,6 @@ export const zh: Messages = {
     'quiet.look': '看照片',
     'quiet.looked': '我看过了',
     'quiet.tell': '告诉我',
-    'quiet.again': '再看一次',
     'quiet.add': '添加你的照片',
     'quiet.stays': '照片只留在这台设备上。',
     'quiet.beside': '和你的照片放在一起看',
@@ -63,7 +62,7 @@ export const zh: Messages = {
     restored: '备份已恢复。',
     privacy: '隐私',
     privacyText:
-      '无需账号，没有广告，也没有跟踪。在你点按显示之前，不会从 Instagram 或 Flickr 加载任何内容。点按之后，网站就能看到你的访问，和你自己打开它一样。',
+      '无需账号，没有广告，也没有跟踪。在你点按显示之前，不会从其他网站加载任何内容。点按之后，网站就能看到你的访问，和你自己打开它一样。',
   },
   guides: {
     moriyama: {

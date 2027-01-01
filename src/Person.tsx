@@ -18,6 +18,18 @@ export function useOnline(): boolean {
   return online;
 }
 
+const PATIENCE_SECONDS = 10;
+/** Whether a frame is ready. Some pages load a hundred photos before they say so, so stop waiting after a while. */
+export function useLoaded(started: boolean): [boolean, () => void] {
+  const [loaded, setLoaded] = useState(false);
+  useEffect(() => {
+    if (!started || loaded) return;
+    const timer = setTimeout(() => setLoaded(true), PATIENCE_SECONDS * 1000);
+    return () => clearTimeout(timer);
+  }, [started, loaded]);
+  return [loaded, () => setLoaded(true)];
+}
+
 interface Props {
   heading: Ref<HTMLHeadingElement>;
   guide: (typeof GUIDES)[number];
@@ -88,15 +100,16 @@ export function Person({ heading, guide, allowed, allow }: Props) {
 
 function Stage({ id, work, name, allowed, allow }: { id: string; work: Work; name: string } & Pick<Props, 'allowed' | 'allow'>) {
   const online = useOnline();
-  const [loaded, setLoaded] = useState(false);
   const embed = embedFor(work.url);
   const site = embed?.site ?? siteOf(work.url);
+  const showing = embed !== null && online && allowed.includes(embed.site);
+  const [loaded, onLoad] = useLoaded(showing);
   const open = (
     <a href={work.url} target="_blank" rel="noopener noreferrer">
       {t('openOn', { site })}
     </a>
   );
-  if (embed && online && allowed.includes(embed.site))
+  if (showing)
     return (
       <figure aria-busy={!loaded}>
         {!loaded && (
@@ -110,7 +123,7 @@ function Stage({ id, work, name, allowed, allow }: { id: string; work: Work; nam
           title={`${work.title}, ${name}, ${site}`}
           sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
           allowFullScreen
-          onLoad={() => setLoaded(true)}
+          onLoad={onLoad}
         />
         <figcaption>
           {name}. {t('nothing')} {open}
@@ -128,7 +141,9 @@ function Stage({ id, work, name, allowed, allow }: { id: string; work: Work; nam
             <button type="button" className="go" onClick={() => allow(embed.site)}>
               {t('show', { site })}
             </button>
-            <p>{t('visit', { site })}</p>
+            <p>
+              {t('visit', { site })} {work.nude && <strong>{t('nude')}</strong>}
+            </p>
           </>
         ) : (
           <>

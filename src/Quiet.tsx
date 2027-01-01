@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState, type CSSProperties, type Ref } from 'react';
-import { embedFor, siteOf, type Site } from './embed';
+import { embedFor, type Site } from './embed';
 import { namesIn, type Guide, type GuideId } from './guides';
 import { guideText, language, t } from './i18n';
-import { useOnline } from './Person';
+import { useLoaded, useOnline } from './Person';
 import { loadPhoto, removePhoto, savePhoto, shrink } from './photo';
 
 const LOOK_SECONDS = 30;
@@ -17,14 +17,14 @@ interface Props {
 export function Quiet({ heading, guide, allow }: Props) {
   const online = useOnline();
   const [step, setStep] = useState<Step>('start');
-  const [loaded, setLoaded] = useState(false);
+  const [loaded, onLoad] = useLoaded(online && step !== 'start');
   const [photo, setPhoto] = useState('');
   const [problem, setProblem] = useState('');
   const words = useRef<HTMLDivElement>(null);
 
   const { url, ratio } = guide.quiet;
-  const embed = embedFor(url);
-  const site = embed?.site ?? siteOf(url);
+  // The tests make sure that every one can be shown here.
+  const { site, src, kind } = embedFor(url)!;
   const [name] = namesIn(guide, language());
   const text = guideText(guide.id).quiet;
 
@@ -51,7 +51,7 @@ export function Quiet({ heading, guide, allow }: Props) {
     requestAnimationFrame(() => words.current?.focus({ preventScroll: true }));
   };
   const look = () => {
-    if (embed) allow(embed.site);
+    allow(site);
     go('look');
   };
 
@@ -112,55 +112,46 @@ export function Quiet({ heading, guide, allow }: Props) {
           </h1>
           <p>{text.start}</p>
           <div className="acts">
-            {embed ? (
-              <button type="button" className="go" disabled={!online} onClick={look}>
-                {t('quiet.look')}
-              </button>
-            ) : (
-              // The question waits here for when the reader comes back.
-              <a className="button go" href={url} target="_blank" rel="noopener noreferrer" onClick={() => setTimeout(() => go('question'), 300)}>
-                {t('quiet.look')}
-              </a>
-            )}
+            <button type="button" className="go" disabled={!online} onClick={look}>
+              {t('quiet.look')}
+            </button>
             {beside}
           </div>
-          <p className="small">{!online ? t('offline') : t(embed ? 'visit' : 'opens', { site })}</p>
+          <p className="small">{online ? t('visit', { site }) : t('offline')}</p>
         </div>
         {more}
       </main>
     );
 
   return (
-    <main className="quiet" data-step={step} data-site={embed?.site ?? 'away'} style={{ '--ratio': ratio } as CSSProperties}>
+    <main className="quiet" data-step={step} data-kind={kind} style={{ '--ratio': ratio } as CSSProperties}>
       {back}
       <h1 className="unseen">{name}</h1>
       <div className="frames">
-        {embed && (
-          <figure aria-busy={online && !loaded}>
-            <div className="frame">
-              {(online || loaded) && (
-                <iframe
-                  src={embed.src}
-                  title={`${name}, ${site}`}
-                  sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
-                  allowFullScreen
-                  onLoad={() => setLoaded(true)}
-                />
-              )}
-              {!loaded && (
-                <p className="wait" role="status">
-                  {online ? t('loading', { site }) : t('offline')}
-                </p>
-              )}
-            </div>
-            <figcaption>
-              {name}.{' '}
-              <a href={url} target="_blank" rel="noopener noreferrer">
-                {t('openOn', { site })}
-              </a>
-            </figcaption>
-          </figure>
-        )}
+        <figure aria-busy={online && !loaded}>
+          <div className="frame">
+            {(online || loaded) && (
+              <iframe
+                src={src}
+                title={`${name}, ${site}`}
+                sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
+                allowFullScreen
+                onLoad={onLoad}
+              />
+            )}
+            {!loaded && (
+              <p className="wait" role="status">
+                {online ? t('loading', { site }) : t('offline')}
+              </p>
+            )}
+          </div>
+          <figcaption>
+            {name}.{' '}
+            <a href={url} target="_blank" rel="noopener noreferrer">
+              {t('openOn', { site })}
+            </a>
+          </figcaption>
+        </figure>
         {step === 'yours' && photo && (
           <figure className="mine">
             <img src={photo} alt={t('quiet.yours')} />
@@ -202,11 +193,6 @@ export function Quiet({ heading, guide, allow }: Props) {
           </>
         )}
         {problem && <p role="alert">{problem}</p>}
-        {!embed && (
-          <a href={url} target="_blank" rel="noopener noreferrer">
-            {t('quiet.again')}
-          </a>
-        )}
         {(step === 'answer' || step === 'yours') && more}
       </div>
     </main>

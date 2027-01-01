@@ -33,7 +33,6 @@ export const de: Messages = {
     'quiet.look': 'Ansehen',
     'quiet.looked': 'Ich habe hingeschaut',
     'quiet.tell': 'Sag es mir',
-    'quiet.again': 'Noch einmal ansehen',
     'quiet.add': 'Dein Foto hinzufügen',
     'quiet.stays': 'Es bleibt auf diesem Gerät.',
     'quiet.beside': 'Deins daneben ansehen',
@@ -63,7 +62,7 @@ export const de: Messages = {
     restored: 'Sicherung wiederhergestellt.',
     privacy: 'Datenschutz',
     privacyText:
-      'Kein Konto, keine Werbung, kein Tracking. Von Instagram oder Flickr wird nichts geladen, bis du auf Anzeigen tippst. Danach kann die Website deinen Besuch sehen, als hättest du sie selbst geöffnet.',
+      'Kein Konto, keine Werbung, kein Tracking. Von anderen Websites wird nichts geladen, bis du auf Anzeigen tippst. Danach kann die Website deinen Besuch sehen, als hättest du sie selbst geöffnet.',
   },
   guides: {
     moriyama: {

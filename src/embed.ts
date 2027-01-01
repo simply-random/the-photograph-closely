@@ -1,9 +1,17 @@
-export type Site = 'Instagram' | 'Flickr';
+/** Instagram, Flickr or the address of another site. */
+export type Site = string;
 export interface Embed {
   site: Site;
   src: string;
-  kind: 'feed' | 'post' | 'photo';
+  /** A page is the site's whole page, scrolled inside the app. */
+  kind: 'feed' | 'post' | 'photo' | 'page';
 }
+
+/** Museums, galleries and photographers whose pages can be shown in a frame. Many sites forbid it, so try a page before adding its site. */
+const PAGES = new Set([
+  'collection.topmuseum.jp', 'collections.artsmia.org', 'hideakihamada.com', 'kawashimakotori.com', 'michaelhoppengallery.com',
+  'mikaninagawa.com', 'moriyamadaido.com', 'rinkokawauchi.com', 'sfmoma.org', 'sugimotohiroshi.com', 'takaishiigallery.com', 'y-okuyama.com',
+]);
 
 const host = (url: URL): string => url.hostname.replace(/^(www|m)\./, '');
 
@@ -32,5 +40,6 @@ export function embedFor(link: string): Embed | null {
   }
   if (host(url) === 'flickr.com' && parts[0] === 'photos' && /^[\w@-]+$/.test(parts[1] ?? '') && /^\d+$/.test(parts[2] ?? ''))
     return { site: 'Flickr', kind: 'photo', src: `https://www.flickr.com/photos/${parts[1]}/${parts[2]}/player/` };
+  if (url.protocol === 'https:' && PAGES.has(host(url))) return { site: host(url), kind: 'page', src: link };
   return null;
 }

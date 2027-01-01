@@ -33,7 +33,6 @@ export const ko: Messages = {
     'quiet.look': '보기',
     'quiet.looked': '다 봤어요',
     'quiet.tell': '알려 주세요',
-    'quiet.again': '다시 보기',
     'quiet.add': '내 사진 추가',
     'quiet.stays': '사진은 이 기기에만 남아요.',
     'quiet.beside': '내 사진과 나란히 보기',
@@ -63,7 +62,7 @@ export const ko: Messages = {
     restored: '백업을 복원했어요.',
     privacy: '개인정보 보호',
     privacyText:
-      '계정도, 광고도, 추적도 없어요. 직접 눌러서 표시하기 전에는 Instagram이나 Flickr에서 아무것도 불러오지 않아요. 표시한 뒤에는 그 사이트를 직접 연 것과 마찬가지로 사이트에서 방문 사실을 알 수 있어요.',
+      '계정도, 광고도, 추적도 없어요. 직접 눌러서 표시하기 전에는 다른 사이트에서 아무것도 불러오지 않아요. 표시한 뒤에는 그 사이트를 직접 연 것과 마찬가지로 사이트에서 방문 사실을 알 수 있어요.',
   },
   guides: {
     moriyama: {

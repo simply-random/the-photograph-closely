@@ -33,7 +33,6 @@ export const fr: Messages = {
     'quiet.look': 'Regarder',
     'quiet.looked': 'J’ai regardé',
     'quiet.tell': 'Dis-moi',
-    'quiet.again': 'Regarder à nouveau',
     'quiet.add': 'Ajouter ta photo',
     'quiet.stays': 'Elle reste sur cet appareil.',
     'quiet.beside': 'Voir la tienne à côté',
@@ -63,7 +62,7 @@ export const fr: Messages = {
     restored: 'Sauvegarde restaurée.',
     privacy: 'Confidentialité',
     privacyText:
-      'Ni compte, ni publicité, ni pistage. Rien ne se charge depuis Instagram ou Flickr tant que tu n’as pas touché le bouton pour l’afficher. Ensuite, le site peut voir ta visite, comme si tu l’avais ouvert toi-même.',
+      'Ni compte, ni publicité, ni pistage. Rien ne se charge depuis un autre site tant que tu n’as pas touché le bouton pour l’afficher. Ensuite, le site peut voir ta visite, comme si tu l’avais ouvert toi-même.',
   },
   guides: {
     moriyama: {
