@@ -2,7 +2,7 @@
   "name": "The Photograph, Closely",
   "short_name": "Photograph",
   "description": "Learn to see by looking closely at great photographers.",
-  "id": "./",
+  "id": "/the-photograph-closely/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
