@@ -69,14 +69,18 @@ export const de: Messages = {
     moriyama: {
       line: 'Straßen in hartem Schwarzweiß, im Gehen aufgenommen',
       quiet: {
-        start: 'Ein streunender Hund. Lass dir Zeit.',
-        question: 'Würdest du an diesem Hund vorbeigehen?',
-        answer: 'Die Kamera ist tief, fast auf Höhe des Hundes, und so steht ihr euch gegenüber. Das Fell ist beinahe reines Schwarz, den Rest ergänzt dein Kopf.',
-        shoot: 'Geh in die Hocke, bis du so tief bist wie dein Motiv. Fotografiere es in hartem Licht, mach das Bild schwarz-weiß und erhöhe den Kontrast, bis die Schatten zulaufen.',
+        start: 'Eine Straße bei Nacht. Lass dir Zeit.',
+        question: 'Was passiert hier?',
+        answer: 'Das ist schwer zu sagen, und so soll es sein. Es ist Tokio am 21. Oktober 1969, eine Nacht der Massenproteste. Eine kleine Gestalt ist auf der Fahrbahn. Gleißen, Korn und Schräglage tragen die Unruhe, die ein scharfes Bild wegerklären würde.',
+        shoot: 'Such nach Einbruch der Dunkelheit eine Straße mit einem sehr hellen Licht. Halte die Kamera schräg, warte nicht, bis sie ruhig ist, und behalte das Bild, das sich anfühlt wie dort zu sein.',
       },
       about:
         'Moriyama geht mit einer Kompaktkamera durch die Stadt und fotografiert schnell, ein Bild nach dem anderen. Ende der 1960er-Jahre machte die Zeitschrift Provoke ihren rauen, verwischten, unscharfen Look berühmt: „are, bure, boke“.',
       works: [
+        {
+          title: 'Streunender Hund',
+          notice: 'Würdest du an diesem Hund vorbeigehen? Die Kamera ist tief, fast auf Höhe des Hundes, und so steht ihr euch gegenüber. Das Fell ist beinahe reines Schwarz, den Rest ergänzt dein Kopf.',
+        },
         {
           title: 'Neueste Beiträge',
           notice:
@@ -105,10 +109,10 @@ export const de: Messages = {
     araki: {
       line: 'Das Leben als fotografisches Tagebuch: Tokio, Blumen, vertraute Menschen',
       quiet: {
-        start: 'Ein Blumenstrauß. Lass dir Zeit.',
-        question: 'Welche dieser Farben würdest du in einem Garten finden?',
-        answer: 'Manche sehen aus wie aufgemalt. Vor Schwarz kann der Blick nirgendwo anders hin. So wird die Farbe zum Motiv, und die Blumen tragen sie nur.',
-        shoot: 'Stell Blumen vor etwas Schwarzes. Beleuchte sie aus der Nähe und füll das ganze Bild mit Farbe.',
+        start: 'Ein kleiner Teufel. Lass dir Zeit.',
+        question: 'Wie groß ist er?',
+        answer: 'Er ist ein Spielzeug, eines von vielen in Arakis Zuhause, zwischen künstlichen Blumen. Aus der Nähe, auf seiner eigenen Höhe und vom Dunkel umgeben, wirkt er wie ein Porträt.',
+        shoot: 'Nimm ein Spielzeug oder eine Figur von zu Hause. Geh auf Augenhöhe, beleuchte sie von einer Seite und fotografiere sie, als wäre sie ein Mensch.',
       },
       about:
         'Araki veröffentlichte 1971 Sentimental Journey, ein kleines Buch mit Bildern von der Hochzeitsreise, und behandelt die Fotografie seitdem wie ein Tagebuch. Ein großer Teil des Werks ist sexuell explizit, und Arakis Umgang mit Modellen wurde öffentlich kritisiert. Diese Anleitung bleibt bei den Blumen und beim Tagebuch.',
@@ -364,10 +368,10 @@ export const de: Messages = {
     ninagawa: {
       line: 'Blumen und Fantasie, die Farbe voll aufgedreht',
       quiet: {
-        start: 'Eine Nacht voller Blüten. Lass dir Zeit.',
-        question: 'Was beleuchtet die Blüten?',
-        answer: 'Etwas in der Nähe, viel stärker als der kleine, kalte Kreis am Himmel. Vor Schwarz hat das Rosa keine Konkurrenz.',
-        shoot: 'Such nach Einbruch der Dunkelheit einen Baum oder eine Pflanze unter einer Straßenlaterne. Füll das Bild damit und lass den Himmel schwarz werden.',
+        start: 'Ein Feld voller Blumen. Lass dir Zeit.',
+        question: 'Wo stehst du?',
+        answer: 'Mitten zwischen den Blumen. Die vordersten sind so nah, dass sie zu roten und rosa Flecken verschwimmen, und du schaust durch sie hindurch auf die scharfen dahinter.',
+        shoot: 'Halte die Kamera ganz dicht an Blumen oder Blätter und stell auf etwas weiter hinten scharf. Lass den Vordergrund zu reiner Farbe werden.',
       },
       about:
         'Ninagawa fotografiert, führt Filmregie und wurde mit dem Kimura-Ihei-Preis ausgezeichnet. Die Bilder füllen mehr als 120 Bücher und dazu ganze Räume aus Farbe und Licht.',
@@ -544,13 +548,17 @@ export const de: Messages = {
       line: 'Raben, Familie und eine lange Einsamkeit',
       quiet: {
         start: 'Ein Rabe. Lass dir Zeit.',
-        question: 'Wie viel von dem Vogel siehst du wirklich?',
-        answer: 'Kaum mehr als den Umriss und eine erhobene Kralle. Der Rest ist schwarz, und du füllst ihn mit dem, was du fühlst. Fukase begann um das Ende einer Ehe herum, Raben zu fotografieren.',
-        shoot: 'Such einen Vogel, einen Baum oder einen Menschen vor hellem Himmel. Belichte auf den Himmel, damit sie schwarz werden, und warte auf einen Umriss, der seltsam aussieht.',
+        question: 'Fliegt er, oder ist er gefallen?',
+        answer: 'Das Bild verrät es nicht. Der Flügel ist ausgebreitet, doch die Federn sind weiß gesprenkelt, und kein Horizont zeigt, wo oben ist. Wofür du dich entscheidest, sagt vielleicht etwas über dich.',
+        shoot: 'Fotografiere etwas Dunkles vor Schnee, einer weißen Wand oder hellem Himmel. Lass alles weg, was es erklären würde.',
       },
       about:
         'Fukase, 1934 geboren, stammte aus einer Familie mit einem Fotostudio auf Hokkaido. Das Buch Ravens erschien 1986 und wird oft zu den besten Fotobüchern überhaupt gezählt. Andere Serien begleiten die Familie, eine Katze und Yoko, mit der Fukase verheiratet war.',
       works: [
+        {
+          title: 'Rabe',
+          notice: 'Wie viel von dem Vogel siehst du wirklich? Kaum mehr als den Umriss und eine erhobene Kralle. Der Rest ist schwarz, und du füllst ihn mit dem, was du fühlst. Fukase begann um das Ende einer Ehe herum, Raben zu fotografieren.',
+        },
         {
           title: 'Raben in einer Zeitschrift',
           notice: 'Diese Seiten erschienen 1979 in Camera Mainichi. Schwärme, Drähte, Schatten am Boden: Welches Bild beunruhigt dich, und was genau löst das aus?',
@@ -648,14 +656,18 @@ export const de: Messages = {
     shiga: {
       line: 'Nachtszenen, inszeniert mit den Menschen vor Ort',
       quiet: {
-        start: 'Zwei Menschen in der Nacht. Lass dir Zeit.',
-        question: 'Was wächst da aus ihnen heraus?',
-        answer: 'Ein entwurzelter Baum, die Wurzeln in der Luft. Der Blitz zeigt ihn hart und klar, und das Dunkel verbirgt alles, was ihn erklären könnte. So sieht etwas Wirkliches aus wie ein Traum.',
-        shoot: 'Bitte abends jemanden, sich draußen mit etwas Großem hinzustellen: einem Ast, einem Laken, einer Leiter. Nimm den Blitz und lass den Rest der Welt schwarz werden.',
+        start: 'Eine Hütte am Wasser, bei Nacht. Lass dir Zeit.',
+        question: 'Hast du das Gesicht gesehen?',
+        answer: 'Jemand ist bis zum Kinn im Wasser und sieht dich an. Das Gleißen und die weiße Form ziehen den Blick zuerst an. So kommt das Gesicht spät, und dann verändert sich die ganze Szene.',
+        shoot: 'Bitte nach Einbruch der Dunkelheit jemanden, sich dorthin zu stellen, wo man ihn leicht übersieht. Beleuchte etwas anderes hell und schau, wie lange andere zum Finden brauchen.',
       },
       about:
         'Shiga, 1980 geboren, zog nach Kitakama, in ein kleines Dorf an der Küste von Miyagi, hielt dort die Dorffeste fotografisch fest und machte mit der Nachbarschaft seltsame Bilder. Der Tsunami von 2011 traf das Dorf. Die Serie Rasen Kaigan, „Spiralküste“, enthält beide Zeiten, davor und danach.',
       works: [
+        {
+          title: 'Zwei Menschen und ein Baum',
+          notice: 'Was wächst da aus ihnen heraus? Ein entwurzelter Baum, die Wurzeln in der Luft. Der Blitz zeigt ihn hart und klar, und das Dunkel verbirgt alles, was ihn erklären könnte. So sieht etwas Wirkliches aus wie ein Traum.',
+        },
         {
           title: 'Rita',
           notice: 'Eine kleine Gestalt sitzt in der Ecke, und auf dem Boden liegt etwas Großes, Dunkles. Welche Geschichte hast du dir ausgedacht, und welches Detail hat sie ausgelöst?',

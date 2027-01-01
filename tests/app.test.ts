@@ -18,7 +18,7 @@ describe('links', () => {
   it.each([
     'https://www.instagram.com/', 'https://www.instagram.com/explore/', 'https://www.instagram.com/p/',
     'https://www.flickr.com/photos/hamadahideaki/', 'https://notinstagram.com/someone', 'https://instagram.com.evil.test/someone',
-    'http://www.sfmoma.org/artwork/2016.489/', 'https://sfmoma.org.evil.test/', 'https://www.moma.org/collection/works/434409',
+    'http://www.clevelandart.org/art/2023.153', 'https://clevelandart.org.evil.test/', 'https://www.moma.org/collection/works/434409',
   ])('only links to %s', (link) => expect(embedFor(link)).toBeNull());
 });
 

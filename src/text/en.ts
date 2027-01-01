@@ -87,14 +87,18 @@ export const en: Messages = {
     moriyama: {
       line: 'Streets in hard black and white, taken on the move',
       quiet: {
-        start: 'One stray dog. Take your time with it.',
-        question: 'Would you walk past this dog?',
-        answer: 'The camera is low, near the dog’s own height, so you meet it face to face. The fur is almost solid black, and your mind fills in the rest.',
-        shoot: 'Crouch until you are as low as your subject. Photograph it in hard light, turn it black and white, and add contrast until the shadows close.',
+        start: 'One street at night. Take your time with it.',
+        question: 'What is happening here?',
+        answer: 'It is hard to say, and it should be. This is Tokyo on October 21, 1969, a night of mass protest. One small figure is out in the road, and the glare, the grain and the tilt carry the alarm that a sharp picture would explain away.',
+        shoot: 'After dark, find a street with one very bright light. Tilt the camera, do not wait for it to be steady, and keep the picture that feels like being there.',
       },
       about:
         'Moriyama walks the city with a compact camera and photographs quickly, one picture after another. In the late 1960s the magazine Provoke made its rough, blurred, out-of-focus look famous: “are, bure, boke”.',
       works: [
+        {
+          title: 'Stray dog',
+          notice: 'Would you walk past this dog? The camera is low, near the dog’s own height, so you meet it face to face. The fur is almost solid black, and your mind fills in the rest.',
+        },
         {
           title: 'Latest posts',
           notice:
@@ -123,10 +127,10 @@ export const en: Messages = {
     araki: {
       line: 'Life kept as a photographic diary: Tokyo, flowers, people close by',
       quiet: {
-        start: 'One bunch of flowers. Take your time with it.',
-        question: 'Which of these colors would you find in a garden?',
-        answer: 'Some of them look like paint. Against black there is nowhere else to look, so color becomes the subject and the flowers only carry it.',
-        shoot: 'Put flowers in front of something black. Light them from close by, and fill the frame with color.',
+        start: 'One small devil. Take your time with it.',
+        question: 'How big is it?',
+        answer: 'It is a toy, one of many at home with Araki, among artificial flowers. From close by, at its own height and with the dark around it, it has the presence of a portrait.',
+        shoot: 'Pick a toy or an ornament at home. Go down to its eye level, light it from one side, and photograph it as if it were a person.',
       },
       about:
         'In 1971 Araki published Sentimental Journey, a small book of honeymoon pictures, and has treated photography as a diary ever since. Much of the work is explicit, and the way Araki worked with models has been publicly criticized. This guide stays with the flowers and the diary.',
@@ -382,10 +386,10 @@ export const en: Messages = {
     ninagawa: {
       line: 'Flowers and fantasy in color turned all the way up',
       quiet: {
-        start: 'One night full of blossom. Take your time with it.',
-        question: 'What is lighting the blossom?',
-        answer: 'Something close by, far stronger than the small cold circle in the sky. Against black, the pink has nothing to compete with.',
-        shoot: 'After dark, find a tree or a plant under a street lamp. Fill the frame with it, and let the sky go black.',
+        start: 'One field of flowers. Take your time with it.',
+        question: 'Where are you standing?',
+        answer: 'Down among the flowers. The nearest ones are so close that they melt into patches of red and pink, and you look through them to the sharp ones behind.',
+        shoot: 'Hold the camera right up against some flowers or leaves and focus on something farther away. Let the front turn into pure color.',
       },
       about:
         'Ninagawa is a photographer and film director, and a winner of the Kimura Ihei Award. The pictures have filled more than 120 books, as well as whole rooms of color and light.',
@@ -562,13 +566,17 @@ export const en: Messages = {
       line: 'Ravens, family and one long loneliness',
       quiet: {
         start: 'One raven. Take your time with it.',
-        question: 'How much of the bird can you really see?',
-        answer: 'Hardly more than its edge and one raised claw. The rest is black, so you fill it with what you feel. Fukase began to photograph ravens around the end of a marriage.',
-        shoot: 'Find a bird, a tree or a person against a pale sky. Expose for the sky so that they turn black, and wait for an outline that looks strange.',
+        question: 'Is it flying, or has it fallen?',
+        answer: 'The picture does not tell you. The wing is spread, but the feathers are flecked with white, and there is no horizon to show which way is up. What you decide may say something about you.',
+        shoot: 'Photograph something dark against snow, a white wall or a pale sky. Leave out everything that would explain it.',
       },
       about:
         'Fukase, born in 1934, came from a family with a photo studio in Hokkaido. The book Ravens was published in 1986 and is often named among the best photobooks ever made. Other series follow the family, a cat, and Yoko, to whom Fukase was married.',
       works: [
+        {
+          title: 'Raven',
+          notice: 'How much of the bird can you really see? Hardly more than its edge and one raised claw. The rest is black, so you fill it with what you feel. Fukase began to photograph ravens around the end of a marriage.',
+        },
         {
           title: 'Ravens in a magazine',
           notice: 'These pages appeared in Camera Mainichi in 1979. Flocks, wires, shadows on the ground: which picture makes you uneasy, and what exactly does it?',
@@ -666,14 +674,18 @@ export const en: Messages = {
     shiga: {
       line: 'Night scenes staged with the people who live there',
       quiet: {
-        start: 'Two people at night. Take your time with them.',
-        question: 'What is growing out of them?',
-        answer: 'An uprooted tree, with its roots in the air. The flash shows it hard and clear, and the dark hides everything that could explain it. So a real thing looks like a dream.',
-        shoot: 'After dark, ask a friend to stand outside with something large: a branch, a sheet, a ladder. Use the flash, and let the rest of the world go black.',
+        start: 'One hut by the water, at night. Take your time with it.',
+        question: 'Did you see the face?',
+        answer: 'Someone is in the water up to the chin, looking at you. The glare and the white shape take your eye first, so the face comes late, and then the whole scene changes.',
+        shoot: 'After dark, ask a friend to stand somewhere easy to miss. Light something else brightly, and see how long people take to find them.',
       },
       about:
         'Shiga, born in 1980, moved to Kitakama, a small village on the coast of Miyagi, and became its photographer, recording festivals and making strange pictures together with the neighbors. The tsunami of 2011 struck the village. The series Rasen Kaigan, “spiral coast”, holds both times, before and after.',
       works: [
+        {
+          title: 'Two people and a tree',
+          notice: 'What is growing out of them? An uprooted tree, with its roots in the air. The flash shows it hard and clear, and the dark hides everything that could explain it. So a real thing looks like a dream.',
+        },
         {
           title: 'Rita',
           notice: 'A small figure sits in the corner, and something huge and dark lies on the floor. What story did you make up, and which detail started it?',

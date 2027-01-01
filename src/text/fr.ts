@@ -69,14 +69,18 @@ export const fr: Messages = {
     moriyama: {
       line: 'La rue dans un noir et blanc dur, saisie en marchant',
       quiet: {
-        start: 'Un chien errant. Prends ton temps.',
-        question: 'Passerais-tu à côté de ce chien ?',
-        answer: 'L’appareil est bas, presque à la hauteur du chien : vous voilà face à face. Le pelage est presque entièrement noir, et ton esprit complète le reste.',
-        shoot: 'Accroupis-toi jusqu’à la hauteur de ton sujet. Photographie-le dans une lumière dure, passe l’image en noir et blanc et monte le contraste jusqu’à boucher les ombres.',
+        start: 'Une rue la nuit. Prends ton temps.',
+        question: 'Que se passe-t-il ici ?',
+        answer: 'Difficile à dire, et c’est voulu. Nous sommes à Tokyo le 21 octobre 1969, une nuit de manifestations massives. Une petite silhouette est sur la chaussée ; l’éblouissement, le grain et l’inclinaison portent une alarme qu’une image nette ferait disparaître.',
+        shoot: 'À la nuit tombée, trouve une rue avec une lumière très vive. Incline l’appareil, n’attends pas qu’il soit stable, et garde l’image qui donne l’impression d’y être.',
       },
       about:
         'Moriyama parcourt la ville avec un appareil compact et photographie vite, une image après l’autre. À la fin des années 1960, la revue Provoke a rendu célèbre son style brut, bougé et flou : « are, bure, boke ».',
       works: [
+        {
+          title: 'Chien errant',
+          notice: 'Passerais-tu à côté de ce chien ? L’appareil est bas, presque à la hauteur du chien : vous voilà face à face. Le pelage est presque entièrement noir, et ton esprit complète le reste.',
+        },
         {
           title: 'Dernières publications',
           notice:
@@ -105,10 +109,10 @@ export const fr: Messages = {
     araki: {
       line: 'La vie tenue comme un journal photographique : Tokyo, les fleurs, les proches',
       quiet: {
-        start: 'Un bouquet de fleurs. Prends ton temps.',
-        question: 'Lesquelles de ces couleurs trouverais-tu dans un jardin ?',
-        answer: 'Certaines ressemblent à de la peinture. Sur fond noir, le regard n’a nulle part où aller : la couleur devient le sujet, et les fleurs ne font que la porter.',
-        shoot: 'Place des fleurs devant quelque chose de noir. Éclaire-les de près et remplis le cadre de couleur.',
+        start: 'Un petit diable. Prends ton temps.',
+        question: 'Quelle taille fait-il ?',
+        answer: 'C’est un jouet, un parmi tant d’autres chez Araki, au milieu de fleurs artificielles. Vu de près, à sa hauteur et entouré de noir, il a la présence d’un portrait.',
+        shoot: 'Choisis un jouet ou un bibelot chez toi. Mets-toi à la hauteur de ses yeux, éclaire-le d’un côté et photographie-le comme une personne.',
       },
       about:
         'En 1971, Araki a publié Sentimental Journey, un petit livre de photos de voyage de noces, et traite depuis la photographie comme un journal intime. Une grande partie de l’œuvre est sexuellement explicite, et la façon dont Araki a travaillé avec ses modèles a été publiquement critiquée. Ce guide s’en tient aux fleurs et au journal.',
@@ -364,10 +368,10 @@ export const fr: Messages = {
     ninagawa: {
       line: 'Des fleurs et du rêve, la couleur poussée à fond',
       quiet: {
-        start: 'Une nuit pleine de fleurs. Prends ton temps.',
-        question: 'Qu’est-ce qui éclaire les fleurs ?',
-        answer: 'Quelque chose de proche, bien plus fort que le petit cercle froid dans le ciel. Sur fond noir, rien ne rivalise avec le rose.',
-        shoot: 'À la nuit tombée, trouve un arbre ou une plante sous un réverbère. Remplis-en le cadre et laisse le ciel devenir noir.',
+        start: 'Un champ de fleurs. Prends ton temps.',
+        question: 'Où te trouves-tu ?',
+        answer: 'Parmi les fleurs. Les premières sont si proches qu’elles fondent en taches rouges et roses, et tu regardes à travers elles vers celles qui sont nettes, derrière.',
+        shoot: 'Colle l’appareil contre des fleurs ou des feuilles et fais la mise au point plus loin. Laisse le premier plan devenir pure couleur.',
       },
       about:
         'Ninagawa fait de la photographie, réalise des films et a reçu le prix Kimura Ihei. Ses images ont rempli plus de 120 livres, ainsi que des salles entières de couleur et de lumière.',
@@ -544,13 +548,17 @@ export const fr: Messages = {
       line: 'Des corbeaux, une famille et une longue solitude',
       quiet: {
         start: 'Un corbeau. Prends ton temps.',
-        question: 'Que vois-tu vraiment de l’oiseau ?',
-        answer: 'Guère plus que son contour et une patte levée. Le reste est noir, et tu le remplis de ce que tu ressens. Fukase a commencé à photographier des corbeaux vers la fin d’un mariage.',
-        shoot: 'Trouve un oiseau, un arbre ou une personne devant un ciel clair. Expose pour le ciel, afin qu’ils deviennent noirs, et attends un contour qui paraît étrange.',
+        question: 'Vole-t-il, ou est-il tombé ?',
+        answer: 'L’image ne le dit pas. L’aile est déployée, mais les plumes sont mouchetées de blanc, et aucun horizon n’indique où est le haut. Ce que tu décides dit peut-être quelque chose de toi.',
+        shoot: 'Photographie quelque chose de sombre sur de la neige, un mur blanc ou un ciel pâle. Laisse hors du cadre tout ce qui l’expliquerait.',
       },
       about:
         'Fukase (1934-2012) venait d’une famille qui tenait un studio photo à Hokkaido. Le livre Ravens, paru en 1986, est souvent cité parmi les meilleurs livres de photographie. D’autres séries suivent la famille, un chat et Yoko, à qui Fukase a été uni par le mariage.',
       works: [
+        {
+          title: 'Corbeau',
+          notice: 'Que vois-tu vraiment de l’oiseau ? Guère plus que son contour et une patte levée. Le reste est noir, et tu le remplis de ce que tu ressens. Fukase a commencé à photographier des corbeaux vers la fin d’un mariage.',
+        },
         {
           title: 'Des corbeaux dans une revue',
           notice: 'Ces pages ont paru dans Camera Mainichi en 1979. Des vols, des fils, des ombres au sol : quelle image te met mal à l’aise, et par quoi exactement ?',
@@ -648,14 +656,18 @@ export const fr: Messages = {
     shiga: {
       line: 'Des scènes de nuit, créées avec les gens du lieu',
       quiet: {
-        start: 'Deux personnes dans la nuit. Prends ton temps.',
-        question: 'Qu’est-ce qui pousse derrière elles ?',
-        answer: 'Un arbre déraciné, les racines en l’air. Le flash le montre dur et net, et le noir cache tout ce qui pourrait l’expliquer. Une chose réelle ressemble alors à un rêve.',
-        shoot: 'À la nuit tombée, demande à quelqu’un de se tenir dehors avec quelque chose de grand : une branche, un drap, une échelle. Utilise le flash, et laisse le reste du monde devenir noir.',
+        start: 'Une cabane au bord de l’eau, la nuit. Prends ton temps.',
+        question: 'As-tu vu le visage ?',
+        answer: 'Quelqu’un est dans l’eau jusqu’au menton et te regarde. L’éblouissement et la forme blanche attirent d’abord l’œil : le visage arrive tard, et toute la scène change alors.',
+        shoot: 'À la nuit tombée, demande à quelqu’un de se placer là où on le remarque à peine. Éclaire vivement autre chose, et regarde combien de temps il faut pour le trouver.',
       },
       about:
         'Shiga, qui a vu le jour en 1980, a choisi de vivre à Kitakama, un petit village sur la côte de Miyagi, pour en photographier les fêtes et créer des images étranges avec le voisinage. Le tsunami de 2011 a frappé le village. La série Rasen Kaigan, « côte en spirale », réunit les deux époques, avant et après.',
       works: [
+        {
+          title: 'Deux personnes et un arbre',
+          notice: 'Qu’est-ce qui pousse derrière elles ? Un arbre déraciné, les racines en l’air. Le flash le montre dur et net, et le noir cache tout ce qui pourrait l’expliquer. Une chose réelle ressemble alors à un rêve.',
+        },
         {
           title: 'Rita',
           notice: 'Une petite silhouette est assise dans le coin, et une chose immense et sombre est étendue au sol. Quelle histoire as-tu inventée, et quel détail l’a fait naître ?',

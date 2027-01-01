@@ -69,14 +69,18 @@ export const pt: Messages = {
     moriyama: {
       line: 'Ruas em preto e branco duro, fotografadas em movimento',
       quiet: {
-        start: 'Um cão de rua. Não tenha pressa.',
-        question: 'Você passaria ao lado deste cão?',
-        answer: 'A câmera está baixa, quase na altura do cão, e vocês ficam cara a cara. O pelo é quase preto puro, e sua mente completa o resto.',
-        shoot: 'Agache até ficar na altura do assunto. Fotografe com luz dura, passe para preto e branco e aumente o contraste até as sombras se fecharem.',
+        start: 'Uma rua à noite. Não tenha pressa.',
+        question: 'O que está acontecendo aqui?',
+        answer: 'É difícil dizer, e deve ser assim. É Tóquio, em 21 de outubro de 1969, uma noite de protestos em massa. Há uma pequena figura na rua, e o clarão, o grão e a inclinação transmitem o alarme que uma imagem nítida desfaria.',
+        shoot: 'Depois que escurecer, encontre uma rua com uma luz muito forte. Incline a câmera, não espere que ela fique firme e guarde a imagem que dá a sensação de estar lá.',
       },
       about:
         'Moriyama caminha pela cidade com uma câmera compacta e fotografa depressa, uma imagem atrás da outra. No fim dos anos 1960, a revista Provoke tornou famoso esse visual áspero, tremido e fora de foco: “are, bure, boke”.',
       works: [
+        {
+          title: 'Cão de rua',
+          notice: 'Você passaria ao lado deste cão? A câmera está baixa, quase na altura do cão, e vocês ficam cara a cara. O pelo é quase preto puro, e sua mente completa o resto.',
+        },
         {
           title: 'Posts recentes',
           notice:
@@ -105,10 +109,10 @@ export const pt: Messages = {
     araki: {
       line: 'A vida guardada em um diário fotográfico: Tóquio, flores, pessoas próximas',
       quiet: {
-        start: 'Um buquê de flores. Não tenha pressa.',
-        question: 'Quais destas cores você encontraria em um jardim?',
-        answer: 'Algumas parecem tinta. Sobre o preto, não há outro lugar para olhar: a cor vira o assunto, e as flores apenas a carregam.',
-        shoot: 'Coloque flores diante de algo preto. Ilumine de perto e encha o quadro de cor.',
+        start: 'Um pequeno diabo. Não tenha pressa.',
+        question: 'De que tamanho ele é?',
+        answer: 'É um brinquedo, um dos muitos na casa de Araki, entre flores artificiais. De perto, na altura dele e cercado de escuro, tem a presença de um retrato.',
+        shoot: 'Escolha um brinquedo ou enfeite de casa. Fique na altura dos olhos dele, ilumine de um lado e fotografe como se fosse uma pessoa.',
       },
       about:
         'Em 1971, Araki publicou Sentimental Journey, um pequeno livro com fotos da lua de mel, e desde então trata a fotografia como um diário. Boa parte da obra é explícita, e a forma como Araki trabalhou com modelos já foi criticada publicamente. Este guia fica com as flores e o diário.',
@@ -364,10 +368,10 @@ export const pt: Messages = {
     ninagawa: {
       line: 'Flores e fantasia, com a cor no volume máximo',
       quiet: {
-        start: 'Uma noite cheia de flores. Não tenha pressa.',
-        question: 'O que ilumina as flores?',
-        answer: 'Algo próximo, bem mais forte que o pequeno círculo frio no céu. Sobre o preto, o rosa não tem com quem competir.',
-        shoot: 'Depois que escurecer, encontre uma árvore ou planta sob um poste de luz. Encha o quadro com ela e deixe o céu ficar preto.',
+        start: 'Um campo de flores. Não tenha pressa.',
+        question: 'Onde você está?',
+        answer: 'No meio das flores. As da frente estão tão perto que se dissolvem em manchas vermelhas e rosa, e você olha através delas para as nítidas lá atrás.',
+        shoot: 'Encoste a câmera em flores ou folhas e foque em algo mais distante. Deixe o primeiro plano virar pura cor.',
       },
       about:
         'Ninagawa trabalha com fotografia e direção de cinema e recebeu o Prêmio Kimura Ihei. As imagens já encheram mais de 120 livros, além de salas inteiras de cor e luz.',
@@ -544,13 +548,17 @@ export const pt: Messages = {
       line: 'Corvos, família e uma longa solidão',
       quiet: {
         start: 'Um corvo. Não tenha pressa.',
-        question: 'Quanto do pássaro você vê de verdade?',
-        answer: 'Pouco mais do que o contorno e uma garra erguida. O resto é preto, e você o preenche com o que sente. Fukase começou a fotografar corvos por volta do fim de um casamento.',
-        shoot: 'Encontre um pássaro, uma árvore ou uma pessoa contra um céu claro. Exponha para o céu, para que fiquem pretos, e espere um contorno que pareça estranho.',
+        question: 'Ele está voando ou caiu?',
+        answer: 'A imagem não diz. A asa está aberta, mas as penas estão salpicadas de branco, e não há horizonte que mostre para que lado é o alto. O que você decide talvez diga algo sobre você.',
+        shoot: 'Fotografe algo escuro contra a neve, uma parede branca ou um céu claro. Deixe de fora tudo o que poderia explicá-lo.',
       },
       about:
         'Fukase (1934-2012) vinha de uma família com um estúdio fotográfico em Hokkaido. O livro Ravens saiu em 1986 e costuma ser citado entre os melhores fotolivros já feitos. Outras séries acompanham a família, um gato e Yoko, com quem Fukase viveu um casamento.',
       works: [
+        {
+          title: 'Corvo',
+          notice: 'Quanto do pássaro você vê de verdade? Pouco mais do que o contorno e uma garra erguida. O resto é preto, e você o preenche com o que sente. Fukase começou a fotografar corvos por volta do fim de um casamento.',
+        },
         {
           title: 'Corvos em uma revista',
           notice: 'Estas páginas saíram na Camera Mainichi em 1979. Bandos, fios, sombras no chão: qual imagem inquieta você, e o que exatamente causa isso?',
@@ -648,14 +656,18 @@ export const pt: Messages = {
     shiga: {
       line: 'Cenas noturnas criadas com quem mora no lugar',
       quiet: {
-        start: 'Duas pessoas à noite. Não tenha pressa.',
-        question: 'O que está crescendo delas?',
-        answer: 'Uma árvore arrancada, com as raízes no ar. O flash a mostra dura e nítida, e o escuro esconde tudo o que poderia explicá-la. Assim, algo real parece um sonho.',
-        shoot: 'Depois que escurecer, peça a alguém que fique do lado de fora com algo grande: um galho, um lençol, uma escada. Use o flash e deixe o resto do mundo ficar preto.',
+        start: 'Uma cabana junto à água, à noite. Não tenha pressa.',
+        question: 'Você viu o rosto?',
+        answer: 'Alguém está na água até o queixo, olhando para você. O clarão e a forma branca atraem o olhar primeiro; o rosto chega tarde, e então a cena inteira muda.',
+        shoot: 'Depois que escurecer, peça a alguém que fique onde seja fácil não notar. Ilumine outra coisa com força e veja quanto tempo os outros levam para encontrar a pessoa.',
       },
       about:
         'Shiga, que nasceu em 1980, foi morar em Kitakama, um vilarejo na costa de Miyagi, onde passou a fotografar as festas e a criar imagens estranhas junto com a vizinhança. O tsunami de 2011 atingiu o vilarejo. A série Rasen Kaigan, “costa em espiral”, guarda os dois tempos, antes e depois.',
       works: [
+        {
+          title: 'Duas pessoas e uma árvore',
+          notice: 'O que está crescendo delas? Uma árvore arrancada, com as raízes no ar. O flash a mostra dura e nítida, e o escuro esconde tudo o que poderia explicá-la. Assim, algo real parece um sonho.',
+        },
         {
           title: 'Rita',
           notice: 'Uma figura pequena está sentada no canto, e algo enorme e escuro está no chão. Que história você inventou, e qual detalhe a começou?',

@@ -69,14 +69,18 @@ export const it: Messages = {
     moriyama: {
       line: 'Strade in un bianco e nero duro, riprese in movimento',
       quiet: {
-        start: 'Un cane randagio. Prenditi il tuo tempo.',
-        question: 'Passeresti accanto a questo cane?',
-        answer: 'La fotocamera è bassa, quasi all’altezza del cane, e così vi trovate faccia a faccia. Il pelo è quasi nero pieno, e la mente completa il resto.',
-        shoot: 'Accovacciati finché non sei all’altezza del soggetto. Fotografalo con una luce dura, passa al bianco e nero e alza il contrasto finché le ombre si chiudono.',
+        start: 'Una strada di notte. Prenditi il tuo tempo.',
+        question: 'Che cosa sta succedendo qui?',
+        answer: 'È difficile dirlo, e deve esserlo. È Tokyo, il 21 ottobre 1969, una notte di proteste di massa. C’è una piccola figura sulla strada, e il bagliore, la grana e l’inclinazione trasmettono l’allarme che un’immagine nitida farebbe svanire.',
+        shoot: 'Quando fa buio, trova una strada con una luce molto forte. Inclina la fotocamera, non aspettare che sia ferma e tieni l’immagine che dà la sensazione di essere lì.',
       },
       about:
         'Moriyama gira per la città con una compatta e fotografa in fretta, un’immagine dopo l’altra. Alla fine degli anni Sessanta la rivista Provoke ne rese famoso lo stile ruvido, mosso e sfocato: «are, bure, boke».',
       works: [
+        {
+          title: 'Cane randagio',
+          notice: 'Passeresti accanto a questo cane? La fotocamera è bassa, quasi all’altezza del cane, e così vi trovate faccia a faccia. Il pelo è quasi nero pieno, e la mente completa il resto.',
+        },
         {
           title: 'Ultimi post',
           notice:
@@ -105,10 +109,10 @@ export const it: Messages = {
     araki: {
       line: 'La vita come diario fotografico: Tokyo, fiori, persone vicine',
       quiet: {
-        start: 'Un mazzo di fiori. Prenditi il tuo tempo.',
-        question: 'Quali di questi colori troveresti in un giardino?',
-        answer: 'Alcuni sembrano vernice. Sul nero non c’è altro da guardare: il colore diventa il soggetto e i fiori lo portano soltanto.',
-        shoot: 'Metti dei fiori davanti a qualcosa di nero. Illuminali da vicino e riempi l’inquadratura di colore.',
+        start: 'Un piccolo diavolo. Prenditi il tuo tempo.',
+        question: 'Quanto è grande?',
+        answer: 'È un giocattolo, uno dei tanti in casa di Araki, tra fiori artificiali. Da vicino, alla sua altezza e circondato dal buio, ha la presenza di un ritratto.',
+        shoot: 'Scegli un giocattolo o un soprammobile di casa. Mettiti all’altezza dei suoi occhi, illuminalo da un lato e fotografalo come se fosse una persona.',
       },
       about:
         'Nel 1971 Araki pubblicò Sentimental Journey, un piccolo libro di foto della luna di miele, e da allora tratta la fotografia come un diario. Gran parte dell’opera è esplicita, e il modo in cui Araki lavorava con le persone in posa è stato criticato pubblicamente. Questa guida si ferma ai fiori e al diario.',
@@ -364,10 +368,10 @@ export const it: Messages = {
     ninagawa: {
       line: 'Fiori e fantasia con il colore al massimo',
       quiet: {
-        start: 'Una notte piena di fiori. Prenditi il tuo tempo.',
-        question: 'Che cosa illumina i fiori?',
-        answer: 'Qualcosa di vicino, molto più forte del piccolo cerchio freddo nel cielo. Sul nero, il rosa non ha rivali.',
-        shoot: 'Quando fa buio, trova un albero o una pianta sotto un lampione. Riempi l’inquadratura e lascia che il cielo diventi nero.',
+        start: 'Un campo di fiori. Prenditi il tuo tempo.',
+        question: 'Dove ti trovi?',
+        answer: 'In mezzo ai fiori. I primi sono così vicini che si sciolgono in macchie rosse e rosa, e attraverso di loro guardi quelli nitidi più indietro.',
+        shoot: 'Avvicina la fotocamera fin quasi a toccare fiori o foglie e metti a fuoco qualcosa di più lontano. Lascia che il primo piano diventi puro colore.',
       },
       about:
         'Ninagawa si dedica alla fotografia e alla regia cinematografica, e ha vinto il Premio Kimura Ihei. Le sue immagini hanno riempito più di 120 libri, oltre a intere stanze di colore e luce.',
@@ -544,13 +548,17 @@ export const it: Messages = {
       line: 'Corvi, famiglia e una lunga solitudine',
       quiet: {
         start: 'Un corvo. Prenditi il tuo tempo.',
-        question: 'Quanto dell’uccello vedi davvero?',
-        answer: 'Poco più del contorno e di una zampa sollevata. Il resto è nero, e lo riempi con quello che provi. Fukase cominciò a fotografare i corvi intorno alla fine di un matrimonio.',
-        shoot: 'Trova un uccello, un albero o una persona contro un cielo chiaro. Esponi per il cielo, così che diventino neri, e aspetta un contorno che sembri strano.',
+        question: 'Sta volando o è caduto?',
+        answer: 'L’immagine non lo dice. L’ala è aperta, ma le piume sono macchiettate di bianco e nessun orizzonte mostra dov’è l’alto. Quello che decidi forse dice qualcosa di te.',
+        shoot: 'Fotografa qualcosa di scuro contro la neve, un muro bianco o un cielo chiaro. Lascia fuori tutto ciò che potrebbe spiegarlo.',
       },
       about:
         'Fukase (1934-2012) veniva da una famiglia con uno studio fotografico nell’Hokkaido. Il libro Ravens uscì nel 1986 ed è spesso citato tra i migliori libri fotografici di sempre. Altre serie seguono la famiglia, un gatto e Yoko, a cui Fukase fu legato in matrimonio.',
       works: [
+        {
+          title: 'Corvo',
+          notice: 'Quanto dell’uccello vedi davvero? Poco più del contorno e di una zampa sollevata. Il resto è nero, e lo riempi con quello che provi. Fukase cominciò a fotografare i corvi intorno alla fine di un matrimonio.',
+        },
         {
           title: 'Corvi su una rivista',
           notice: 'Queste pagine uscirono su Camera Mainichi nel 1979. Stormi, fili, ombre a terra: quale immagine ti inquieta, e che cosa lo provoca esattamente?',
@@ -648,14 +656,18 @@ export const it: Messages = {
     shiga: {
       line: 'Scene notturne create con la gente del posto',
       quiet: {
-        start: 'Due persone di notte. Prenditi il tuo tempo.',
-        question: 'Che cosa sta crescendo da loro?',
-        answer: 'Un albero sradicato, con le radici per aria. Il flash lo mostra duro e nitido, e il buio nasconde tutto ciò che potrebbe spiegarlo. Così una cosa vera sembra un sogno.',
-        shoot: 'Quando fa buio, chiedi a qualcuno di stare all’aperto con qualcosa di grande: un ramo, un lenzuolo, una scala. Usa il flash e lascia che il resto del mondo diventi nero.',
+        start: 'Una capanna sull’acqua, di notte. Prenditi il tuo tempo.',
+        question: 'Hai visto il volto?',
+        answer: 'Qualcuno è nell’acqua fino al mento e ti guarda. Il bagliore e la forma bianca attirano lo sguardo per primi: il volto arriva tardi, e allora tutta la scena cambia.',
+        shoot: 'Quando fa buio, chiedi a qualcuno di mettersi dove è facile non notarlo. Illumina con forza qualcos’altro e guarda quanto tempo serve per trovarlo.',
       },
       about:
         'Shiga, classe 1980, scelse di vivere a Kitakama, un piccolo villaggio sulla costa di Miyagi, per fotografarne le feste e creare immagini strane insieme al vicinato. Lo tsunami del 2011 colpì il villaggio. La serie Rasen Kaigan, «costa a spirale», contiene entrambi i tempi, prima e dopo.',
       works: [
+        {
+          title: 'Due persone e un albero',
+          notice: 'Che cosa sta crescendo da loro? Un albero sradicato, con le radici per aria. Il flash lo mostra duro e nitido, e il buio nasconde tutto ciò che potrebbe spiegarlo. Così una cosa vera sembra un sogno.',
+        },
         {
           title: 'Rita',
           notice: 'Una piccola figura siede nell’angolo, e qualcosa di enorme e scuro giace sul pavimento. Che storia hai inventato, e quale dettaglio l’ha fatta nascere?',

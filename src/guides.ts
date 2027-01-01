@@ -21,8 +21,8 @@ export interface Guide {
 
 const instagram = (name: string): Link => ({ url: `https://www.instagram.com/${name}/` });
 const flickr = (id: number): Link => ({ url: `https://www.flickr.com/photos/hamadahideaki/${id}/` });
-/** One photograph in the collection of the Tokyo Photographic Art Museum. */
-const tokyo = (id: number): Link => ({ url: `https://collection.topmuseum.jp/Publish/detailPage/${id}` });
+/** One photograph in the collection of the Tokyo Photographic Art Museum. `#wrap` starts its page below the site's header. */
+const tokyo = (id: number): Link => ({ url: `https://collection.topmuseum.jp/Publish/detailPage/${id}#wrap` });
 const MIA = 'https://collections.artsmia.org/art/';
 const HOPPEN = 'https://www.michaelhoppengallery.com/artists/';
 
@@ -31,13 +31,13 @@ export const GUIDES = [
   {
     id: 'moriyama', group: 'street', name: 'Daido Moriyama',
     names: { ja: '森山大道', zh: '森山大道', ko: '모리야마 다이도' },
-    quiet: { url: 'https://collection.topmuseum.jp/Publish/detailPage/61496' },
-    links: [instagram('daidomoriyamaphotofoundation'), { url: 'https://www.moriyamadaido.com/en/photogallery/' }],
+    quiet: { url: `${MIA}125734/untitled-daido-moriyama` },
+    links: [tokyo(61496), instagram('daidomoriyamaphotofoundation'), { url: 'https://www.moriyamadaido.com/en/photogallery/' }],
   },
   {
     id: 'araki', group: 'street', name: 'Nobuyoshi Araki',
     names: { ja: '荒木経惟', zh: '荒木经惟', ko: '아라키 노부요시' },
-    quiet: { url: 'https://www.sfmoma.org/artwork/2016.489/' },
+    quiet: { url: 'https://www.clevelandart.org/art/2023.153' },
     links: [
       { url: `${HOPPEN}32-nobuyoshi-araki/works/33747-nobuyoshi-araki-flower-rondeau-1997-2020/` },
       { url: 'https://www.moma.org/collection/works/434409', nude: true },
@@ -98,7 +98,7 @@ export const GUIDES = [
   {
     id: 'ninagawa', group: 'color', name: 'Mika Ninagawa',
     names: { ja: '蜷川実花', zh: '蜷川实花', ko: '니나가와 미카' },
-    quiet: { url: 'https://mikaninagawa.com/photodetail/#9' },
+    quiet: { url: 'https://www.tomiokoyamagallery.com/en/exhibitions/ninagawa-jins-ginza-2026/#content' },
     links: [{ url: 'https://mikaninagawa.com/photography/' }, instagram('mikaninagawa.official')],
   },
   {
@@ -122,8 +122,8 @@ export const GUIDES = [
   {
     id: 'fukase', group: 'street', name: 'Masahisa Fukase',
     names: { ja: '深瀬昌久', zh: '深濑昌久', ko: '후카세 마사히사' },
-    quiet: { url: tokyo(15050).url },
-    links: [{ url: 'https://masahisafukase.com/ravens-5-1979/' }, tokyo(40636)],
+    quiet: { url: 'https://www.instagram.com/p/DaC4yAynJ5o/', ratio: 411 / 620 },
+    links: [tokyo(15050), { url: 'https://masahisafukase.com/ravens-5-1979/' }, tokyo(40636)],
   },
   {
     id: 'domon', group: 'everyday', name: 'Ken Domon',
@@ -149,8 +149,8 @@ export const GUIDES = [
   {
     id: 'shiga', group: 'color', name: 'Lieko Shiga',
     names: { ja: '志賀理江子', zh: '志贺理江子', ko: '시가 리에코' },
-    quiet: { url: tokyo(8690).url },
-    links: [tokyo(34284), { url: 'https://www.liekoshiga.com/works', nude: true }, instagram('liekoshiga_studio')],
+    quiet: { url: 'https://www.instagram.com/p/DhponWLk1r5/', ratio: 1 },
+    links: [tokyo(8690), tokyo(34284), { url: 'https://www.liekoshiga.com/works', nude: true }, instagram('liekoshiga_studio')],
   },
 ] as const satisfies readonly Guide[];
 
