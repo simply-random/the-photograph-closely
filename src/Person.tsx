@@ -1,10 +1,8 @@
 import { useEffect, useState, type Ref } from 'react';
-import type { Data } from './data';
 import { Drawing } from './Drawing';
 import { embedFor, siteOf, type Site } from './embed';
 import { namesIn, type GUIDES, type Link } from './guides';
 import { guideText, language, t } from './i18n';
-import type { Change } from './store';
 
 export function useOnline(): boolean {
   const [online, setOnline] = useState(navigator.onLine);
@@ -23,22 +21,19 @@ export function useOnline(): boolean {
 interface Props {
   heading: Ref<HTMLHeadingElement>;
   guide: (typeof GUIDES)[number];
-  data: Data;
-  change: (c: Change) => void;
   allowed: Site[];
   allow: (site: Site) => void;
 }
 
 type Work = Link & { title: string; notice?: string };
 
-export function Person({ heading, guide, data, change, allowed, allow }: Props) {
+export function Person({ heading, guide, allowed, allow }: Props) {
   const id = guide.id;
   const text = guideText(id);
   const [name, other] = namesIn(guide, language());
   const works: Work[] = guide.links.map((l, i) => ({ ...l, ...text.works[i] }));
   const [at, setAt] = useState(0);
   const work = works[at];
-  const tried = data.tried.includes(id);
 
   return (
     <article>
@@ -85,31 +80,6 @@ export function Person({ heading, guide, data, change, allowed, allow }: Props) 
               <li key={x}>{x}</li>
             ))}
           </ol>
-          <label className="check">
-            <input
-              type="checkbox"
-              checked={tried}
-              onChange={() => change((d) => ({ tried: tried ? d.tried.filter((x) => x !== id) : [...d.tried, id] }))}
-            />
-            {t('tried')}
-          </label>
-        </section>
-        <section>
-          <h2 id="notes">{t('notes')}</h2>
-          <textarea
-            aria-labelledby="notes"
-            rows={6}
-            placeholder={t('notesHint')}
-            value={data.notes[id] ?? ''}
-            onChange={(e) => {
-              const text = e.target.value;
-              change((d) => {
-                const { [id]: _, ...rest } = d.notes;
-                return { notes: text ? { ...rest, [id]: text } : rest };
-              });
-            }}
-          />
-          <p className="soft">{t('notesSaved')}</p>
         </section>
       </div>
     </article>

@@ -1,8 +1,8 @@
 # The Photograph, Closely
 
-Learn to see by looking closely at great photographers. Each photographer opens on one photograph, then one question, then one thing to go and shoot, with your own photo beside it. Behind that are more pictures, a short guide and a place for notes.
+Learn to see by looking closely at great photographers. Each photographer opens on one photograph, then one question, then one thing to go and shoot, with your own photo beside it. Behind that are more pictures and a short guide.
 
-It runs in the browser and can be installed on a phone. The guides and your notes work with no signal once the app has been opened online; photographs need a connection. There are no accounts, ads or tracking, and your notes and photos never leave the device.
+It runs in the browser and can be installed on a phone. The guides work with no signal once the app has been opened online; photographs need a connection. There are no accounts, ads or tracking, and your photos never leave the device.
 
 ## Photographs
 
@@ -31,7 +31,7 @@ Offline support only works in the built app, not in `npm run dev`.
 | `src/embed.ts` | Which links can be shown in the app, and how |
 | `src/data.ts` | Saved data. Everything read back, including backups, goes through `parseData` |
 | `src/Quiet.tsx` | A photographer's first page: one photograph, one question, your photo |
-| `src/Person.tsx` | More pictures, the guide and the notes |
+| `src/Person.tsx` | More pictures and the guide |
 | `src/photo.ts` | The reader's own photos, kept on the device and in backups |
 | `scripts/` | Builds the offline worker and the icons |
 

@@ -6,7 +6,7 @@ function load(): { data: Data; damaged: boolean } {
     const raw = localStorage.getItem(STORAGE_KEY);
     const data = raw ? parseData(raw) : freshData();
     if (data) return { data, damaged: false };
-    // Never throw notes away: put them aside where they can still be recovered.
+    // Never throw saved data away: put it aside where it can still be recovered.
     localStorage.setItem(DAMAGED_KEY, raw!);
     return { data: freshData(), damaged: true };
   } catch {

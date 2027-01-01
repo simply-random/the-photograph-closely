@@ -10,7 +10,7 @@ export function Settings({ data, change, onClose }: { data: Data; change: (c: Ch
   const [found, setFound] = useState<{ data: Data; photos: Record<string, string> | null } | null>(null);
   const [note, setNote] = useState('');
   const save = async () => {
-    // Without the photos, the notes are still worth saving.
+    // Without the photos, the rest is still worth saving.
     const photos = await allPhotos().catch(() => undefined);
     const url = URL.createObjectURL(new Blob([JSON.stringify({ ...data, photos }, null, 2)], { type: 'application/json' }));
     const a = document.createElement('a');

@@ -29,7 +29,7 @@ describe('saved data', () => {
   it('refuses other files', () => {
     for (const x of ['', 'null', '[]', '{"app":"the-shot-exactly","version":1,"own":[]}']) expect(parseData(x)).toBeNull();
   });
-  it('repairs faults, and keeps photographers added in the first version', () => {
+  it('repairs faults, and keeps photographers, notes and ticks from earlier versions', () => {
     const own = [{ id: 'own-1', name: 'Me', links: ['https://example.com/'] }];
     const d = parseData(JSON.stringify({ app: 'the-photograph-closely', version: 1, theme: 'pink', language: 'toString', own, notes: { a: 1, b: 'x' }, tried: [1, 'a', 'a'] }))!;
     expect([d.theme, d.language]).toEqual(['auto', 'auto']);

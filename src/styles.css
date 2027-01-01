@@ -92,8 +92,7 @@ footer {
 }
 button,
 input,
-select,
-textarea {
+select {
   font: inherit;
   color: inherit;
 }
@@ -133,9 +132,7 @@ button[aria-pressed='true'] {
   outline: 3px solid var(--key);
   outline-offset: 2px;
 }
-input:not([type='checkbox']),
-select,
-textarea {
+select {
   display: block;
   width: 100%;
   min-height: 48px;
@@ -143,13 +140,6 @@ textarea {
   border: 1px solid var(--edge);
   border-radius: 4px;
   background: var(--panel);
-}
-textarea {
-  resize: vertical;
-}
-::placeholder {
-  color: var(--soft);
-  opacity: 1;
 }
 
 header {
@@ -223,11 +213,6 @@ footer {
 }
 .people p {
   color: var(--soft);
-}
-.people .done {
-  color: var(--ink);
-  font-weight: 600;
-  font-size: 15px;
 }
 
 .name {
@@ -330,22 +315,6 @@ details p {
   padding-left: 1.3em;
   display: grid;
   gap: 8px;
-}
-.read textarea {
-  margin: 12px 0 6px;
-}
-.check {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  min-height: 48px;
-  margin-top: 8px;
-  font-weight: 600;
-}
-.check input {
-  width: 24px;
-  height: 24px;
-  accent-color: var(--key);
 }
 @media (min-width: 900px) {
   article {

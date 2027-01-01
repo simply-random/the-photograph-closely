@@ -14,9 +14,9 @@ export interface Data {
   language: LanguageSetting;
   /** Photographers added in the first version. No longer shown, but kept, so nothing anyone saved is lost. */
   own: unknown[];
-  /** Notes by photographer. */
+  /** Notes by photographer, from when the app had them. No longer shown, but kept for the same reason. */
   notes: Record<string, string>;
-  /** Exercises done, by photographer. */
+  /** Exercises ticked off, from when the app had that. Kept too. */
   tried: string[];
 }
 

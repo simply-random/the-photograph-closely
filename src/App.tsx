@@ -33,7 +33,7 @@ export function App() {
   const heading = useRef<HTMLHeadingElement>(null);
   const first = useRef(true);
 
-  // #/id is the quiet page; #/id/more has the pictures, the guide and the notes.
+  // #/id is the quiet page; #/id/more has more pictures and the guide.
   const [id, more] = page.split('/');
   const guide = GUIDES.find((g) => g.id === id);
   const name = guide && namesIn(guide, language())[0];
@@ -53,9 +53,6 @@ export function App() {
     if (!first.current) heading.current?.focus({ preventScroll: true });
     first.current = false;
   }, [page]);
-
-  const status = (id: string) =>
-    [data.tried.includes(id) && t('done'), data.notes[id] && t('hasNotes')].filter(Boolean).join(' · ');
 
   const groups = GROUPS.map((group) => ({
     title: t(`group.${group}`),
@@ -77,8 +74,6 @@ export function App() {
             key={page}
             heading={heading}
             guide={guide}
-            data={data}
-            change={change}
             allowed={allowed}
             allow={allow}
           />
@@ -98,7 +93,6 @@ export function App() {
                         <Drawing id={p.id} />
                         <h3>{p.name}</h3>
                         <p>{p.line}</p>
-                        {status(p.id) && <p className="done">{status(p.id)}</p>}
                       </a>
                     </li>
                   ))}
