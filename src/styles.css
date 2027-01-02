@@ -467,6 +467,22 @@ dialog p[role='status']:empty {
   height: 100%;
   background: #0c0c0c;
 }
+.quiet .frame > iframe,
+.quiet > .leave,
+.quiet figcaption {
+  transition: opacity 1.2s ease-out;
+}
+/* Nobody has to watch a web page put itself together. */
+.quiet [aria-busy='true'] :is(iframe, figcaption) {
+  opacity: 0;
+}
+/* The lights are down. Taps go to the page, which brings them up again. */
+[data-alone] > :is(.leave, .words),
+[data-alone] figcaption {
+  opacity: 0;
+  animation: none;
+  pointer-events: none;
+}
 .wait {
   display: grid;
   place-items: center;
@@ -524,6 +540,11 @@ dialog p[role='status']:empty {
 @media (prefers-reduced-motion: reduce) {
   .words {
     animation: none;
+  }
+  .quiet .frame > iframe,
+  .quiet > .leave,
+  .quiet figcaption {
+    transition: none;
   }
 }
 @media (min-width: 700px) {

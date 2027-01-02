@@ -6,6 +6,8 @@ import { useLoaded, useOnline } from './Person';
 import { loadPhoto, removePhoto, savePhoto, shrink } from './photo';
 
 const LOOK_SECONDS = 30;
+/** How long the photograph is alone, with nothing to read or press. */
+const ALONE_SECONDS = 10;
 type Step = 'start' | 'look' | 'question' | 'answer' | 'yours';
 interface Props {
   heading: Ref<HTMLHeadingElement>;
@@ -24,6 +26,7 @@ export function Quiet({ heading, guide, allow, label, alert, onStart }: Props) {
   const online = useOnline();
   const [step, setStep] = useState<Step>('start');
   const [loaded, onLoad] = useLoaded(online && step !== 'start');
+  const [lit, setLit] = useState(false);
   const [photo, setPhoto] = useState('');
   const [problem, setProblem] = useState('');
   const words = useRef<HTMLDivElement>(null);
@@ -41,6 +44,19 @@ export function Quiet({ heading, guide, allow, label, alert, onStart }: Props) {
   useEffect(() => {
     loadPhoto(mine).then((p) => p && setPhoto(p), () => {});
   }, [mine]);
+  // On a phone the browser's bars go away until the reader leaves the photograph. iPhones do not offer this.
+  useEffect(
+    () => () => {
+      if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    },
+    [],
+  );
+  const alone = step === 'look' && loaded && !lit;
+  useEffect(() => {
+    if (!alone) return;
+    const timer = setTimeout(() => setLit(true), ALONE_SECONDS * 1000);
+    return () => clearTimeout(timer);
+  }, [alone]);
   // The time to look starts when the photograph is there, not when it was asked for.
   useEffect(() => {
     if (step !== 'look' || !loaded) return;
@@ -63,6 +79,7 @@ export function Quiet({ heading, guide, allow, label, alert, onStart }: Props) {
   };
   const look = () => {
     allow(site);
+    if (matchMedia('(pointer: coarse)').matches) document.documentElement.requestFullscreen?.({ navigationUI: 'hide' }).catch(() => {});
     go('look');
   };
 
@@ -137,7 +154,17 @@ export function Quiet({ heading, guide, allow, label, alert, onStart }: Props) {
     );
 
   return (
-    <main className="quiet" data-step={step} data-kind={kind} style={{ '--ratio': ratio } as CSSProperties}>
+    // Everything stays in place for screen readers. A tap, a key or keyboard focus brings it back into view.
+    <main
+      className="quiet"
+      data-step={step}
+      data-kind={kind}
+      data-alone={alone || undefined}
+      style={{ '--ratio': ratio } as CSSProperties}
+      onClick={() => alone && setLit(true)}
+      onKeyDown={(e) => alone && !e.repeat && setLit(true)}
+      onFocus={(e) => alone && e.target.matches('a, button') && setLit(true)}
+    >
       {back}
       <h1 className="unseen">{name}</h1>
       <div className="frames">
