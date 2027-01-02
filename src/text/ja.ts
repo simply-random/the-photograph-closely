@@ -9,7 +9,7 @@ export const ja: Messages = {
     'group.everyday': '光と日常',
     'group.color': '色と手仕事',
     footer: 'イラストは私たちが描いたものです。写真はそれぞれの写真家のもので、掲載元のサイトによって表示されます。',
-    rights: '© 2026 The Photograph, Closely. 無断転載を禁じます。',
+    rights: '© 2027 The Photograph, Closely. 無断転載を禁じます。',
     damaged: '保存されたデータを読み込めませんでした。元のデータはこの端末に別に残し、アプリを初期状態から始めました。',
     saveFailed: '変更が保存されていません。ブラウザの保存領域がいっぱいか、無効になっています。',
     close: '閉じる',

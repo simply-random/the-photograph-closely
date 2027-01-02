@@ -9,7 +9,7 @@ export const ko: Messages = {
     'group.everyday': '빛과 일상',
     'group.color': '색과 수작업',
     footer: '그림은 저희가 그렸어요. 사진의 권리는 각 사진가에게 있고, 사진은 이를 게시한 사이트에서 보여 줘요.',
-    rights: '© 2026 The Photograph, Closely. 모든 권리 보유.',
+    rights: '© 2027 The Photograph, Closely. 모든 권리 보유.',
     damaged: '저장된 데이터를 읽을 수 없었어요. 원래 데이터는 이 기기에 따로 보관해 두고, 앱을 새로 시작했어요.',
     saveFailed: '변경한 내용이 저장되지 않고 있어요. 이 브라우저의 저장 공간이 가득 찼거나 꺼져 있어요.',
     close: '닫기',

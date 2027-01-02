@@ -24,7 +24,7 @@ const ui = {
   'group.everyday': 'Light and everyday life',
   'group.color': 'Color and craft',
   footer: 'The drawings are ours. Photographs belong to their photographers and are shown by the sites that host them.',
-  rights: '© 2026 The Photograph, Closely. All rights reserved.',
+  rights: '© 2027 The Photograph, Closely. All rights reserved.',
   damaged: 'Your saved data could not be read. It was set aside on this device, and the app started fresh.',
   saveFailed: 'Your changes are not being saved. This browser’s storage is full or turned off.',
   close: 'Close',

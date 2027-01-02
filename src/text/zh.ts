@@ -9,7 +9,7 @@ export const zh: Messages = {
     'group.everyday': '光与日常',
     'group.color': '色彩与手工',
     footer: '插图由我们绘制。照片归各位摄影师所有，由存放照片的网站显示。',
-    rights: '© 2026 The Photograph, Closely. 保留所有权利。',
+    rights: '© 2027 The Photograph, Closely. 保留所有权利。',
     damaged: '无法读取你保存的数据。原有内容已另外存放在这台设备上，应用已重新开始。',
     saveFailed: '你的更改没有保存下来。浏览器的存储空间已满或已关闭。',
     close: '关闭',

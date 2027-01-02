@@ -9,7 +9,7 @@ export const es: Messages = {
     'group.everyday': 'Luz y vida cotidiana',
     'group.color': 'Color y oficio',
     footer: 'Los dibujos son nuestros. Las fotografías pertenecen a sus autores y las muestran los sitios que las alojan.',
-    rights: '© 2026 The Photograph, Closely. Todos los derechos reservados.',
+    rights: '© 2027 The Photograph, Closely. Todos los derechos reservados.',
     damaged: 'No se pudieron leer tus datos guardados. Se han apartado en este dispositivo y la aplicación ha empezado de cero.',
     saveFailed: 'Tus cambios no se están guardando. El almacenamiento de este navegador está lleno o desactivado.',
     close: 'Cerrar',

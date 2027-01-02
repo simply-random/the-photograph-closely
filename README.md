@@ -40,6 +40,6 @@ Sister apps share the same storage area, so every saved name starts with `the-ph
 
 ## License
 
-Copyright (c) 2026 simply-random. [All rights reserved](LICENSE): the code is public to read, but may not be reused without written permission.
+Copyright (c) 2027 simply-random. [All rights reserved](LICENSE): the code is public to read, but may not be reused without written permission.
 
 The Barlow typeface is used under the SIL Open Font License 1.1.
